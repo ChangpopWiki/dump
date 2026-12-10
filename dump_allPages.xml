@@ -20646,25 +20646,25 @@ Cultual, 어차피 언젠가
     <ns>0</ns>
     <id>403</id>
     <revision>
-      <id>458</id>
-      <timestamp>2025-07-06T05:26:09Z</timestamp>
+      <id>3016</id>
+      <parentid>458</parentid>
+      <timestamp>2026-12-10T17:33:21Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>이거는진짜인가가짜인가</username>
+        <id>6</id>
       </contributor>
-      <comment>새 문서: '''복면창팝 시즌 2'''는 테일로가 주최한 두번째 [[복면창팝]]이다. 2024년 12월 28일에 합본이 공개되었다. 최종적으로 64명이 참가했다.   {{유튜브 영상|Id=CrAWLnVoxxs}}  == 참가곡 == {{복면창팝 2 참가곡 표}}  [[분류:복면창팝]]</comment>
-      <origin>458</origin>
+      <origin>3016</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="289" sha1="7ugvnrvsvj9nci4f8u1jqxv3y9v3ir7" xml:space="preserve">'''복면창팝 시즌 2'''는 테일로가 주최한 두번째 [[복면창팝]]이다. 2024년 12월 28일에 합본이 공개되었다. 최종적으로 64명이 참가했다. 
+      <text bytes="289" sha1="k6vsbc6atn3rxn5bcrh9e32cwndepmu" xml:space="preserve">'''복면창팝 시즌 2'''는 테일로가 주최한 두번째 [[복면창팝]]이다. 2024년 12월 28일에 합본이 공개되었다. 최종적으로 64명이 참가했다. 
 
-{{유튜브 영상|Id=CrAWLnVoxxs}}
+{{유튜브 영상|Id=VwO--b5e6ug}}
 
 == 참가곡 ==
 {{복면창팝 2 참가곡 표}}
 
 [[분류:복면창팝]]</text>
-      <sha1>7ugvnrvsvj9nci4f8u1jqxv3y9v3ir7</sha1>
+      <sha1>k6vsbc6atn3rxn5bcrh9e32cwndepmu</sha1>
     </revision>
   </page>
   <page>
@@ -20927,24 +20927,25 @@ Cultual, 어차피 언젠가
     <ns>0</ns>
     <id>411</id>
     <revision>
-      <id>517</id>
-      <timestamp>2025-07-06T11:35:55Z</timestamp>
+      <id>3017</id>
+      <parentid>517</parentid>
+      <timestamp>2026-12-10T17:33:58Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>이거는진짜인가가짜인가</username>
+        <id>6</id>
       </contributor>
-      <comment>새 문서: '''복면창팝'''은 제작자 정체를 감추고 공개되는 창팝 대회이다.  * [[복면창팝 시즌 1]] * [[복면창팝 시즌 2]] * [[복면창팝 시즌 3]]  [[분류:창팝 경연대회]]</comment>
-      <origin>517</origin>
+      <origin>3017</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="202" sha1="o855zgfta6trvsjnwf1a4t157zno9zy" xml:space="preserve">'''복면창팝'''은 제작자 정체를 감추고 공개되는 창팝 대회이다.
+      <text bytes="230" sha1="7vqjgfy7ma1d2wwrx6735nw6619lpsq" xml:space="preserve">'''복면창팝'''은 제작자 정체를 감추고 공개되는 창팝 대회이다.
 
 * [[복면창팝 시즌 1]]
 * [[복면창팝 시즌 2]]
 * [[복면창팝 시즌 3]]
+* [[복면창팝 시즌 4]]
 
 [[분류:창팝 경연대회]]</text>
-      <sha1>o855zgfta6trvsjnwf1a4t157zno9zy</sha1>
+      <sha1>7vqjgfy7ma1d2wwrx6735nw6619lpsq</sha1>
     </revision>
   </page>
   <page>
@@ -23533,22 +23534,23 @@ Cultual, 어차피 언젠가
     <ns>0</ns>
     <id>471</id>
     <revision>
-      <id>1369</id>
-      <parentid>668</parentid>
-      <timestamp>2025-11-29T19:57:23Z</timestamp>
+      <id>3014</id>
+      <parentid>1369</parentid>
+      <timestamp>2026-12-10T17:26:34Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>이거는진짜인가가짜인가</username>
+        <id>6</id>
       </contributor>
-      <minor/>
-      <comment>{{창팝 둘러보기}} 틀 적용 [문자열 찾아 바꾸기를 이용한 편집]</comment>
-      <origin>1369</origin>
+      <origin>3014</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="464" sha1="h8lhn0dvo1jzqbn6c2dhlw3f8k49ubf" xml:space="preserve">{{문서:창팝
-|곡명=기억할게
-|유튜브Id=UXuEZ_W2Ac0
+      <text bytes="557" sha1="mhszer6uvbngz1jm5jkdjh8vjcheec4" xml:space="preserve">{{문서:창팝
+|유튜브Id=mNZ1_JSbc_g
+|제작자=창섭이
 |개사여부=아니오
+|공개일_=복면창팝3 선공개
+|곡명=기억할게
+|고화질썸네일없음=아니오
 }}
 {{창팝 기본 개요}}
 &lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
@@ -23567,7 +23569,7 @@ Cultual, 어차피 언젠가
 {{가사}}
 
 {{창팝 둘러보기}}</text>
-      <sha1>h8lhn0dvo1jzqbn6c2dhlw3f8k49ubf</sha1>
+      <sha1>mhszer6uvbngz1jm5jkdjh8vjcheec4</sha1>
     </revision>
   </page>
   <page>
@@ -23763,25 +23765,25 @@ Cultual, 어차피 언젠가
     <ns>0</ns>
     <id>477</id>
     <revision>
-      <id>674</id>
-      <timestamp>2025-07-06T17:36:41Z</timestamp>
+      <id>3015</id>
+      <parentid>674</parentid>
+      <timestamp>2026-12-10T17:32:38Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>이거는진짜인가가짜인가</username>
+        <id>6</id>
       </contributor>
-      <comment>새 문서: '''복면창팝 시즌 3 : Finale'''는 테일로가 주최한 세번째 [[복면창팝]]이다. 2025년 7월 5일에 합본이 공개되었다. 최종적으로 60명이 참가했다.   {{유튜브 영상|Id=X7L6g4GMcYA}}  == 참가곡 == {{복면창팝 3 참가곡 표}}  [[분류:복면창팝]]</comment>
-      <origin>674</origin>
+      <origin>3015</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="296" sha1="aab73dr4ez8631lo8tumxcbakh1bu90" xml:space="preserve">'''복면창팝 시즌 3 : Finale'''는 테일로가 주최한 세번째 [[복면창팝]]이다. 2025년 7월 5일에 합본이 공개되었다. 최종적으로 60명이 참가했다. 
+      <text bytes="296" sha1="n2kua266648xtswtpow9olas6hmzc63" xml:space="preserve">'''복면창팝 시즌 3 : Finale'''는 테일로가 주최한 세번째 [[복면창팝]]이다. 2025년 7월 5일에 합본이 공개되었다. 최종적으로 60명이 참가했다. 
 
-{{유튜브 영상|Id=X7L6g4GMcYA}}
+{{유튜브 영상|Id=hXlbAPhdfn8}}
 
 == 참가곡 ==
 {{복면창팝 3 참가곡 표}}
 
 [[분류:복면창팝]]</text>
-      <sha1>aab73dr4ez8631lo8tumxcbakh1bu90</sha1>
+      <sha1>n2kua266648xtswtpow9olas6hmzc63</sha1>
     </revision>
   </page>
   <page>
@@ -94707,6 +94709,32 @@ Want Nothing Chase Illusions</text>
       <format>text/x-wiki</format>
       <text bytes="65" sha1="r3yuya9zf5sph8ojedpuy05v6nh03nc" xml:space="preserve">{{문서:월별 최초공개 릴레이 아카이브|월=2026-12}}</text>
       <sha1>r3yuya9zf5sph8ojedpuy05v6nh03nc</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>복면창팝 시즌 4</title>
+    <ns>0</ns>
+    <id>2646</id>
+    <revision>
+      <id>3019</id>
+      <parentid>3018</parentid>
+      <timestamp>2026-12-10T17:36:14Z</timestamp>
+      <contributor>
+        <username>이거는진짜인가가짜인가</username>
+        <id>6</id>
+      </contributor>
+      <origin>3019</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="273" sha1="nxtl4i1h3i2ze64036023563q7mfac4" xml:space="preserve">'''복면창팝 시즌 4 : REvive'''는 네번째 [[복면창팝]]이다. 2025년 7월 5일에 합본이 공개되었다. 최종적으로 37명이 참가했다. 
+
+{{유튜브 영상|Id=1_pQBkdMR8E}}
+
+== 참가곡 ==
+{{복면창팝 4 참가곡 표}}
+
+[[분류:복면창팝]]</text>
+      <sha1>nxtl4i1h3i2ze64036023563q7mfac4</sha1>
     </revision>
   </page>
 </mediawiki>
