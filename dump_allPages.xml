@@ -3,7 +3,7 @@
     <sitename>창팝위키</sitename>
     <dbname>changpopwiki</dbname>
     <base>https://changpop.wiki/</base>
-    <generator>MediaWiki 1.47.0</generator>
+    <generator>MediaWiki 1.47.1</generator>
     <case>first-letter</case>
     <namespaces>
       <namespace key="-2" case="first-letter">미디어</namespace>
@@ -1548,18 +1548,18 @@ __새문단쓰기__
     <ns>8</ns>
     <id>27</id>
     <revision>
-      <id>2867</id>
-      <parentid>2866</parentid>
-      <timestamp>2026-09-05T07:54:52Z</timestamp>
+      <id>3023</id>
+      <parentid>3022</parentid>
+      <timestamp>2026-12-17T16:01:05Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <minor/>
-      <origin>2867</origin>
+      <comment>정보상자 여백을 JS 실행 전후로 같게 맞춤 (MediaWiki 기본 table.floatright 여백 때문에 정보상자가 옆·아래로 움직이던 현상 수정)</comment>
+      <origin>3023</origin>
       <model>css</model>
       <format>text/css</format>
-      <text bytes="1381" sha1="4t1eo5iphpmrbsb9zcnvc0nrqjwirxb" xml:space="preserve">/* 이 CSS 설정은 모든 스킨에 적용됩니다 */
+      <text bytes="1679" sha1="35kk73u043twj0v7v54pd5mhnrp7lw5" xml:space="preserve">/* 이 CSS 설정은 모든 스킨에 적용됩니다 */
 
 #toc-mw-specialpagesgroup-pf_group,
 #mw-specialpagesgroup-pf_group,
@@ -1571,22 +1571,29 @@ __새문단쓰기__
 .infobox {
 	display: table;
 	width: 100%;
-	max-width: 360px; 
-	float: right;
-	margin-left: 1rem;
+	max-width: 360px;
+}
+
+/* JS가 표를 감싸기 전에도 감싼 뒤와 같은 여백을 줌 (MediaWiki 기본 table.floatright 여백을 이기려면 table.infobox여야 함) */
+table.infobox {
+	margin: var(--space-content-unit, 1em) var(--border-width-base, 1px);
 }
 
 .citizen-overflow-wrapper:has(.citizen-overflow-content &gt; .infobox) {
 	width: 100%;
-	max-width: 360px; 
-	margin-left: 1rem;
+	max-width: 360px;
 }
 
-@media (max-width: 639px) {
-    .infobox,
-    .citizen-overflow-wrapper:has(.citizen-overflow-content &gt; .infobox) {
-        margin-left: 0;
-    }
+/* 스킨(Citizen)과 같은 기준: 넓은 화면에서만 띄우기 */
+@media (min-width: 640px) {
+	table.infobox {
+		float: right;
+		margin-left: 1rem;
+	}
+
+	.citizen-overflow-wrapper:has(.citizen-overflow-content &gt; .infobox) {
+		margin-left: 1rem;
+	}
 }
 
 .infobox-image img {
@@ -1631,7 +1638,7 @@ __새문단쓰기__
 	border-radius: var(--border-radius-medium);
 	box-shadow: var(--box-shadow-border);
 }</text>
-      <sha1>4t1eo5iphpmrbsb9zcnvc0nrqjwirxb</sha1>
+      <sha1>35kk73u043twj0v7v54pd5mhnrp7lw5</sha1>
     </revision>
   </page>
   <page>
