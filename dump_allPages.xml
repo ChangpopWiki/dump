@@ -854,24 +854,24 @@ __새문단쓰기__
     <ns>10</ns>
     <id>13</id>
     <revision>
-      <id>1827</id>
-      <parentid>1245</parentid>
-      <timestamp>2026-01-17T11:46:06Z</timestamp>
+      <id>3024</id>
+      <parentid>1827</parentid>
+      <timestamp>2026-12-19T16:12:23Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <origin>1827</origin>
+      <origin>3024</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="911" sha1="lv5wtnd6zi7ztpe8hy6gkyv4ju53p0g" xml:space="preserve">&lt;!------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
+      <text bytes="926" sha1="jnt3cqod40cceql4kr0jb6juh64k1if" xml:space="preserve">&lt;!------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
 
 --&gt;
 {{#cargo_declare: _table = 창드컵
 | 명칭 		= String
 | PikuId 	= String
 | 강 		= Integer
-| 유형 		= String (allowed values=엄선작 2024,엄선작 2025,엄선작 2026,테마,장르,개사,계절,기타)
+| 유형 		= String (allowed values=엄선작 2024,엄선작 2025,엄선작 2026,엄선작 2027,테마,장르,개사,계절,기타)
 | 오픈날짜 	= Start date
 | 폐지날짜 	= End date
 }}
@@ -895,7 +895,7 @@ __새문단쓰기__
 }}&lt;!--
 
 --------------------------------&gt;&lt;/includeonly&gt;&lt;!-------------------------------&gt;</text>
-      <sha1>lv5wtnd6zi7ztpe8hy6gkyv4ju53p0g</sha1>
+      <sha1>jnt3cqod40cceql4kr0jb6juh64k1if</sha1>
     </revision>
   </page>
   <page>
@@ -2678,17 +2678,17 @@ break = no
     <ns>10</ns>
     <id>68</id>
     <revision>
-      <id>2967</id>
-      <parentid>68</parentid>
-      <timestamp>2026-10-04T14:31:24Z</timestamp>
+      <id>3025</id>
+      <parentid>2967</parentid>
+      <timestamp>2026-12-19T16:12:57Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <origin>2967</origin>
+      <origin>3025</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="3988" sha1="8w8dae7ljv49z5868cn5q8j4af2ia52" xml:space="preserve">{{둘러보기 상자
+      <text bytes="4408" sha1="q2c1eudxyjrkw9d5d0uc6vxettjxnxo" xml:space="preserve">{{둘러보기 상자
 | 제목 = [[창드컵]]
 | 설명 = 둘러보기
 | 펼치기 = {{{펼치기|}}}
@@ -2724,6 +2724,17 @@ break = no
 			{{#cargo_query: tables=창드컵
 			|fields=CONCAT('&lt;li', IF(창드컵.폐지날짜 IS NULL, '', CONCAT(' data-closed="', 창드컵.폐지날짜, '"')), '&gt;[[', 창드컵._pageName, '|', 창드컵.명칭, ']]&lt;/li&gt;')
 			|where=창드컵.유형 = '엄선작 2026'
+			|order by=창드컵.폐지날짜 IS NOT NULL
+			|format=list
+			|delimiter=
+			}}
+		}}
+		{{둘러보기 상자/행
+		| 레이블 = 2027
+		| 리스트 = 
+			{{#cargo_query: tables=창드컵
+			|fields=CONCAT('&lt;li', IF(창드컵.폐지날짜 IS NULL, '', CONCAT(' data-closed="', 창드컵.폐지날짜, '"')), '&gt;[[', 창드컵._pageName, '|', 창드컵.명칭, ']]&lt;/li&gt;')
+			|where=창드컵.유형 = '엄선작 2027'
 			|order by=창드컵.폐지날짜 IS NOT NULL
 			|format=list
 			|delimiter=
@@ -2797,7 +2808,7 @@ break = no
 
 --------------------------------&gt;&lt;/noinclude&gt;&lt;!---------------------------------
 --&gt;</text>
-      <sha1>8w8dae7ljv49z5868cn5q8j4af2ia52</sha1>
+      <sha1>q2c1eudxyjrkw9d5d0uc6vxettjxnxo</sha1>
     </revision>
   </page>
   <page>
@@ -59524,21 +59535,22 @@ Truth flows in song, while you pretend it's right
     <ns>0</ns>
     <id>1956</id>
     <revision>
-      <id>2262</id>
-      <parentid>2190</parentid>
-      <timestamp>2026-05-20T14:14:45Z</timestamp>
+      <id>3092</id>
+      <parentid>2262</parentid>
+      <timestamp>2026-12-19T16:19:04Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <comment>창드컵 수록 정보 최신화</comment>
-      <origin>2262</origin>
+      <comment>26 DLC 수록정보 추가</comment>
+      <origin>3092</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="398" sha1="fblxv78clse9kothmk68sfm0ywnc5lk" xml:space="preserve">{{문서:창팝
+      <text bytes="452" sha1="thd5fruruom75fbpm9jn9rweke1lpwd" xml:space="preserve">{{문서:창팝
 |유튜브Id=8p2NSlW29bg
 |제작자=인포딕
 |개사여부=아니오
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
 |이전수록컵={{이전 수록 창드컵
 |창드컵=2026년 2편
 |수록날짜=2026-04-20
@@ -59553,7 +59565,7 @@ Truth flows in song, while you pretend it's right
 {{가사}}
 
 {{창팝 둘러보기}}</text>
-      <sha1>fblxv78clse9kothmk68sfm0ywnc5lk</sha1>
+      <sha1>thd5fruruom75fbpm9jn9rweke1lpwd</sha1>
     </revision>
   </page>
   <page>
@@ -84463,20 +84475,22 @@ Oh
     <ns>0</ns>
     <id>2461</id>
     <revision>
-      <id>2946</id>
-      <parentid>2742</parentid>
-      <timestamp>2026-09-18T13:49:47Z</timestamp>
+      <id>3093</id>
+      <parentid>2946</parentid>
+      <timestamp>2026-12-19T16:19:21Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <origin>2946</origin>
+      <comment>26 DLC 수록정보 추가</comment>
+      <origin>3093</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="377" sha1="0ng6cs9a5q4b6hkph05obpms1txcl89" xml:space="preserve">{{문서:창팝
+      <text bytes="431" sha1="m6xqgrwx6da6vk61iloyzluup8d4ioy" xml:space="preserve">{{문서:창팝
 |유튜브Id=UGAdShDh2_Q
 |제작자=X슝좍
 |공동제작자=나는아무것도몰라요
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
 |이전수록컵={{이전 수록 창드컵|창드컵=2026년 3편|수록날짜=2026-08-03|제외날짜=2026-09-07}}
 }}
 {{창팝 기본 개요}}
@@ -84486,7 +84500,7 @@ Oh
 {{가사}}
 
 {{창팝 둘러보기}}</text>
-      <sha1>0ng6cs9a5q4b6hkph05obpms1txcl89</sha1>
+      <sha1>m6xqgrwx6da6vk61iloyzluup8d4ioy</sha1>
     </revision>
   </page>
   <page>
@@ -92651,19 +92665,21 @@ Always Reboot</text>
     <ns>0</ns>
     <id>2614</id>
     <revision>
-      <id>3005</id>
-      <parentid>2944</parentid>
-      <timestamp>2026-11-01T08:21:40Z</timestamp>
+      <id>3088</id>
+      <parentid>3005</parentid>
+      <timestamp>2026-12-19T16:16:22Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <origin>3005</origin>
+      <comment>27-1 수록정보 추가</comment>
+      <origin>3088</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="371" sha1="oagodii1vc89n9ex11rrfvpimwqior8" xml:space="preserve">{{문서:창팝
+      <text bytes="450" sha1="ttcu38xi18fkugwrptwe1ttyay18ukh" xml:space="preserve">{{문서:창팝
 |유튜브Id=T1mYuwG2SJQ
 |제작자=그긔짱
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
 |이전수록컵={{이전 수록 창드컵|창드컵=2026년 3편|수록날짜=2026-09-12|제외날짜=2026-10-09}}
 |다른언어제목=큐브 어게인
 }}
@@ -92674,7 +92690,7 @@ Always Reboot</text>
 {{가사}}
 
 {{창팝 둘러보기}}</text>
-      <sha1>oagodii1vc89n9ex11rrfvpimwqior8</sha1>
+      <sha1>ttcu38xi18fkugwrptwe1ttyay18ukh</sha1>
     </revision>
   </page>
   <page>
@@ -94767,6 +94783,2131 @@ Want Nothing Chase Illusions</text>
 |오픈날짜=2025-07-17
 }}</text>
       <sha1>f0yxrddan2e6wd29hs7vr80wdfj5r64</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>4달 동안 (2026 연말 콘서트 LIVE)</title>
+    <ns>0</ns>
+    <id>2648</id>
+    <revision>
+      <id>3026</id>
+      <timestamp>2026-12-19T16:14:39Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3026</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="297" sha1="3p1fetjw4215u8tblhgxiq6fa1grjhi" xml:space="preserve">{{문서:창팝
+|유튜브Id=77QgixRNYTU
+|제작자=슝좍1
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|원곡명=[[4달 동안]]
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>3p1fetjw4215u8tblhgxiq6fa1grjhi</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>내 직장 AI 개새끼야</title>
+    <ns>0</ns>
+    <id>2649</id>
+    <revision>
+      <id>3027</id>
+      <timestamp>2026-12-19T16:14:41Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3027</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="352" sha1="eo4u0m43yfqy9ap07dzkw0ozj8lrxkd" xml:space="preserve">{{문서:창팝
+|유튜브Id=xyTYrPkLO9Y
+|제작자=방자
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+|개사여부=예
+|원곡명=내 28만원 AI 개새끼야
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>eo4u0m43yfqy9ap07dzkw0ozj8lrxkd</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Making Moves</title>
+    <ns>0</ns>
+    <id>2650</id>
+    <revision>
+      <id>3028</id>
+      <timestamp>2026-12-19T16:14:43Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3028</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="378" sha1="ehodwf96yyci5oflz0wvidcswuh9a90" xml:space="preserve">{{문서:창팝
+|유튜브Id=BjrF41n0uGA
+|제작자=상추토끼
+|공동제작자=창팝용, AlphaGo, DUre
+|화자=신창섭 (Feat. 쌀숭이)
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>ehodwf96yyci5oflz0wvidcswuh9a90</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>이해가 안돼</title>
+    <ns>0</ns>
+    <id>2651</id>
+    <revision>
+      <id>3029</id>
+      <timestamp>2026-12-19T16:14:44Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3029</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="329" sha1="fp6g1tdghuquxag0gau0b0vanu3kmtk" xml:space="preserve">{{문서:창팝
+|유튜브Id=8ZhNKF5WxVE
+|제작자=T2ri
+|화자=쌀숭이
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>fp6g1tdghuquxag0gau0b0vanu3kmtk</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>쌀먹경제학</title>
+    <ns>0</ns>
+    <id>2652</id>
+    <revision>
+      <id>3030</id>
+      <timestamp>2026-12-19T16:14:44Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3030</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="300" sha1="qo4mhre8ljkcol84cmk4yn15dzwil6v" xml:space="preserve">{{문서:창팝
+|유튜브Id=kuOOB4HDXTc
+|제작자=Maeri 매리
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>qo4mhre8ljkcol84cmk4yn15dzwil6v</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>멍청히, WWE, 노잼 놀이</title>
+    <ns>0</ns>
+    <id>2653</id>
+    <revision>
+      <id>3031</id>
+      <timestamp>2026-12-19T16:14:45Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3031</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="271" sha1="2dhwyozheowzcqu54b91qz94htr66sy" xml:space="preserve">{{문서:창팝
+|유튜브Id=xVYskGEt3o8
+|제작자=Azzinhee
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>2dhwyozheowzcqu54b91qz94htr66sy</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>GTA6 좀 거품 같음</title>
+    <ns>0</ns>
+    <id>2654</id>
+    <revision>
+      <id>3032</id>
+      <timestamp>2026-12-19T16:14:45Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3032</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="321" sha1="jo4fk5p9w7604utr1tqz9yiyvdz381c" xml:space="preserve">{{문서:창팝
+|유튜브Id=6yG1wm4VsuI
+|제작자=이딴게
+|화자=feat. 신창섭
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>jo4fk5p9w7604utr1tqz9yiyvdz381c</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>내 일, 해</title>
+    <ns>0</ns>
+    <id>2655</id>
+    <revision>
+      <id>3033</id>
+      <timestamp>2026-12-19T16:14:46Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3033</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="303" sha1="87hu5u49dn2ft2o3so7m7x163rv052n" xml:space="preserve">{{문서:창팝
+|유튜브Id=vOuSfiku5To
+|제작자=창팝용
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|다른언어제목=Do My Work
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>87hu5u49dn2ft2o3so7m7x163rv052n</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>...모자 멋지네요</title>
+    <ns>0</ns>
+    <id>2656</id>
+    <revision>
+      <id>3034</id>
+      <timestamp>2026-12-19T16:14:47Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3034</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="269" sha1="axngbehxkrqbcl8zw6lwggbiuensdy2" xml:space="preserve">{{문서:창팝
+|유튜브Id=GTbkaHBQdMc
+|제작자=하마
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>axngbehxkrqbcl8zw6lwggbiuensdy2</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>감다뒤</title>
+    <ns>0</ns>
+    <id>2657</id>
+    <revision>
+      <id>3035</id>
+      <timestamp>2026-12-19T16:14:48Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3035</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="318" sha1="l2pomzp2pym904me0owc1zpyl9dc6t5" xml:space="preserve">{{문서:창팝
+|유튜브Id=5DqIl5nQmNM
+|제작자=체포낙
+|화자=신창섭 (feat.리선족, 쌀숭이)
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>l2pomzp2pym904me0owc1zpyl9dc6t5</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>미쳤지 신창섭</title>
+    <ns>0</ns>
+    <id>2658</id>
+    <revision>
+      <id>3036</id>
+      <timestamp>2026-12-19T16:14:49Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3036</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="297" sha1="gyss5o739ajsx51q6gkh9k2n7rk52eo" xml:space="preserve">{{문서:창팝
+|유튜브Id=zNcNEGVdmfk
+|제작자=아무개
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>gyss5o739ajsx51q6gkh9k2n7rk52eo</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>메이플은 올타임 GOAT</title>
+    <ns>0</ns>
+    <id>2659</id>
+    <revision>
+      <id>3037</id>
+      <timestamp>2026-12-19T16:14:49Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3037</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="304" sha1="1znycn4pi0j9id58m9jmd1gfpn6u1gg" xml:space="preserve">{{문서:창팝
+|유튜브Id=eBo0aKkRteo
+|제작자=리슨족Lysnjok
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>1znycn4pi0j9id58m9jmd1gfpn6u1gg</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>이상낙원연가</title>
+    <ns>0</ns>
+    <id>2660</id>
+    <revision>
+      <id>3038</id>
+      <timestamp>2026-12-19T16:14:50Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3038</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="275" sha1="4koplmof79u1fxps028wrcx2lc88p6p" xml:space="preserve">{{문서:창팝
+|유튜브Id=eM_mTW1QUbA
+|제작자=리스항르
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>4koplmof79u1fxps028wrcx2lc88p6p</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>신창섭 콜라보</title>
+    <ns>0</ns>
+    <id>2661</id>
+    <revision>
+      <id>3039</id>
+      <timestamp>2026-12-19T16:14:51Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3039</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="297" sha1="bb4ol1pknv8fgiy7cf39g3gbpe2vkbm" xml:space="preserve">{{문서:창팝
+|유튜브Id=oxQ1kP6gHfQ
+|제작자=체포낙
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>bb4ol1pknv8fgiy7cf39g3gbpe2vkbm</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>쇄빙선</title>
+    <ns>0</ns>
+    <id>2662</id>
+    <revision>
+      <id>3040</id>
+      <timestamp>2026-12-19T16:14:52Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3040</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="303" sha1="h2ytitavrfk70puj0yb0yp3ohh0qn4w" xml:space="preserve">{{문서:창팝
+|유튜브Id=0gyBhGx6f2g
+|제작자=리자예
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|다른언어제목=ICEBREAKER
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>h2ytitavrfk70puj0yb0yp3ohh0qn4w</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>불쌍해 신창섭</title>
+    <ns>0</ns>
+    <id>2663</id>
+    <revision>
+      <id>3041</id>
+      <timestamp>2026-12-19T16:14:53Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3041</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="293" sha1="2qorkoxcc9incfzq8y0rkhesi249vo8" xml:space="preserve">{{문서:창팝
+|유튜브Id=Y8N8YivNYkw
+|제작자=DWAET
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>2qorkoxcc9incfzq8y0rkhesi249vo8</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>SMOKE</title>
+    <ns>0</ns>
+    <id>2664</id>
+    <revision>
+      <id>3042</id>
+      <timestamp>2026-12-19T16:14:54Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3042</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="315" sha1="cn38d9jdppwmrif8wopa3ztf7x9zcj8" xml:space="preserve">{{문서:창팝
+|유튜브Id=MWvLC6slFHc
+|제작자=나는아무것도몰라요
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>cn38d9jdppwmrif8wopa3ztf7x9zcj8</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>숨바꼭질</title>
+    <ns>0</ns>
+    <id>2665</id>
+    <revision>
+      <id>3043</id>
+      <timestamp>2026-12-19T16:14:55Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3043</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="278" sha1="e9qxenk4zmvup9b3jk0kxzt7jltp8bx" xml:space="preserve">{{문서:창팝
+|유튜브Id=e5o-NZvoUOE
+|제작자=무명음악가
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>e9qxenk4zmvup9b3jk0kxzt7jltp8bx</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Did It All</title>
+    <ns>0</ns>
+    <id>2666</id>
+    <revision>
+      <id>3044</id>
+      <timestamp>2026-12-19T16:14:56Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3044</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="327" sha1="93j96p34wp3qtaykj0zp2vh8d4zqm1h" xml:space="preserve">{{문서:창팝
+|유튜브Id=Yr74ipTeqDY
+|제작자=무명음악가
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+|기타=[EP] Track 07. 
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>93j96p34wp3qtaykj0zp2vh8d4zqm1h</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>창섭클로스 is coming to town</title>
+    <ns>0</ns>
+    <id>2667</id>
+    <revision>
+      <id>3045</id>
+      <timestamp>2026-12-19T16:14:57Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3045</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="381" sha1="rufs5eixisoh5k8w28mncvcqtjztb3h" xml:space="preserve">{{문서:창팝
+|유튜브Id=VDCpnFW2CV0
+|제작자=낙서장
+|화자=머라이스 캐기
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|개사여부=예
+|원곡명=머라이어 캐리 - Santa Claus Is Comin' to Town
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>rufs5eixisoh5k8w28mncvcqtjztb3h</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>콜라보는 계획대로 되지 않아</title>
+    <ns>0</ns>
+    <id>2668</id>
+    <revision>
+      <id>3046</id>
+      <timestamp>2026-12-19T16:14:58Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3046</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="338" sha1="2jrdstxdg43dxwjd4amdeaqab59beat" xml:space="preserve">{{문서:창팝
+|유튜브Id=V69C0NAy-YQ
+|제작자=DWAET
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|개사여부=예
+|원곡명=첫 만남은 계획대로 되지 않아
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>2jrdstxdg43dxwjd4amdeaqab59beat</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>게임이 직장이 아니면 뭔데?</title>
+    <ns>0</ns>
+    <id>2669</id>
+    <revision>
+      <id>3047</id>
+      <timestamp>2026-12-19T16:14:58Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3047</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="297" sha1="p9sxzyks58w10vcl7eejwszy2h0liv1" xml:space="preserve">{{문서:창팝
+|유튜브Id=XMpy7zCkdLQ
+|제작자=이딴게
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>p9sxzyks58w10vcl7eejwszy2h0liv1</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>공식쌀</title>
+    <ns>0</ns>
+    <id>2670</id>
+    <revision>
+      <id>3048</id>
+      <timestamp>2026-12-19T16:14:59Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3048</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="286" sha1="rhx8o0tq609td0725splciu7g6qcl3f" xml:space="preserve">{{문서:창팝
+|유튜브Id=uZg--gdjCyw
+|제작자=T2ri
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>rhx8o0tq609td0725splciu7g6qcl3f</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>신창메모리</title>
+    <ns>0</ns>
+    <id>2671</id>
+    <revision>
+      <id>3049</id>
+      <timestamp>2026-12-19T16:15:00Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3049</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="291" sha1="00rj70uc5ogr5rp2gl1pl7wov2dhch0" xml:space="preserve">{{문서:창팝
+|유튜브Id=8_XkbixHP3Q
+|제작자=Lee
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>00rj70uc5ogr5rp2gl1pl7wov2dhch0</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>맥도날드에서 메소로 주문하는 쌀숭이</title>
+    <ns>0</ns>
+    <id>2672</id>
+    <revision>
+      <id>3091</id>
+      <parentid>3050</parentid>
+      <timestamp>2026-12-19T16:17:46Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <origin>3091</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="417" sha1="tjvn91bj0xvv4vyt5xjdg4qgbz0lw3c" xml:space="preserve">{{문서:창팝
+|유튜브Id=P155LYory5g
+|제작자=이딴게
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+|별명=맥메쌀, 메소로 주문하기
+|개사여부=예
+|원곡명=맥도날드에서 랩으로 주문하는 존박
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>tjvn91bj0xvv4vyt5xjdg4qgbz0lw3c</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Paradise</title>
+    <ns>0</ns>
+    <id>2673</id>
+    <revision>
+      <id>3051</id>
+      <timestamp>2026-12-19T16:15:01Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3051</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="290" sha1="7vw4foidtsy0zk9dt5gqrilzg9tyb5l" xml:space="preserve">{{문서:창팝
+|유튜브Id=ruSUuiYdgG4
+|제작자=물통도정
+|화자=류드
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>7vw4foidtsy0zk9dt5gqrilzg9tyb5l</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>이 별이 또.</title>
+    <ns>0</ns>
+    <id>2674</id>
+    <revision>
+      <id>3052</id>
+      <timestamp>2026-12-19T16:15:02Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3052</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="292" sha1="29dv5vagv53gpphldbez3m1h3abs852" xml:space="preserve">{{문서:창팝
+|유튜브Id=GD_rjpO7CIQ
+|제작자=주차장P
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>29dv5vagv53gpphldbez3m1h3abs852</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>RE:incarnated</title>
+    <ns>0</ns>
+    <id>2675</id>
+    <revision>
+      <id>3053</id>
+      <timestamp>2026-12-19T16:15:04Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3053</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="335" sha1="sskrlo3orknlqhuebfk0l7slr66rt0i" xml:space="preserve">{{문서:창팝
+|유튜브Id=O6Af_zBAB6I
+|제작자=창팝용
+|공동제작자=나는아무것도몰라요
+|화자=리슝좍
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>sskrlo3orknlqhuebfk0l7slr66rt0i</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>개선장군 신창섭</title>
+    <ns>0</ns>
+    <id>2676</id>
+    <revision>
+      <id>3054</id>
+      <timestamp>2026-12-19T16:15:05Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3054</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="297" sha1="2k0ey3ze4esjpsnyulmkqqoi7dc7fex" xml:space="preserve">{{문서:창팝
+|유튜브Id=ZLBJGuQEqj0
+|제작자=리자예
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>2k0ey3ze4esjpsnyulmkqqoi7dc7fex</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>모자 멋지네요</title>
+    <ns>0</ns>
+    <id>2677</id>
+    <redirect title="...모자 멋지네요" />
+    <revision>
+      <id>3055</id>
+      <timestamp>2026-12-19T16:15:06Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>Redirect added via the RedirectManager dialog.</comment>
+      <origin>3055</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="40" sha1="jw76znwh9cy9gz4e878kiemmuj8i6vl" xml:space="preserve">#넘겨주기 [[...모자 멋지네요]]</text>
+      <sha1>jw76znwh9cy9gz4e878kiemmuj8i6vl</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>지갑을 닫고 싶어</title>
+    <ns>0</ns>
+    <id>2678</id>
+    <revision>
+      <id>3056</id>
+      <timestamp>2026-12-19T16:15:06Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3056</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="294" sha1="sfb1csv85cna0uun2novj3m0phgawtt" xml:space="preserve">{{문서:창팝
+|유튜브Id=lzorAspRiVs
+|제작자=하마
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>sfb1csv85cna0uun2novj3m0phgawtt</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>톱니바퀴</title>
+    <ns>0</ns>
+    <id>2679</id>
+    <revision>
+      <id>3057</id>
+      <timestamp>2026-12-19T16:15:07Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3057</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="324" sha1="iefbgi75vnvgwodjliymjw9xt1wg4hf" xml:space="preserve">{{문서:창팝
+|유튜브Id=WwCNp45ghdM
+|제작자=어렵다수노
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|다른언어제목=歯車
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>iefbgi75vnvgwodjliymjw9xt1wg4hf</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>자, 곤히 자자</title>
+    <ns>0</ns>
+    <id>2680</id>
+    <revision>
+      <id>3058</id>
+      <timestamp>2026-12-19T16:15:08Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3058</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="300" sha1="abtvmvfm5q786997s77o3crf0k2shng" xml:space="preserve">{{문서:창팝
+|유튜브Id=FTQG02WPdn0
+|제작자=리스항르
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>abtvmvfm5q786997s77o3crf0k2shng</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>주작</title>
+    <ns>0</ns>
+    <id>2681</id>
+    <revision>
+      <id>3059</id>
+      <timestamp>2026-12-19T16:15:08Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3059</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="352" sha1="shm9fizb0ov39syavo2v0bdqnz6jz1e" xml:space="preserve">{{문서:창팝
+|유튜브Id=YVV1pYwpivs
+|제작자=체포낙
+|화자=신창섭, 프라나 (feat. 김용하, 바즈)
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>shm9fizb0ov39syavo2v0bdqnz6jz1e</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>웰빙</title>
+    <ns>0</ns>
+    <id>2682</id>
+    <revision>
+      <id>3060</id>
+      <timestamp>2026-12-19T16:15:09Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3060</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="300" sha1="i6st29ztbxv7ssk6t9sy7o9r2kz1wp4" xml:space="preserve">{{문서:창팝
+|유튜브Id=HZtfYsOWJ6o
+|제작자=물통도정
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>i6st29ztbxv7ssk6t9sy7o9r2kz1wp4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>이상하지</title>
+    <ns>0</ns>
+    <id>2683</id>
+    <revision>
+      <id>3061</id>
+      <timestamp>2026-12-19T16:15:10Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3061</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="290" sha1="518ow3ykxmnksn3j9041d430cp2k3y5" xml:space="preserve">{{문서:창팝
+|유튜브Id=s01llKXiefE
+|제작자=나는아무것도몰라요
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>518ow3ykxmnksn3j9041d430cp2k3y5</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>그런 사이</title>
+    <ns>0</ns>
+    <id>2684</id>
+    <revision>
+      <id>3062</id>
+      <timestamp>2026-12-19T16:15:11Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3062</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="287" sha1="7357w6wjnxqpqcnildjoic5wnd2y4h6" xml:space="preserve">{{문서:창팝
+|유튜브Id=dGoICOoyFUY
+|제작자=DWAET
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>7357w6wjnxqpqcnildjoic5wnd2y4h6</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>쌀먹을 지켜주세요</title>
+    <ns>0</ns>
+    <id>2685</id>
+    <revision>
+      <id>3063</id>
+      <timestamp>2026-12-19T16:15:12Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3063</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="269" sha1="nn1o8ib9f6ke3pkjys5ux6u6ysw6d8e" xml:space="preserve">{{문서:창팝
+|유튜브Id=VP6e4qKnYwI
+|제작자=하마
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>nn1o8ib9f6ke3pkjys5ux6u6ysw6d8e</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>종이 가면</title>
+    <ns>0</ns>
+    <id>2686</id>
+    <revision>
+      <id>3064</id>
+      <timestamp>2026-12-19T16:15:13Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3064</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="290" sha1="m8j17w3msrnzrr604rkwp3rtmeub74h" xml:space="preserve">{{문서:창팝
+|유튜브Id=1_PIUV2NRrs
+|제작자=체포낙
+|화자=신창섭
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>m8j17w3msrnzrr604rkwp3rtmeub74h</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>왜 항상 비가 내리는 걸까？</title>
+    <ns>0</ns>
+    <id>2687</id>
+    <revision>
+      <id>3065</id>
+      <timestamp>2026-12-19T16:15:14Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3065</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="311" sha1="e7eld054aiur9uiv9t999frz4pwvz1g" xml:space="preserve">{{문서:창팝
+|유튜브Id=cmOQYcVY41c
+|제작자=도사의 길
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|기타=[리선족 해적단] No.6
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>e7eld054aiur9uiv9t999frz4pwvz1g</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>F.I.R.E.</title>
+    <ns>0</ns>
+    <id>2688</id>
+    <revision>
+      <id>3066</id>
+      <timestamp>2026-12-19T16:15:15Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3066</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="335" sha1="81nktlph0gi1j9v8zq6gjxry65xrxln" xml:space="preserve">{{문서:창팝
+|유튜브Id=HhoAWSaxGzs
+|제작자=주차장P
+|화자=쌀숭이
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>81nktlph0gi1j9v8zq6gjxry65xrxln</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>원해, 신</title>
+    <ns>0</ns>
+    <id>2689</id>
+    <revision>
+      <id>3067</id>
+      <timestamp>2026-12-19T16:15:16Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3067</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="287" sha1="7ytp3gpmpb1ehuh4c3rk1a9gc240imm" xml:space="preserve">{{문서:창팝
+|유튜브Id=g_XmPO-kG3o
+|제작자=DWAET
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>7ytp3gpmpb1ehuh4c3rk1a9gc240imm</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>모두의 AI 쌀먹 방법 공유합니다</title>
+    <ns>0</ns>
+    <id>2690</id>
+    <revision>
+      <id>3068</id>
+      <timestamp>2026-12-19T16:15:17Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3068</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="297" sha1="4mk9p0qf3ow4jcmmmfbpvz86zyqhpbk" xml:space="preserve">{{문서:창팝
+|유튜브Id=HmKTmEx0oW4
+|제작자=렌슝좍
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>4mk9p0qf3ow4jcmmmfbpvz86zyqhpbk</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>현타</title>
+    <ns>0</ns>
+    <id>2691</id>
+    <revision>
+      <id>3069</id>
+      <timestamp>2026-12-19T16:15:18Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3069</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="360" sha1="gw9fci6ejd6uv7dgzrl8tn1umdyrn1w" xml:space="preserve">{{문서:창팝
+|유튜브Id=JvnXvSuPEAI
+|제작자=낙서장
+|공동제작자=나는아무것도몰라요
+|화자=신창섭
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>gw9fci6ejd6uv7dgzrl8tn1umdyrn1w</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>여운</title>
+    <ns>0</ns>
+    <id>2692</id>
+    <revision>
+      <id>3070</id>
+      <timestamp>2026-12-19T16:15:19Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3070</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="275" sha1="p7uhy57jm9v7lx6gswkqx4cgodlqzfh" xml:space="preserve">{{문서:창팝
+|유튜브Id=5VqArNvgTFg
+|제작자=리스항르
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>p7uhy57jm9v7lx6gswkqx4cgodlqzfh</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>하루종일</title>
+    <ns>0</ns>
+    <id>2693</id>
+    <revision>
+      <id>3071</id>
+      <timestamp>2026-12-19T16:15:20Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3071</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="329" sha1="dg6il7ygnhy201vmb6965rb5yivs4hn" xml:space="preserve">{{문서:창팝
+|유튜브Id=6SklAMV2hrw
+|제작자=T2ri
+|화자=메벤남
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>dg6il7ygnhy201vmb6965rb5yivs4hn</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>이해가 쏙쏙 되네 (Ver. Live)</title>
+    <ns>0</ns>
+    <id>2694</id>
+    <revision>
+      <id>3072</id>
+      <timestamp>2026-12-19T16:15:21Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3072</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="338" sha1="2qw8ieu0pz6krexgpp5q4zk33c2o7ha" xml:space="preserve">{{문서:창팝
+|유튜브Id=r1Voni03T5Y
+|제작자=리슨퓨어족
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+|원곡명=이해가 쏙쏙 되네
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>2qw8ieu0pz6krexgpp5q4zk33c2o7ha</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>정상화 아저씨는 알고계신대 (2026 ver.)</title>
+    <ns>0</ns>
+    <id>2695</id>
+    <revision>
+      <id>3073</id>
+      <timestamp>2026-12-19T16:15:22Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3073</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="291" sha1="jyzjwwc7f69jlvmbgzdvv8giw449id3" xml:space="preserve">{{문서:창팝
+|유튜브Id=lTzgQ82uKZg
+|제작자=롹슨족
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>jyzjwwc7f69jlvmbgzdvv8giw449id3</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>언젠가 한 말인데</title>
+    <ns>0</ns>
+    <id>2696</id>
+    <revision>
+      <id>3074</id>
+      <timestamp>2026-12-19T16:15:22Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3074</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="294" sha1="pc2sny0so4r7jxq4gr759uix6i0apsq" xml:space="preserve">{{문서:창팝
+|유튜브Id=jaM5pGIL3q8
+|제작자=하마
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>pc2sny0so4r7jxq4gr759uix6i0apsq</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Bad Apple!! but it’s made of Chang-Pop thumbnails</title>
+    <ns>0</ns>
+    <id>2697</id>
+    <revision>
+      <id>3075</id>
+      <timestamp>2026-12-19T16:15:23Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3075</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="351" sha1="2cjr5qnmrrvn3yjxblkdh8awpfy3b5u" xml:space="preserve">{{문서:창팝
+|유튜브Id=c3tuq7tQI24
+|제작자=주차장P
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|곡명=Bad Apple!! but it’s made of Chang-Pop thumbnails
+|기타=영상물
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>2cjr5qnmrrvn3yjxblkdh8awpfy3b5u</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>신 안이야</title>
+    <ns>0</ns>
+    <id>2698</id>
+    <revision>
+      <id>3076</id>
+      <timestamp>2026-12-19T16:15:23Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3076</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="297" sha1="rijqylz9b6yvcwydno54s6rvnfrajbl" xml:space="preserve">{{문서:창팝
+|유튜브Id=gIrqUDbB3SU
+|제작자=낙서장
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>rijqylz9b6yvcwydno54s6rvnfrajbl</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>베트남은 메이플이 딱이야</title>
+    <ns>0</ns>
+    <id>2699</id>
+    <revision>
+      <id>3077</id>
+      <timestamp>2026-12-19T16:15:25Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3077</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="348" sha1="im5q5ivoptcizeb6q8u6ns6n4q2pqm6" xml:space="preserve">{{문서:창팝
+|유튜브Id=CIr46ngk-rI
+|제작자=낙서장
+|공동제작자=월간신창섭
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+|별명=베메딱
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>im5q5ivoptcizeb6q8u6ns6n4q2pqm6</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>To. 바보에게</title>
+    <ns>0</ns>
+    <id>2700</id>
+    <revision>
+      <id>3078</id>
+      <timestamp>2026-12-19T16:15:25Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3078</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="321" sha1="9ptn8gnm268eb81qzesta97ot5j8jcp" xml:space="preserve">{{문서:창팝
+|유튜브Id=K05E7MLzj00
+|제작자=리데오
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|개사여부=예
+|원곡명=바보들의 세계
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>9ptn8gnm268eb81qzesta97ot5j8jcp</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>손 빼</title>
+    <ns>0</ns>
+    <id>2701</id>
+    <revision>
+      <id>3079</id>
+      <timestamp>2026-12-19T16:15:26Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3079</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="357" sha1="a0v8k53ffhb7xpwb06cgb3wngv530xc" xml:space="preserve">{{문서:창팝
+|유튜브Id=0Zl1QsjmiWY
+|제작자=습작노트
+|공동제작자=너구리돌격대장
+|화자=신창섭
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>a0v8k53ffhb7xpwb06cgb3wngv530xc</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>줄</title>
+    <ns>0</ns>
+    <id>2702</id>
+    <revision>
+      <id>3080</id>
+      <timestamp>2026-12-19T16:15:26Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3080</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="297" sha1="a2lr5c8qi0cmt5xiq21hvd5mkpc9tcc" xml:space="preserve">{{문서:창팝
+|유튜브Id=4ke4LHSXfXc
+|제작자=리ᄉퟄᆫ좍
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>a2lr5c8qi0cmt5xiq21hvd5mkpc9tcc</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>아 줴획이야</title>
+    <ns>0</ns>
+    <id>2703</id>
+    <revision>
+      <id>3081</id>
+      <timestamp>2026-12-19T16:15:27Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3081</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="371" sha1="5hfqjht84m7iblwh7ga81wpvt2uuy3i" xml:space="preserve">{{문서:창팝
+|유튜브Id=ubFJMP9Px18
+|제작자=이단아
+|화자=쌀숭이
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+|개사여부=예
+|원곡명=슝좍1 - 아 줴줴이야
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>5hfqjht84m7iblwh7ga81wpvt2uuy3i</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>다시한번 창팝다움</title>
+    <ns>0</ns>
+    <id>2704</id>
+    <revision>
+      <id>3082</id>
+      <timestamp>2026-12-19T16:15:28Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3082</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="337" sha1="p6632x53n9dog6p6w5fb9dayqhv5qhf" xml:space="preserve">{{문서:창팝
+|유튜브Id=VHIZ1FNS5PI
+|제작자=딸깍딸깍캬
+|공동제작자=나는아무것도몰라요, 리스항르
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>p6632x53n9dog6p6w5fb9dayqhv5qhf</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>Glasses</title>
+    <ns>0</ns>
+    <id>2705</id>
+    <revision>
+      <id>3083</id>
+      <timestamp>2026-12-19T16:15:29Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3083</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="327" sha1="ku60yrrav1lnk62k3pm0ys4tkhva9ei" xml:space="preserve">{{문서:창팝
+|유튜브Id=rr-VmUSLy2k
+|제작자=사이더39
+|제작방법=Suno
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+|다른언어제목=선'글라스
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>ku60yrrav1lnk62k3pm0ys4tkhva9ei</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>현거래 야호</title>
+    <ns>0</ns>
+    <id>2706</id>
+    <revision>
+      <id>3084</id>
+      <timestamp>2026-12-19T16:15:30Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3084</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="293" sha1="p4nf38kpu34v7dr91bpc1ik9212lq1p" xml:space="preserve">{{문서:창팝
+|유튜브Id=DHq7GrSjflU
+|제작자=Axion
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>p4nf38kpu34v7dr91bpc1ik9212lq1p</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>레드 메소</title>
+    <ns>0</ns>
+    <id>2707</id>
+    <revision>
+      <id>3085</id>
+      <timestamp>2026-12-19T16:15:30Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3085</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="380" sha1="i2jd0fu8luebvsb80w5k1augajta189" xml:space="preserve">{{문서:창팝
+|유튜브Id=9Xu0P2WqAYs
+|제작자=체포낙
+|공동제작자=X슝좍, 너구리돌격대장, 다하카
+|화자=신사 (神死)
+|수록컵={{수록 창드컵|창드컵=2027년 1편|수록날짜=2026-12-19}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>i2jd0fu8luebvsb80w5k1augajta189</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>크레이지 리선족 (2026 Carol Ver)</title>
+    <ns>0</ns>
+    <id>2708</id>
+    <revision>
+      <id>3086</id>
+      <timestamp>2026-12-19T16:15:31Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3086</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="272" sha1="nubebqsq7x0sfdwfonikl9sywad9daf" xml:space="preserve">{{문서:창팝
+|유튜브Id=sjO1jJhNwDg
+|제작자=낙서장
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>nubebqsq7x0sfdwfonikl9sywad9daf</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>출항</title>
+    <ns>0</ns>
+    <id>2709</id>
+    <revision>
+      <id>3087</id>
+      <timestamp>2026-12-19T16:15:32Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>일괄 가져오기: 27-1, 26 DLC</comment>
+      <origin>3087</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="278" sha1="jxnkyo0gxotzi5deec83cwz6mzpxjle" xml:space="preserve">{{문서:창팝
+|유튜브Id=cvmJOK4k9xI
+|제작자=무명음악가
+|수록컵={{수록 창드컵|창드컵=2026년 DLC}}
+}}
+{{창팝 기본 개요}}
+&lt;!-- 직접 개요를 작성한 뒤에 위 개요 틀은 지워 주세요! --&gt;
+
+== 가사 ==
+{{가사}}
+
+{{창팝 둘러보기}}</text>
+      <sha1>jxnkyo0gxotzi5deec83cwz6mzpxjle</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>베메딱</title>
+    <ns>0</ns>
+    <id>2710</id>
+    <redirect title="베트남은 메이플이 딱이야" />
+    <revision>
+      <id>3089</id>
+      <timestamp>2026-12-19T16:16:48Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>Redirect added via the RedirectManager dialog.</comment>
+      <origin>3089</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="53" sha1="sfu5tbry2qkayb3yqi7zj07e2j6o3fb" xml:space="preserve">#넘겨주기 [[베트남은 메이플이 딱이야]]</text>
+      <sha1>sfu5tbry2qkayb3yqi7zj07e2j6o3fb</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>맥메쌀</title>
+    <ns>0</ns>
+    <id>2711</id>
+    <redirect title="맥도날드에서 메소로 주문하는 쌀숭이" />
+    <revision>
+      <id>3090</id>
+      <timestamp>2026-12-19T16:17:39Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>Redirect added via the RedirectManager dialog.</comment>
+      <origin>3090</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="69" sha1="ioae30tec9ct31w405hih2hm01tn6su" xml:space="preserve">#넘겨주기 [[맥도날드에서 메소로 주문하는 쌀숭이]]</text>
+      <sha1>ioae30tec9ct31w405hih2hm01tn6su</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>27-1</title>
+    <ns>0</ns>
+    <id>2712</id>
+    <redirect title="2027년 1편" />
+    <revision>
+      <id>3094</id>
+      <timestamp>2026-12-19T16:20:21Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>Redirect added via the RedirectManager dialog.</comment>
+      <origin>3094</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="30" sha1="1vzi51e6hchfe6xvjjow2wq7zq6602m" xml:space="preserve">#넘겨주기 [[2027년 1편]]</text>
+      <sha1>1vzi51e6hchfe6xvjjow2wq7zq6602m</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>2027년 1편</title>
+    <ns>0</ns>
+    <id>2713</id>
+    <revision>
+      <id>3095</id>
+      <timestamp>2026-12-19T16:20:24Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>새 문서: {{문서:창드컵 |명칭=2027년 1편 |PikuId=55spl9 |강=32 |유형=엄선작 2027 |오픈날짜=2026-12-19 }} '''2027년 1편'''은 2027년 엄선작 [[창드컵]]이다. 2026년 12월 19일에 베타를 시작했다.&lt;ref&gt;[https://gall.dcinside.com/mgallery/board/view/?id=maplereboot&amp;no=3747692 27-1 베타 시작]&lt;/ref&gt;  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === /수록...</comment>
+      <origin>3095</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="500" sha1="etu924m9qsx3rdoxsx76zp9qe1sdwl1" xml:space="preserve">{{문서:창드컵
+|명칭=2027년 1편
+|PikuId=55spl9
+|강=32
+|유형=엄선작 2027
+|오픈날짜=2026-12-19
+}}
+'''2027년 1편'''은 2027년 엄선작 [[창드컵]]이다. 2026년 12월 19일에 베타를 시작했다.&lt;ref&gt;[https://gall.dcinside.com/mgallery/board/view/?id=maplereboot&amp;no=3747692 27-1 베타 시작]&lt;/ref&gt;
+
+== 수록곡 ==
+{{창드컵 수록곡 둘러보기
+| 창드컵 = {{문서이름}}
+| 펼치기 = 예 
+}}
+{{수록곡 표}}
+
+=== 가사 모음 ===
+[[/수록곡 가사 모음]]</text>
+      <sha1>etu924m9qsx3rdoxsx76zp9qe1sdwl1</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>26-DLC</title>
+    <ns>0</ns>
+    <id>2714</id>
+    <redirect title="2026년 DLC" />
+    <revision>
+      <id>3096</id>
+      <timestamp>2026-12-19T16:21:25Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>Redirect added via the RedirectManager dialog.</comment>
+      <origin>3096</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="29" sha1="fe1y3zmqs6mipe9pj8onr3hr3bwhdg4" xml:space="preserve">#넘겨주기 [[2026년 DLC]]</text>
+      <sha1>fe1y3zmqs6mipe9pj8onr3hr3bwhdg4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>26 DLC</title>
+    <ns>0</ns>
+    <id>2715</id>
+    <redirect title="2026년 DLC" />
+    <revision>
+      <id>3097</id>
+      <timestamp>2026-12-19T16:21:29Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>Redirect added via the RedirectManager dialog.</comment>
+      <origin>3097</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="29" sha1="fe1y3zmqs6mipe9pj8onr3hr3bwhdg4" xml:space="preserve">#넘겨주기 [[2026년 DLC]]</text>
+      <sha1>fe1y3zmqs6mipe9pj8onr3hr3bwhdg4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>2026년 DLC</title>
+    <ns>0</ns>
+    <id>2716</id>
+    <revision>
+      <id>3098</id>
+      <timestamp>2026-12-19T16:21:33Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>새 문서: {{문서:창드컵 |명칭=2026년 DLC |PikuId=67V5m2 |강=32 |유형=엄선작 2026 |오픈날짜=2026-12-01 }} '''2026년 DLC'''는 2026년 엄선작 [[창드컵]]의 DLC로, 26-4를 대신하는 26년 마무리용 창드컵이다. 개사 및 캐롤 곡이 포함되어 있다.  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === [[/수록곡 가사 모음]]</comment>
+      <origin>3098</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="454" sha1="o7vj5ohpr8cvnk81t3n6qgchnit5vmw" xml:space="preserve">{{문서:창드컵
+|명칭=2026년 DLC
+|PikuId=67V5m2
+|강=32
+|유형=엄선작 2026
+|오픈날짜=2026-12-01
+}}
+'''2026년 DLC'''는 2026년 엄선작 [[창드컵]]의 DLC로, 26-4를 대신하는 26년 마무리용 창드컵이다. 개사 및 캐롤 곡이 포함되어 있다.
+
+== 수록곡 ==
+{{창드컵 수록곡 둘러보기
+| 창드컵 = {{문서이름}}
+| 펼치기 = 예 
+}}
+{{수록곡 표}}
+
+=== 가사 모음 ===
+[[/수록곡 가사 모음]]</text>
+      <sha1>o7vj5ohpr8cvnk81t3n6qgchnit5vmw</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>분류:2027년 1편 수록곡</title>
+    <ns>14</ns>
+    <id>2717</id>
+    <revision>
+      <id>3099</id>
+      <timestamp>2026-12-19T16:22:13Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>새 문서: {{창드컵 수록곡 둘러보기 |창드컵=2027년 1편 |펼치기=예 }} [[분류:창드컵 수록곡]]</comment>
+      <origin>3099</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="107" sha1="rkr7hyp4s5gp6u251rflarucbl6wu27" xml:space="preserve">{{창드컵 수록곡 둘러보기
+|창드컵=2027년 1편
+|펼치기=예
+}}
+[[분류:창드컵 수록곡]]</text>
+      <sha1>rkr7hyp4s5gp6u251rflarucbl6wu27</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>분류:2026년 DLC 수록곡</title>
+    <ns>14</ns>
+    <id>2718</id>
+    <revision>
+      <id>3100</id>
+      <timestamp>2026-12-19T16:22:43Z</timestamp>
+      <contributor>
+        <username>창팝위키</username>
+        <id>2</id>
+      </contributor>
+      <comment>새 문서: {{창드컵 수록곡 둘러보기 |창드컵=2026년 DLC |펼치기=예 }} [[분류:창드컵 수록곡]]</comment>
+      <origin>3100</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="106" sha1="4xx86amqoqg7zbufj885hwi5baoigf9" xml:space="preserve">{{창드컵 수록곡 둘러보기
+|창드컵=2026년 DLC
+|펼치기=예
+}}
+[[분류:창드컵 수록곡]]</text>
+      <sha1>4xx86amqoqg7zbufj885hwi5baoigf9</sha1>
     </revision>
   </page>
 </mediawiki>
