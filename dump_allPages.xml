@@ -487,19 +487,17 @@
     <ns>8</ns>
     <id>8</id>
     <revision>
-      <id>2280</id>
-      <parentid>2279</parentid>
-      <timestamp>2026-05-23T17:18:33Z</timestamp>
+      <id>3102</id>
+      <parentid>2280</parentid>
+      <timestamp>2026-12-20T10:08:47Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <minor/>
-      <comment>잘못 닫힌 괄호 수정</comment>
-      <origin>2280</origin>
+      <origin>3102</origin>
       <model>css</model>
       <format>text/css</format>
-      <text bytes="8392" sha1="jffgie387moyqkfoolgjt3avyw7iivb" xml:space="preserve">/* 여기의 모든 CSS는 시티즌 스킨을 사용하는 사용자에게 로드됩니다 */
+      <text bytes="9026" sha1="hanapbhx5itzhfamqiedbcord5d6xvc" xml:space="preserve">/* 여기의 모든 CSS는 시티즌 스킨을 사용하는 사용자에게 로드됩니다 */
 
 :root {
 	/* 메인 색상 */
@@ -760,8 +758,29 @@ a {
 	.ve-available .action-submit #ca-ve-edit{
 		display: none;
 	}
+}
+
+/* 사이드바 '외부 링크' 섹션 파비콘 */
+.mw-portlet-외부_링크 a::before {
+	content: "";
+	flex: none;
+	width: 1rem;
+	height: 1rem;
+	background: center / contain no-repeat;
+}
+
+.mw-portlet-외부_링크 a[href*="dcinside.com"]::before {
+	background-image: url(https://nstatic.dcinside.com/dc/w/images/logo_icon.ico);
+}
+
+.mw-portlet-외부_링크 a[href*="changpop.shop"]::before {
+	background-image: url(https://changpop.shop/favicon.svg);
+}
+
+.mw-portlet-외부_링크 a[href*="youtube.com"]::before {
+	background-image: url(https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg);
 }</text>
-      <sha1>jffgie387moyqkfoolgjt3avyw7iivb</sha1>
+      <sha1>hanapbhx5itzhfamqiedbcord5d6xvc</sha1>
     </revision>
   </page>
   <page>
@@ -1451,17 +1470,18 @@ __새문단쓰기__
     <ns>8</ns>
     <id>24</id>
     <revision>
-      <id>2958</id>
-      <parentid>24</parentid>
-      <timestamp>2026-09-21T13:31:35Z</timestamp>
+      <id>3101</id>
+      <parentid>2958</parentid>
+      <timestamp>2026-12-20T10:01:02Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <origin>2958</origin>
+      <comment>외부 링크 추가</comment>
+      <origin>3101</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="333" sha1="ssvynypgqzc98edi8dkvu6zx88ypw9g" xml:space="preserve">
+      <text bytes="578" sha1="1vdg2hoq2qzrd7hduckcb4qw077l41p" xml:space="preserve">
 * navigation
 ** mainpage|mainpage-description
 ** recentchanges-url|recentchanges
@@ -1472,10 +1492,14 @@ __새문단쓰기__
 ** 창팝위키:도움말|도움말
 ** 창팝위키:기여하기|기여하기
 ** 창팝위키:선착장|선착장
+* 외부 링크
+** https://changpop.shop | 창팝 유니버스
+** https://gall.dcinside.com/mgallery/board/lists?id=maplereboot | 메이플스토리 리부트 갤러리
+** https://www.youtube.com/@RBTMusicRecords | RBT Music Records / 리엔터
 * SEARCH
 * TOOLBOX
 * LANGUAGES</text>
-      <sha1>ssvynypgqzc98edi8dkvu6zx88ypw9g</sha1>
+      <sha1>1vdg2hoq2qzrd7hduckcb4qw077l41p</sha1>
     </revision>
   </page>
   <page>
@@ -2835,21 +2859,24 @@ break = no
     <ns>4</ns>
     <id>70</id>
     <revision>
-      <id>1173</id>
-      <parentid>1111</parentid>
-      <timestamp>2025-11-16T09:30:18Z</timestamp>
+      <id>3104</id>
+      <parentid>1173</parentid>
+      <timestamp>2026-12-20T15:46:43Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <comment>일괄 추가 요청 문단</comment>
-      <origin>1173</origin>
+      <origin>3104</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="3156" sha1="0o9yxu0k3ghs3v56ejur37kwfnkagoo" xml:space="preserve">{{창팝위키 둘러보기}}
-창팝위키의 기여 포털입니다. 기여하기 전에 [[창팝위키:편집지침|편집지침]]을 읽어주세요. 편집 연습은 사용자 문서 또는 [[창팝위키:연습장|연습장]]에서 하실 수 있습니다.
+      <text bytes="2745" sha1="lqzmd8ebemsnyww35fyx3wdr07tui7q" xml:space="preserve">{{창팝위키 둘러보기}}
+창팝위키의 기여 포털입니다.
 
-== 가사만 등록하기 ==
+처음 오셨다면 [[도움말:창팝위키에 기여하기]]를 읽어 보세요.
+
+== 가사 등록 ==
+
+곡 문서가 없는 경우에 아래 박스를 이용하세요. 곡 문서가 있다면 해당 문서에서 가사를 추가하는 것이 더 편합니다.
 
 아래 입력칸에 가사를 등록할 곡의 제목을 입력하고 '가사 등록하기' 버튼을 누르면 가사 문서 생성 페이지로 연결됩니다. 
 
@@ -2861,15 +2888,11 @@ placeholder=등록할 곡 제목 입력...
 break=no
 &lt;/inputbox&gt;
 
-=== 가사 문서의 본 문서 만들기 ===
+기여할 문서 찾기:
+* [[특수:가사만있는문서|가사 문서만 있고 본 문서가 없는 문서의 목록]]
+* [[특수:가사없는곡문서|가사가 없는 곡 문서 목록]]
 
-가사만 있는 문서의 본 문서 추가를 도와주세요. 가사만 있는 문서는 [[특수:가사만있는문서]]에서 확인할 수 있습니다.
-
-== 양식으로 편집 ==
-
-위키 편집 방법을 모르시나요? 창팝위키에서는 양식 확장을 통해 양식이 있는 유형의 문서에서는 직접 텍스트 수정 없이 문서의 속성을 편리하게 편집할 수 있습니다. 아래 칸에 문서 제목을 입력하고 '만들거나 편집' 버튼을 누르면 양식으로 편집 창이 뜨게 됩니다. 혹은 이미 존재하는 문서에서 '양식으로 편집' 버튼을 사용할 수도 있습니다. 
-
-양식으로 편집은 문서의 여러 속성을 편하게 편집하기 위한 것으로, 추가하고 싶은 글 내용이 있다면 물론 문서를 만든 후 일반 편집에서 자유롭게 추가 가능합니다.
+== 양식이 있는 문서 만들기 ==
 
 === 창팝 문서 ===
 {{#forminput: form = 창팝
@@ -2898,16 +2921,33 @@ break=no
 }}
 * [[특수:쿼리실행/제작자|제작자 양식 미리보기]]
 * [[본보기:제작자|제작자 문서 본보기]]
-* [[창팝위키:데이터 저장용 임시 문서/제작자]] - 개별 문서화되기 전의 제작자 정보를 한 문서에 몰아넣기 위한 임시 문서
 
 == 기타 문서 ==
 일반 개념과 같이 양식이 없는 문서의 경우, 문서 이름을 검색하고 빨간 링크를 클릭해 직접 만들 수 있습니다.
+
+=== 만들거나 보강이 필요할만한 일반 문서 추천 ===
+
+* [[창팝]]
+* [[창드컵]]
+* [[신창섭]]
+* [[쌀숭이]]
+* [[김창섭]]
+* [[리선족]]
+* [[리 미제라블]]
+* [[메이플스토리 리부트 갤러리]]
+* [[창팝 유니버스]]
+* [[창팝노래방]]
+* [[RBT Music Records]]
+* [[복면창팝]]
+* [[인디창팝 페스티벌]]
+* [[창낳대]]
+* [[창타포트]]
 
 == 다른 기여 ==
 일반 문서 뿐만 아니라 틀, 도움말 등 관리 관련 문서 또한 기여를 환영합니다. 문서 이동, 삭제 등 권한 문제로 불가능한 작업이 있다면 [[창팝위키:선착장|선착장]]에 문의를 남겨 주세요.
 
 [[분류:창팝위키]]</text>
-      <sha1>0o9yxu0k3ghs3v56ejur37kwfnkagoo</sha1>
+      <sha1>lqzmd8ebemsnyww35fyx3wdr07tui7q</sha1>
     </revision>
   </page>
   <page>
@@ -6435,28 +6475,28 @@ span.comment {
     <ns>4</ns>
     <id>152</id>
     <revision>
-      <id>154</id>
-      <timestamp>2025-06-14T13:47:04Z</timestamp>
+      <id>3103</id>
+      <parentid>154</parentid>
+      <timestamp>2026-12-20T15:45:48Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <comment>새 문서:  == 수집하는 개인정보 ==  * '''사용자 이름''': 계정을 만드는 경우. * '''비밀번호''': 계정을 만드는 경우. 미디어위키 시스템에 따라 해싱하여 보관됩니다. * '''이메일'''(선택): 계정을 만드는 경우. * '''IP''': 비로그인 편집 시 모두가 볼 수 있게 기록됩니다. 로그인 사용자의 IP 주소는 관리자만 볼 수 있습니다.  == 수집 목적 ==  시스템상 계정 관리 및 사용자 구분을...</comment>
-      <origin>154</origin>
+      <comment>임시 계정 도입 후로 IP는 드러나지 않기에 오래된 내용 수정</comment>
+      <origin>3103</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="507" sha1="iy90f6uhk0rlibowa10fylvcwvop13p" xml:space="preserve">
+      <text bytes="393" sha1="nvxtu21d842acid77d3wifl168gv1vz" xml:space="preserve">
 == 수집하는 개인정보 ==
 
 * '''사용자 이름''': 계정을 만드는 경우.
 * '''비밀번호''': 계정을 만드는 경우. 미디어위키 시스템에 따라 해싱하여 보관됩니다.
 * '''이메일'''(선택): 계정을 만드는 경우.
-* '''IP''': 비로그인 편집 시 모두가 볼 수 있게 기록됩니다. 로그인 사용자의 IP 주소는 관리자만 볼 수 있습니다.
 
 == 수집 목적 ==
 
-시스템상 계정 관리 및 사용자 구분을 위하여 수집합니다.</text>
-      <sha1>iy90f6uhk0rlibowa10fylvcwvop13p</sha1>
+시스템상 계정 관리 및 사용자 구분을 위하여 미디어위키 소프트웨어가 수집합니다.</text>
+      <sha1>nvxtu21d842acid77d3wifl168gv1vz</sha1>
     </revision>
   </page>
   <page>
