@@ -162,18 +162,18 @@
     <ns>10</ns>
     <id>4</id>
     <revision>
-      <id>2868</id>
-      <parentid>2479</parentid>
-      <timestamp>2026-09-05T07:56:17Z</timestamp>
+      <id>3107</id>
+      <parentid>2868</parentid>
+      <timestamp>2026-12-23T17:08:10Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>유튜브 영상 썸네일로 maxresdefault 대신 항상 존재하는 mqdefault 이용, {{{고화질썸네일없음}}} 변수 폐기</comment>
-      <origin>2868</origin>
+      <comment>개발 위키에서 옮김 (rev 3729)</comment>
+      <origin>3107</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="5073" sha1="g1zrauehwlmsxdt0kplnb3a0yoc8h8q" xml:space="preserve">&lt;!------------------------------&gt;&lt;includeonly&gt;&lt;!--------------------------------
+      <text bytes="4109" sha1="71gtotguixgiam62wqx4acn1obtc8mm" xml:space="preserve">&lt;!------------------------------&gt;&lt;includeonly&gt;&lt;!--------------------------------
 
 일반 문서 이름공간(ns:0)에서만 적용
 --&gt;{{#만약일치: {{이름공간수}} | 0 | &lt;!-- 
@@ -227,47 +227,7 @@
 {{!}} {{{원곡명}}}{{{원곡명_|}}}
 {{!}}-
 }}
-{{#if: {{#or: {{{공개일|}}} | {{{유튜브Id|}}} }} |
-! 공개일
-{{!}}	{{#시간: Y년 n월 j일 
-		| {{#or: {{{공개일|}}} 
-		  | {{#cargo_query: tables = 유튜브영상
-			| fields = 업로드시각
-			| where = Id={{카고 쿼리 이스케이프| {{{유튜브Id}}} }}
-			| limit = 1
-			| more results text =
-			| no html
-			}}
-		  }} 
-		}}{{{공개일_|}}}
-{{!}}-
-}}
-{{#if: {{{유튜브Id|}}} |
-! 재생 시간
-{{!}}
-	{{#invoke: 시간변환 | seconds_to_m_ss |
-    	{{#cargo_query: tables = 유튜브영상
-		| fields = 재생시간
-		| where = Id={{카고 쿼리 이스케이프| {{{유튜브Id}}} }}
-		| limit = 1
-		| more results text =
-		| no html
-		}}
- 	}}
-{{!}}-
-}}
-{{#if: {{{유튜브Id|}}} |
-! 조회수
-{{!}}
-	{{#cargo_query: tables = 유튜브영상
-	| fields = 유튜브영상.조회수
-	| where = Id={{카고 쿼리 이스케이프| {{{유튜브Id}}} }}
-	| order by = 유튜브영상._ID DESC
-	| limit = 1
-	| more results text =
-	}}회
-{{!}}-
-}}
+{{#invoke: 유튜브 영상 | infobox_rows | {{{유튜브Id|}}} | 공개일 = {{{공개일|}}} | 공개일_ = {{{공개일_|}}} }}
 {{#if: {{{수록컵|}}} |
 ! 수록 창드컵
 {{!}} {{#arraymap: {{{수록컵}}}| {{구분자}} }}
@@ -323,15 +283,7 @@
 | 유튜브Id	= {{{유튜브Id|}}}
 | 제작자		= {{{제작자|}}}
 | 개사여부	= {{{개사여부|}}}
-| 공개일		= {{#or: {{{공개일|}}} 
-		  	  | {{#cargo_query: tables = 유튜브영상
-				| fields = 업로드시각
-				| where = Id={{카고 쿼리 이스케이프| {{{유튜브Id}}} }}
-				| limit = 1
-				| more results text =
-				| no html
-				}}
-			  }} 
+| 공개일		= {{#or: {{{공개일|}}} | {{#if: {{{유튜브Id|}}} | {{#invoke: 유튜브 영상 | published | {{{유튜브Id}}} }} }} }}
 }}&lt;!--
 
 -- 공동제작 테이블 저장
@@ -375,7 +327,7 @@
 &lt;!--
 
 --------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
-      <sha1>g1zrauehwlmsxdt0kplnb3a0yoc8h8q</sha1>
+      <sha1>71gtotguixgiam62wqx4acn1obtc8mm</sha1>
     </revision>
   </page>
   <page>
@@ -3138,26 +3090,22 @@ $wgExternalDataSources['유튜브'] = [
     <ns>10</ns>
     <id>76</id>
     <revision>
-      <id>350</id>
-      <parentid>183</parentid>
-      <timestamp>2025-06-27T11:18:32Z</timestamp>
+      <id>3106</id>
+      <parentid>350</parentid>
+      <timestamp>2026-12-23T17:08:01Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>350</origin>
+      <comment>개발 위키에서 옮김 (rev 3728)</comment>
+      <origin>3106</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="1886" sha1="4xb1kfriodwwjwazstwssiyujlfor99" xml:space="preserve">&lt;div style="overflow: hidden; max-width: 640px; border: 1px solid var(--border-color-subtle, #c8ccd1); background-color: var(--background-color-interactive-subtle, #f8f9fa); padding: 6px 6px 2px 6px"&gt;{{#ev: youtube
+      <text bytes="1244" sha1="hojfgcm4frhcqn5t2sxpl7wrxycw2j7" xml:space="preserve">&lt;div style="overflow: hidden; max-width: 640px; border: 1px solid var(--border-color-subtle, #c8ccd1); background-color: var(--background-color-interactive-subtle, #f8f9fa); padding: 6px 6px 2px 6px"&gt;{{#ev: youtube
 | id = {{{Id}}}
 | description = 
 {{#or: {{{설명|}}} 
-   | {{#tag: nowiki |
-       {{#external_value: $.items[0].snippet.title
-       | source = 유튜브
-       | id = {{{Id}}}
-       }}
-	 }}
+   | {{#invoke: 유튜브 영상 | title | {{{Id}}} }}
 }}
 | autoresize = center}}&lt;/div&gt;&lt;!--
 --------------------------------&gt;&lt;includeonly&gt;&lt;!--------------------------------
@@ -3165,37 +3113,7 @@ $wgExternalDataSources['유튜브'] = [
 일반 문서 이름공간(0)에서만 테이블 저장
 --&gt;{{#ifeq: {{이름공간수}} | 0 |
 
-{{#cargo_store: _table = 유튜브영상
- 
-| Id = {{{Id}}}
-
-| 제목 = 
-  {{#external_value: $.items[0].snippet.title
-  | source = 유튜브
-  | id = {{{Id}}}
-  }}
-  
-| 재생시간 =
-  {{#invoke: 시간변환 | iso8601_duration_to_seconds
-  | duration = 
-    {{#external_value: $.items[0].contentDetails.duration
-    | source = 유튜브
-    | id = {{{Id}}} 
-    }}
-  }}
-
-| 조회수 =
-  {{#external_value: $.items[0].statistics.viewCount
-  | source = 유튜브
-  | id = {{{Id}}}
-  }}
-
-| 업로드시각 =
-  {{#external_value: $.items[0].snippet.publishedAt
-  | source = 유튜브
-  | id = {{{Id}}}
-  }}
-}}
+{{#invoke: 유튜브 영상 | store | {{{Id}}} }}
 
 |}}&lt;!--
 
@@ -3224,7 +3142,7 @@ $wgExternalDataSources['유튜브'] = [
 
 --------------------------------&gt;&lt;/noinclude&gt;&lt;!---------------------------------
 --&gt;</text>
-      <sha1>4xb1kfriodwwjwazstwssiyujlfor99</sha1>
+      <sha1>hojfgcm4frhcqn5t2sxpl7wrxycw2j7</sha1>
     </revision>
   </page>
   <page>
@@ -96948,6 +96866,160 @@ Want Nothing Chase Illusions</text>
 }}
 [[분류:창드컵 수록곡]]</text>
       <sha1>4xx86amqoqg7zbufj885hwi5baoigf9</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>모듈:유튜브 영상</title>
+    <ns>828</ns>
+    <id>2719</id>
+    <revision>
+      <id>3105</id>
+      <timestamp>2026-12-23T17:07:52Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>개발 위키에서 옮김 (rev 3727)</comment>
+      <origin>3105</origin>
+      <model>Scribunto</model>
+      <format>text/plain</format>
+      <text bytes="5539" sha1="g9yq9d754hrw77c725kol4sgw9gbelc" xml:space="preserve">-- 유튜브 영상의 제목, 재생시간, 조회수, 업로드 시각을 불러와 출력하거나 카고 테이블에 저장합니다.
+--
+-- 통계 서비스(ChangpopWiki/youtube-stat-keeper)의 기록을 먼저 쓰고, 아직 기록이 없는 새 영상이면 유튜브에서 조회합니다.
+-- 삭제된 영상은 통계 서비스에 마지막으로 기록된 값이 나옵니다. 둘 다 없으면 "알 수 없음"으로 표시하거나 빈 값을 저장합니다.
+--
+-- 문서 하나에서 같은 영상을 여러 번 불러와도 실제 호출은 한 번만 합니다. 서비스가 응답하지 않으면 영상마다
+-- $wgApiuntoSources에 적은 timeout만큼 늦게 열립니다.
+
+local p = {}
+
+local CONFIG = {
+	statsSource   = "유튜브통계", -- LocalSettings.php의 $wgApiuntoSources 키
+	youtubeSource = "유튜브",
+	cargoTable    = "유튜브영상",
+	unknown       = "알 수 없음",
+}
+
+local lang = mw.getContentLanguage()
+
+-- ── 불러오기 ──────────────────────────────────────────────
+
+-- 실패하면 Apiunto가 JSON이 아닌 안내 문구를 반환하므로, 해석할 수 없으면 nil을 반환합니다.
+local function fetchJson(source, path, query)
+	local ok, data = pcall(mw.text.jsonDecode, mw.ext.Apiunto.fetch(source, path, query))
+	if ok and type(data) == "table" then return data end
+	return nil
+end
+
+local function loadFromStats(id)
+	local video = fetchJson(CONFIG.statsSource, "videos/" .. id)
+	if not video or not video.title then return nil end
+	return {
+		title     = video.title,
+		seconds   = video.durationSeconds,
+		views     = video.viewCount,
+		published = video.publishedAt,
+	}
+end
+
+local function loadFromYoutube(id)
+	local response = fetchJson(CONFIG.youtubeSource, "videos", {
+		part = "snippet,contentDetails,statistics",
+		id   = id,
+	})
+	local item = response and response.items and response.items[1]
+	if not item then return nil end
+
+	local duration = require("모듈:시간변환").iso8601_duration_to_seconds({
+		args = { duration = item.contentDetails.duration or "" },
+	})
+	return {
+		title     = item.snippet.title,
+		seconds   = tonumber(duration),
+		views     = tonumber(item.statistics.viewCount),
+		published = item.snippet.publishedAt,
+	}
+end
+
+-- 값이 없으면 빈 테이블을 반환합니다.
+local function load(id)
+	-- 형식을 검사해 ../ 등으로 다른 주소를 호출하지 못하게 합니다.
+	if not mw.ustring.match(id, "^[%w_-]+$") then return {} end
+	return loadFromStats(id) or loadFromYoutube(id) or {}
+end
+
+-- ── 형식 ──────────────────────────────────────────────────
+
+local function trim(value)
+	return mw.text.trim(value or "")
+end
+
+-- UTC로 된 업로드 시각을 한국 시각으로 바꿉니다.
+local function toLocalTime(format, published)
+	return published and lang:formatDate(format, published, true)
+end
+
+-- 편집자가 직접 적은 날짜. 날짜로 해석할 수 없으면 적은 그대로 출력합니다.
+local function formatGivenDate(date)
+	local ok, formatted = pcall(function() return lang:formatDate("Y년 n월 j일", date) end)
+	return ok and formatted or date
+end
+
+-- ── #invoke로 호출하는 함수 ───────────────────────────────
+
+-- 영상의 제목. 불러오지 못하면 문서 이름을 출력합니다.
+-- {{#invoke: 유튜브 영상 | title | Id }}
+function p.title(frame)
+	local video = load(trim(frame.args[1]))
+	return mw.text.nowiki(video.title or mw.title.getCurrentTitle().text)
+end
+
+-- 업로드 시각(한국 시각). 불러오지 못하면 아무것도 출력하지 않습니다.
+-- {{#invoke: 유튜브 영상 | published | Id }}
+function p.published(frame)
+	return toLocalTime("Y-m-d H:i:s", load(trim(frame.args[1])).published) or ""
+end
+
+-- 카고 테이블에 저장합니다. 불러오지 못한 값은 비워 둡니다.
+-- {{#invoke: 유튜브 영상 | store | Id }}
+function p.store(frame)
+	local id = trim(frame.args[1])
+	local video = load(id)
+	return frame:callParserFunction("#cargo_store", {
+		"_table=" .. CONFIG.cargoTable, -- 콜론 바로 뒤의 인자는 이름 없이 넘겨야 합니다.
+		["Id"]       = id,
+		["제목"]       = video.title or "",
+		["재생시간"]     = video.seconds or "",
+		["조회수"]      = video.views or "",
+		["업로드시각"]    = toLocalTime("Y-m-d H:i:s", video.published) or "",
+	})
+end
+
+-- 정보상자의 공개일, 재생 시간, 조회수 행
+-- {{#invoke: 유튜브 영상 | infobox_rows | Id | 공개일 = 직접 적은 날짜 | 공개일_ = 공개일 뒤에 붙일 내용 }}
+function p.infobox_rows(frame)
+	local id, givenDate = trim(frame.args[1]), trim(frame.args["공개일"])
+	local video = id ~= "" and load(id) or {}
+	local rows = {}
+
+	local function addRow(name, value)
+		table.insert(rows, "! " .. name .. "\n| " .. (value or CONFIG.unknown) .. "\n|-")
+	end
+
+	if givenDate ~= "" or id ~= "" then
+		local date = givenDate ~= "" and formatGivenDate(givenDate) or toLocalTime("Y년 n월 j일", video.published)
+		addRow("공개일", (date or CONFIG.unknown) .. trim(frame.args["공개일_"]))
+	end
+	if id ~= "" then
+		addRow("재생 시간", video.seconds and require("모듈:시간변환").seconds_to_m_ss(video.seconds))
+		addRow("조회수", video.views and lang:formatNum(video.views) .. "회")
+	end
+
+	return "\n" .. table.concat(rows, "\n")
+end
+
+return p</text>
+      <sha1>g9yq9d754hrw77c725kol4sgw9gbelc</sha1>
     </revision>
   </page>
 </mediawiki>
