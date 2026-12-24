@@ -162,24 +162,27 @@
     <ns>10</ns>
     <id>4</id>
     <revision>
-      <id>3107</id>
-      <parentid>2868</parentid>
-      <timestamp>2026-12-23T17:08:10Z</timestamp>
+      <id>3109</id>
+      <parentid>3107</parentid>
+      <timestamp>2026-12-24T18:23:46Z</timestamp>
       <contributor>
         <username>창팝위키봇</username>
         <id>51</id>
       </contributor>
-      <comment>개발 위키에서 옮김 (rev 3729)</comment>
-      <origin>3107</origin>
+      <comment>개발 위키에서 옮김 (rev 3731)</comment>
+      <origin>3109</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="4109" sha1="71gtotguixgiam62wqx4acn1obtc8mm" xml:space="preserve">&lt;!------------------------------&gt;&lt;includeonly&gt;&lt;!--------------------------------
+      <text bytes="4264" sha1="dmrz5c25f9gbyjyf3bckx4eanmq1bmg" xml:space="preserve">&lt;!------------------------------&gt;&lt;includeonly&gt;&lt;!--------------------------------
 
 일반 문서 이름공간(ns:0)에서만 적용
 --&gt;{{#만약일치: {{이름공간수}} | 0 | &lt;!-- 
 
 -- 짧은설명 지정 --&gt; 
 {{SHORTDESC: {{#if: {{{제작자|}}} | {{{제작자}}}{{#if: {{{공동제작자|}}} | , {{{공동제작자}}} }}의 }} {{#if: {{#invoke:부울변환|main| {{{개사여부|}}} }} | 개사&amp;nbsp;}}창팝 }} &lt;!-- 
+
+-- 대표 이미지 지정 --&gt;
+{{#if: {{{유튜브Id|}}} | {{#대표이미지: {{#invoke: 유튜브 영상 | thumbnail | {{{유튜브Id}}} }} }} }} &lt;!-- 
 
 -- 분류 지정 --&gt;
 [[분류:창팝]] &lt;!-- 
@@ -327,7 +330,7 @@
 &lt;!--
 
 --------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
-      <sha1>71gtotguixgiam62wqx4acn1obtc8mm</sha1>
+      <sha1>dmrz5c25f9gbyjyf3bckx4eanmq1bmg</sha1>
     </revision>
   </page>
   <page>
@@ -36289,17 +36292,18 @@ Sorry 미안해
     <ns>10</ns>
     <id>721</id>
     <revision>
-      <id>1105</id>
-      <timestamp>2025-11-12T12:07:06Z</timestamp>
+      <id>3110</id>
+      <parentid>1105</parentid>
+      <timestamp>2026-12-24T18:23:56Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: &lt;!------------------------------&gt;&lt;includeonly&gt;&lt;!--------------------------------  일반 문서 이름공간(ns:0)에서만 적용 --&gt;{{#만약일치: {{이름공간수}} | 0 | &lt;!--   -- 짧은설명 지정 --&gt;  {{SHORTDESC: 제작자}} &lt;!--   -- 분류 지정 --&gt; [[분류:제작자]] &lt;!--   메인 이름공간이 아니라면, 분류가 삽입되지 않으므로 '양식으로 편집' 표시를 위해 직접 지정 --&gt; | {{#default_form:제작자}}  }} &lt;!--  --&gt;{{#if: {{{대표...</comment>
-      <origin>1105</origin>
+      <comment>개발 위키에서 옮김 (rev 3732)</comment>
+      <origin>3110</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="3914" sha1="gzu1ywufdmb0o4dx3uo7tcf8chb3h7k" xml:space="preserve">&lt;!------------------------------&gt;&lt;includeonly&gt;&lt;!--------------------------------
+      <text bytes="4095" sha1="q1pqnfgdb9wgpxbpkkcd6hn54xbu1xz" xml:space="preserve">&lt;!------------------------------&gt;&lt;includeonly&gt;&lt;!--------------------------------
 
 일반 문서 이름공간(ns:0)에서만 적용
 --&gt;{{#만약일치: {{이름공간수}} | 0 | &lt;!-- 
@@ -36355,6 +36359,9 @@ Sorry 미안해
 	}}
 }}
 }}&lt;!--  
+
+일반 문서 이름공간(ns:0)에서만 대표 이미지 지정
+--&gt;{{#만약일치: {{이름공간수}} | 0 | {{#대표이미지: {{#var: 유튜브프로필사진Url}} }} }}&lt;!--
 
 실제로 보이는 영역 (정보상자 부분)
 --&gt;{{#ifeq: {{상위문서이름}} | 데이터 저장용 임시 문서 
@@ -36414,7 +36421,7 @@ Sorry 미안해
 &lt;!--
 
 --------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
-      <sha1>gzu1ywufdmb0o4dx3uo7tcf8chb3h7k</sha1>
+      <sha1>q1pqnfgdb9wgpxbpkkcd6hn54xbu1xz</sha1>
     </revision>
   </page>
   <page>
@@ -96873,17 +96880,18 @@ Want Nothing Chase Illusions</text>
     <ns>828</ns>
     <id>2719</id>
     <revision>
-      <id>3105</id>
-      <timestamp>2026-12-23T17:07:52Z</timestamp>
+      <id>3108</id>
+      <parentid>3105</parentid>
+      <timestamp>2026-12-24T18:23:36Z</timestamp>
       <contributor>
         <username>창팝위키봇</username>
         <id>51</id>
       </contributor>
-      <comment>개발 위키에서 옮김 (rev 3727)</comment>
-      <origin>3105</origin>
+      <comment>개발 위키에서 옮김 (rev 3734)</comment>
+      <origin>3108</origin>
       <model>Scribunto</model>
       <format>text/plain</format>
-      <text bytes="5539" sha1="g9yq9d754hrw77c725kol4sgw9gbelc" xml:space="preserve">-- 유튜브 영상의 제목, 재생시간, 조회수, 업로드 시각을 불러와 출력하거나 카고 테이블에 저장합니다.
+      <text bytes="6170" sha1="p7vfnewwokhoprwciif897pee7ni1ql" xml:space="preserve">-- 유튜브 영상의 제목, 재생시간, 조회수, 업로드 시각을 불러와 출력하거나 카고 테이블에 저장합니다.
 --
 -- 통계 서비스(ChangpopWiki/youtube-stat-keeper)의 기록을 먼저 쓰고, 아직 기록이 없는 새 영상이면 유튜브에서 조회합니다.
 -- 삭제된 영상은 통계 서비스에 마지막으로 기록된 값이 나옵니다. 둘 다 없으면 "알 수 없음"으로 표시하거나 빈 값을 저장합니다.
@@ -96919,6 +96927,10 @@ local function loadFromStats(id)
 		seconds   = video.durationSeconds,
 		views     = video.viewCount,
 		published = video.publishedAt,
+		-- 아직 기록이 없으면 대부분의 영상에 있는 크기를 씁니다.
+		thumbnail = video.status == "Available"
+			and (video.thumbnailUrl or "https://i.ytimg.com/vi/" .. id .. "/sddefault.jpg")
+			or nil,
 	}
 end
 
@@ -96933,11 +96945,14 @@ local function loadFromYoutube(id)
 	local duration = require("모듈:시간변환").iso8601_duration_to_seconds({
 		args = { duration = item.contentDetails.duration or "" },
 	})
+	local thumbnails = item.snippet.thumbnails or {}
+	local thumbnail = thumbnails.maxres or thumbnails.standard or thumbnails.high
 	return {
 		title     = item.snippet.title,
 		seconds   = tonumber(duration),
 		views     = tonumber(item.statistics.viewCount),
 		published = item.snippet.publishedAt,
+		thumbnail = thumbnail and thumbnail.url,
 	}
 end
 
@@ -96980,6 +96995,12 @@ function p.published(frame)
 	return toLocalTime("Y-m-d H:i:s", load(trim(frame.args[1])).published) or ""
 end
 
+-- 썸네일 주소. 삭제되었거나 비공개인 영상이면 아무것도 출력하지 않습니다.
+-- {{#invoke: 유튜브 영상 | thumbnail | Id }}
+function p.thumbnail(frame)
+	return load(trim(frame.args[1])).thumbnail or ""
+end
+
 -- 카고 테이블에 저장합니다. 불러오지 못한 값은 비워 둡니다.
 -- {{#invoke: 유튜브 영상 | store | Id }}
 function p.store(frame)
@@ -97019,7 +97040,7 @@ function p.infobox_rows(frame)
 end
 
 return p</text>
-      <sha1>g9yq9d754hrw77c725kol4sgw9gbelc</sha1>
+      <sha1>p7vfnewwokhoprwciif897pee7ni1ql</sha1>
     </revision>
   </page>
 </mediawiki>
