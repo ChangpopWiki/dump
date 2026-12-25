@@ -3681,16 +3681,18 @@ console.log('EditTools 스크립트 시작');
     <ns>10</ns>
     <id>89</id>
     <revision>
-      <id>89</id>
-      <timestamp>2025-06-06T09:25:28Z</timestamp>
+      <id>3112</id>
+      <parentid>89</parentid>
+      <timestamp>2026-12-25T17:11:04Z</timestamp>
       <contributor>
-        <username>imported&gt;관리자</username>
-        <id>0</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>89</origin>
+      <comment>개발 위키에서 옮김 (rev 2870)</comment>
+      <origin>3112</origin>
       <model>sanitized-css</model>
       <format>text/css</format>
-      <text bytes="2583" sha1="qfxwxfjxu7nol9u0kwmxnbni1cb58y1" xml:space="preserve">.ts-doc-sandbox .mbox-image	{
+      <text bytes="2577" sha1="8zrbajm8kfaya5e8q9361i3qm5ja67j" xml:space="preserve">.ts-doc-sandbox .mbox-image	{
 	padding:.75em 0 .75em .75em;
 }
 	
@@ -3717,7 +3719,7 @@ console.log('EditTools 스크립트 시작');
 	padding-left: 30px;
 	background: center left / 24px 24px no-repeat;
 	/* @noflip */
-	background-image: url( https://upload.wikimedia.org/wikipedia/commons/f/fb/OOjs_UI_icon_puzzle-ltr.svg );
+	background-image: url( https://upload.wikimedia.org/wikipedia/commons/5/59/Codex_icon_puzzle.svg );
 	height: 24px;
 	line-height: 24px;
 	font-weight: 600;
@@ -3807,7 +3809,7 @@ html.skin-theme-clientpref-night .ts-doc-footer {
 		background-color: #1b223d;
 	}
 }</text>
-      <sha1>qfxwxfjxu7nol9u0kwmxnbni1cb58y1</sha1>
+      <sha1>8zrbajm8kfaya5e8q9361i3qm5ja67j</sha1>
     </revision>
   </page>
   <page>
@@ -93555,24 +93557,25 @@ ul.mw--navbox-row-list li:not(:last-child)::after {
     <ns>10</ns>
     <id>2627</id>
     <revision>
-      <id>2964</id>
-      <timestamp>2026-10-04T14:07:38Z</timestamp>
+      <id>3111</id>
+      <parentid>2964</parentid>
+      <timestamp>2026-12-25T17:10:54Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: &lt;!------------------------------&gt;&lt;onlyinclude&gt;&lt;!--------------------------------   --&gt;&lt;usestyle src="둘러보기 상자.css" /&gt;&lt;!--   --&gt;&lt;usescript src="Collapsible-animation.js" /&gt;&lt;!--     --&gt;&lt;div style="clear: both;"&gt;&lt;/div&gt;&lt;!--     --&gt;&lt;div class="mw--navbox mw-collapsible {{#if: {{부울변환| {{{펼치기|}}} }} | | mw-collapsed }}"&gt; 		&lt;div class="mw-collapsible-toggle"&gt; 			&lt;div&gt; 				&lt;div class="mw--navbox-title"&gt;{{{제목}}}&lt;/div&gt; 				&lt;div class="mw--navbox-desc"&gt;{{{설명...</comment>
-      <origin>2964</origin>
+      <comment>개발 위키에서 옮김 (rev 3756)</comment>
+      <origin>3111</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="987" sha1="dmxvzuwp7o5ett2nr9gt4dii9g9ttyk" xml:space="preserve">&lt;!------------------------------&gt;&lt;onlyinclude&gt;&lt;!--------------------------------
+      <text bytes="1013" sha1="kj4runzpcxlf43gcuwvxhf7iv6e93ix" xml:space="preserve">&lt;!------------------------------&gt;&lt;onlyinclude&gt;&lt;!--------------------------------
 
  --&gt;&lt;usestyle src="둘러보기 상자.css" /&gt;&lt;!-- 
  --&gt;&lt;usescript src="Collapsible-animation.js" /&gt;&lt;!-- 
  
  --&gt;&lt;div style="clear: both;"&gt;&lt;/div&gt;&lt;!-- 
  
- --&gt;&lt;div class="mw--navbox mw-collapsible {{#if: {{부울변환| {{{펼치기|}}} }} | | mw-collapsed }}"&gt;
+ --&gt;&lt;div class="mw--navbox navigation-not-searchable mw-collapsible {{#if: {{부울변환| {{{펼치기|}}} }} | | mw-collapsed }}"&gt;
 		&lt;div class="mw-collapsible-toggle"&gt;
 			&lt;div&gt;
 				&lt;div class="mw--navbox-title"&gt;{{{제목}}}&lt;/div&gt;
@@ -93590,7 +93593,7 @@ ul.mw--navbox-row-list li:not(:last-child)::after {
 --&gt;{{설명문서}}[[분류:둘러보기 틀]]&lt;!--
 
 --------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
-      <sha1>dmxvzuwp7o5ett2nr9gt4dii9g9ttyk</sha1>
+      <sha1>kj4runzpcxlf43gcuwvxhf7iv6e93ix</sha1>
     </revision>
   </page>
   <page>
