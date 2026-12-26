@@ -2484,17 +2484,18 @@ break = no
     <ns>0</ns>
     <id>61</id>
     <revision>
-      <id>2969</id>
-      <parentid>979</parentid>
-      <timestamp>2026-10-04T14:33:01Z</timestamp>
+      <id>3133</id>
+      <parentid>2969</parentid>
+      <timestamp>2026-12-26T12:42:06Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2969</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3861)</comment>
+      <origin>3133</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="343" sha1="464v33rxtdjh4zdvqx6lgbdk2j8oloa" xml:space="preserve">{{문서:창드컵
+      <text bytes="404" sha1="8hw9dk46fmzhf5r9ymw3l811qn5wh3p" xml:space="preserve">{{문서:창드컵
 |PikuId=8uVWvb
 |강=32
 |유형=엄선작 2024
@@ -2510,9 +2511,12 @@ break = no
 }}
 {{수록곡 표}}
 
+=== 가사 모음 ===
+{{창드컵 수록곡 가사 모음}}
+
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>464v33rxtdjh4zdvqx6lgbdk2j8oloa</sha1>
+      <sha1>8hw9dk46fmzhf5r9ymw3l811qn5wh3p</sha1>
     </revision>
   </page>
   <page>
@@ -11032,17 +11036,18 @@ Six Seven Eight Night
     <ns>0</ns>
     <id>242</id>
     <revision>
-      <id>2970</id>
-      <parentid>1066</parentid>
-      <timestamp>2026-10-04T14:33:17Z</timestamp>
+      <id>3134</id>
+      <parentid>2970</parentid>
+      <timestamp>2026-12-26T12:42:16Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2970</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3859)</comment>
+      <origin>3134</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="321" sha1="gppc1jf84h5vbjnafix83k7h9gewowy" xml:space="preserve">{{문서:창드컵
+      <text bytes="330" sha1="i085aa97335n0rrel11h974u3vkx0fl" xml:space="preserve">{{문서:창드컵
 |PikuId=2SQfBZ
 |강=32
 |유형=엄선작 2024
@@ -11057,11 +11062,11 @@ Six Seven Eight Night
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>gppc1jf84h5vbjnafix83k7h9gewowy</sha1>
+      <sha1>i085aa97335n0rrel11h974u3vkx0fl</sha1>
     </revision>
   </page>
   <page>
@@ -11069,17 +11074,18 @@ Six Seven Eight Night
     <ns>0</ns>
     <id>243</id>
     <revision>
-      <id>2971</id>
-      <parentid>1778</parentid>
-      <timestamp>2026-10-04T14:33:41Z</timestamp>
+      <id>3135</id>
+      <parentid>2971</parentid>
+      <timestamp>2026-12-26T12:42:26Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2971</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3858)</comment>
+      <origin>3135</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="371" sha1="q3n0cwlxhe4lmzp8g7w998k37emi5xz" xml:space="preserve">{{문서:창드컵
+      <text bytes="380" sha1="gtg7m9w0h9cszrsoc3a27eboud7yjsw" xml:space="preserve">{{문서:창드컵
 |명칭=2024년 3편
 |PikuId=7WAT6S
 |강=32
@@ -11095,11 +11101,11 @@ Six Seven Eight Night
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>q3n0cwlxhe4lmzp8g7w998k37emi5xz</sha1>
+      <sha1>gtg7m9w0h9cszrsoc3a27eboud7yjsw</sha1>
     </revision>
   </page>
   <page>
@@ -11107,17 +11113,18 @@ Six Seven Eight Night
     <ns>0</ns>
     <id>244</id>
     <revision>
-      <id>2972</id>
-      <parentid>1193</parentid>
-      <timestamp>2026-10-04T14:33:54Z</timestamp>
+      <id>3136</id>
+      <parentid>2972</parentid>
+      <timestamp>2026-12-26T12:42:37Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2972</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3860)</comment>
+      <origin>3136</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="350" sha1="5lfynm20yc9cesirncigusibp7q2pqt" xml:space="preserve">{{문서:창드컵
+      <text bytes="359" sha1="0o2d7ayniyfes1gincwjzgarjvgpey1" xml:space="preserve">{{문서:창드컵
 |PikuId=7QKFbB
 |강=32
 |유형=엄선작 2024
@@ -11132,11 +11139,11 @@ Six Seven Eight Night
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>5lfynm20yc9cesirncigusibp7q2pqt</sha1>
+      <sha1>0o2d7ayniyfes1gincwjzgarjvgpey1</sha1>
     </revision>
   </page>
   <page>
@@ -13370,17 +13377,18 @@ Yes i'm Plastic Star</text>
     <ns>0</ns>
     <id>283</id>
     <revision>
-      <id>2975</id>
-      <parentid>1190</parentid>
-      <timestamp>2026-10-04T14:34:25Z</timestamp>
+      <id>3139</id>
+      <parentid>2975</parentid>
+      <timestamp>2026-12-26T12:43:07Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2975</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3864)</comment>
+      <origin>3139</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="351" sha1="2mbo1bdmql1farwz2oyyal7liv2zn7u" xml:space="preserve">{{문서:창드컵
+      <text bytes="360" sha1="qkpnnc0ktnoo2yc7xvyhcgztq1litd1" xml:space="preserve">{{문서:창드컵
 |PikuId=1lZX0K
 |강=32
 |유형=엄선작 2025
@@ -13396,11 +13404,11 @@ Yes i'm Plastic Star</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>2mbo1bdmql1farwz2oyyal7liv2zn7u</sha1>
+      <sha1>qkpnnc0ktnoo2yc7xvyhcgztq1litd1</sha1>
     </revision>
   </page>
   <page>
@@ -24726,17 +24734,18 @@ I didn't even have time to think about it, 역돌격</text>
     <ns>0</ns>
     <id>496</id>
     <revision>
-      <id>2976</id>
-      <parentid>1139</parentid>
-      <timestamp>2026-10-04T14:34:38Z</timestamp>
+      <id>3140</id>
+      <parentid>2976</parentid>
+      <timestamp>2026-12-26T12:43:18Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2976</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3865)</comment>
+      <origin>3140</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="693" sha1="dm2vi3akce50wx3qpnapzujjzzah3k8" xml:space="preserve">{{문서:창드컵
+      <text bytes="702" sha1="2g4llzvt7u1bqarccd9s56r3h429ptb" xml:space="preserve">{{문서:창드컵
 |PikuId=5XFISn
 |강=32
 |유형=엄선작 2025
@@ -24755,11 +24764,11 @@ I didn't even have time to think about it, 역돌격</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>dm2vi3akce50wx3qpnapzujjzzah3k8</sha1>
+      <sha1>2g4llzvt7u1bqarccd9s56r3h429ptb</sha1>
     </revision>
   </page>
   <page>
@@ -28125,23 +28134,23 @@ Nowhere left for them to hide
     <ns>3200</ns>
     <id>552</id>
     <revision>
-      <id>822</id>
-      <timestamp>2025-08-20T11:18:27Z</timestamp>
+      <id>3113</id>
+      <parentid>822</parentid>
+      <timestamp>2026-12-26T09:22:40Z</timestamp>
       <contributor>
-        <username>BF 52</username>
-        <id>16</id>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
       </contributor>
-      <comment>새 문서: 쌀을 팔기 시작한지 벌써 20년  나의 젊은 시절은 그리 사라지고  쌀값 그래프만 보며 보내는 내 인생  네가 만든 세아이 날 죽이고 있어    늘 웃고 있는 네가  날 우울하게 만들어  날 밤새도록 비참하게  만들지 마    내 인생 망치려고, 신창섭  쌀값 망쳐서 날 죽이려고  내 인생 망치려고, 메이플  쌀이 죽고 있잖아, 내 안에서    내 인생 망치려고, 신창섭  시급 망쳐...</comment>
-      <origin>822</origin>
+      <origin>3113</origin>
       <model>text</model>
       <format>text/plain</format>
-      <text bytes="1664" sha1="si1z8b5gqxqrtikpq26ds1cp1yqa4b8" xml:space="preserve">쌀을 팔기 시작한지 벌써 20년
+      <text bytes="1664" sha1="her297lhorotshhear1d6wo6qtn2zq8" xml:space="preserve">쌀을 팔기 시작한지 벌써 20년
 
 나의 젊은 시절은 그리 사라지고
 
 쌀값 그래프만 보며 보내는 내 인생
 
-네가 만든 세아이 날 죽이고 있어
+네가 만든 세상이 날 죽이고 있어
 
 
 
@@ -28252,7 +28261,7 @@ Nowhere left for them to hide
 내 인생을 망쳤어
 
 메이플</text>
-      <sha1>si1z8b5gqxqrtikpq26ds1cp1yqa4b8</sha1>
+      <sha1>her297lhorotshhear1d6wo6qtn2zq8</sha1>
     </revision>
   </page>
   <page>
@@ -31085,17 +31094,18 @@ Not knowing that it was the corpse of a whale they revered</text>
     <ns>0</ns>
     <id>592</id>
     <revision>
-      <id>2977</id>
-      <parentid>1191</parentid>
-      <timestamp>2026-10-04T14:34:48Z</timestamp>
+      <id>3141</id>
+      <parentid>2977</parentid>
+      <timestamp>2026-12-26T12:43:28Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2977</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3867)</comment>
+      <origin>3141</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="375" sha1="4ww8apqzp9kx3x7fr1oemhxylo57tg2" xml:space="preserve">{{문서:창드컵
+      <text bytes="384" sha1="3bwi7qtohyxol459c5rajh3znrmpbzh" xml:space="preserve">{{문서:창드컵
 |PikuId=9TW47d
 |강=32
 |유형=엄선작 2025
@@ -31111,11 +31121,11 @@ Not knowing that it was the corpse of a whale they revered</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>4ww8apqzp9kx3x7fr1oemhxylo57tg2</sha1>
+      <sha1>3bwi7qtohyxol459c5rajh3znrmpbzh</sha1>
     </revision>
   </page>
   <page>
@@ -31907,17 +31917,18 @@ Hey Crowd 더
     <ns>0</ns>
     <id>606</id>
     <revision>
-      <id>2974</id>
-      <parentid>1232</parentid>
-      <timestamp>2026-10-04T14:34:16Z</timestamp>
+      <id>3138</id>
+      <parentid>2974</parentid>
+      <timestamp>2026-12-26T12:42:57Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2974</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3863)</comment>
+      <origin>3138</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="351" sha1="0oyi90vzt0pzekg6epcu099yv1vclod" xml:space="preserve">{{문서:창드컵
+      <text bytes="360" sha1="3xdmtmcbgk8s24zzxkxt1i51bjzdxp2" xml:space="preserve">{{문서:창드컵
 |PikuId=5qcTvB
 |강=32
 |유형=엄선작 2025
@@ -31933,11 +31944,11 @@ Hey Crowd 더
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>0oyi90vzt0pzekg6epcu099yv1vclod</sha1>
+      <sha1>3xdmtmcbgk8s24zzxkxt1i51bjzdxp2</sha1>
     </revision>
   </page>
   <page>
@@ -33602,17 +33613,18 @@ table.dataTable tbody td:has(.mw-Cargoquery--thumbnail) {
     <ns>0</ns>
     <id>651</id>
     <revision>
-      <id>2973</id>
-      <parentid>1231</parentid>
-      <timestamp>2026-10-04T14:34:04Z</timestamp>
+      <id>3137</id>
+      <parentid>2973</parentid>
+      <timestamp>2026-12-26T12:42:47Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2973</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3862)</comment>
+      <origin>3137</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="350" sha1="bkkh6fqqb15dv8lwwtewgf1laodugjo" xml:space="preserve">{{문서:창드컵
+      <text bytes="359" sha1="s3dedivkmicaky8v2bakkgc9q1v4t06" xml:space="preserve">{{문서:창드컵
 |PikuId=6KnXLZ
 |강=32
 |유형=엄선작 2024
@@ -33627,11 +33639,11 @@ table.dataTable tbody td:has(.mw-Cargoquery--thumbnail) {
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>bkkh6fqqb15dv8lwwtewgf1laodugjo</sha1>
+      <sha1>s3dedivkmicaky8v2bakkgc9q1v4t06</sha1>
     </revision>
   </page>
   <page>
@@ -42204,17 +42216,18 @@ And I says "paid fucking tax tax tax tax tax"</text>
     <ns>0</ns>
     <id>876</id>
     <revision>
-      <id>1701</id>
-      <parentid>1700</parentid>
-      <timestamp>2025-12-11T15:14:49Z</timestamp>
+      <id>3149</id>
+      <parentid>1701</parentid>
+      <timestamp>2026-12-26T12:44:50Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>1701</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3874)</comment>
+      <origin>3149</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="234" sha1="86q4pp8pu4njlkz2xwwjijbsyzhklet" xml:space="preserve">{{문서:창드컵
+      <text bytes="243" sha1="f4ul3ob5gi2s052opzy0ui2rctb6363" xml:space="preserve">{{문서:창드컵
 |PikuId=agyjVC
 |강=32
 |유형=계절
@@ -42228,8 +42241,8 @@ And I says "paid fucking tax tax tax tax tax"</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>86q4pp8pu4njlkz2xwwjijbsyzhklet</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>f4ul3ob5gi2s052opzy0ui2rctb6363</sha1>
     </revision>
   </page>
   <page>
@@ -42256,17 +42269,18 @@ And I says "paid fucking tax tax tax tax tax"</text>
     <ns>0</ns>
     <id>878</id>
     <revision>
-      <id>1704</id>
-      <parentid>1703</parentid>
-      <timestamp>2025-12-11T15:17:38Z</timestamp>
+      <id>3154</id>
+      <parentid>1704</parentid>
+      <timestamp>2026-12-26T12:45:41Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>1704</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3881)</comment>
+      <origin>3154</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="234" sha1="3dzmnzrhahv16q4vce2kr7inl7atvhb" xml:space="preserve">{{문서:창드컵
+      <text bytes="243" sha1="s8b967lwqim6h4pxeeej6maq6hgyuk5" xml:space="preserve">{{문서:창드컵
 |PikuId=8xBm3X
 |강=32
 |유형=계절
@@ -42280,8 +42294,8 @@ And I says "paid fucking tax tax tax tax tax"</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>3dzmnzrhahv16q4vce2kr7inl7atvhb</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>s8b967lwqim6h4pxeeej6maq6hgyuk5</sha1>
     </revision>
   </page>
   <page>
@@ -45824,17 +45838,18 @@ please don't undermind my career!!
     <ns>0</ns>
     <id>1166</id>
     <revision>
-      <id>2979</id>
-      <parentid>1899</parentid>
-      <timestamp>2026-10-04T14:35:09Z</timestamp>
+      <id>3143</id>
+      <parentid>2979</parentid>
+      <timestamp>2026-12-26T12:43:48Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2979</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3869)</comment>
+      <origin>3143</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="620" sha1="d5moqjsi7mqcxx8pigcrtw2c99dnoct" xml:space="preserve">{{문서:창드컵
+      <text bytes="629" sha1="hdw1p9x3cvsumdx3ro6gxq399ipu1im" xml:space="preserve">{{문서:창드컵
 |PikuId=6rDaSR
 |강=32
 |유형=엄선작 2026
@@ -45850,11 +45865,11 @@ please don't undermind my career!!
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>d5moqjsi7mqcxx8pigcrtw2c99dnoct</sha1>
+      <sha1>hdw1p9x3cvsumdx3ro6gxq399ipu1im</sha1>
     </revision>
   </page>
   <page>
@@ -47487,17 +47502,18 @@ Makefume</text>
     <ns>0</ns>
     <id>1192</id>
     <revision>
-      <id>2978</id>
-      <parentid>1862</parentid>
-      <timestamp>2026-10-04T14:34:57Z</timestamp>
+      <id>3142</id>
+      <parentid>2978</parentid>
+      <timestamp>2026-12-26T12:43:38Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2978</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3868)</comment>
+      <origin>3142</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="475" sha1="i997yq61gqe1m4ihefdm7ort3j5qekb" xml:space="preserve">{{문서:창드컵
+      <text bytes="484" sha1="jscfidflxj81eqze6yaijtzg9mejee4" xml:space="preserve">{{문서:창드컵
 |PikuId=3KMD3u
 |강=32
 |유형=엄선작 2025
@@ -47514,11 +47530,11 @@ Makefume</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>i997yq61gqe1m4ihefdm7ort3j5qekb</sha1>
+      <sha1>jscfidflxj81eqze6yaijtzg9mejee4</sha1>
     </revision>
   </page>
   <page>
@@ -48639,17 +48655,18 @@ Cherish the memories of now
     <ns>0</ns>
     <id>1227</id>
     <revision>
-      <id>1901</id>
-      <parentid>1900</parentid>
-      <timestamp>2026-03-11T07:24:54Z</timestamp>
+      <id>3153</id>
+      <parentid>1901</parentid>
+      <timestamp>2026-12-26T12:45:31Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>1901</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3878)</comment>
+      <origin>3153</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="755" sha1="cy3cybt8zyc94ximfxtiikh3e2z9g07" xml:space="preserve">{{문서:창드컵
+      <text bytes="764" sha1="g3nzq83l9o2cl71nsr4ibyadpzxgs5c" xml:space="preserve">{{문서:창드컵
 |명칭=사탕컵 (2024)
 |PikuId=3z5CMq
 |강=32
@@ -48670,8 +48687,8 @@ Cherish the memories of now
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>cy3cybt8zyc94ximfxtiikh3e2z9g07</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>g3nzq83l9o2cl71nsr4ibyadpzxgs5c</sha1>
     </revision>
   </page>
   <page>
@@ -48679,17 +48696,18 @@ Cherish the memories of now
     <ns>0</ns>
     <id>1228</id>
     <revision>
-      <id>1903</id>
-      <parentid>1902</parentid>
-      <timestamp>2026-03-11T07:27:47Z</timestamp>
+      <id>3152</id>
+      <parentid>1903</parentid>
+      <timestamp>2026-12-26T12:45:21Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>1903</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3877)</comment>
+      <origin>3152</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="375" sha1="7yogbs20yd0xcmvaoks18p9uii2ger6" xml:space="preserve">{{문서:창드컵
+      <text bytes="384" sha1="rz7aice086k2qqi4wbod1f1dj309bdp" xml:space="preserve">{{문서:창드컵
 |명칭=사탕컵
 |PikuId=8nVY6g
 |강=32
@@ -48705,8 +48723,8 @@ Cherish the memories of now
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>7yogbs20yd0xcmvaoks18p9uii2ger6</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>rz7aice086k2qqi4wbod1f1dj309bdp</sha1>
     </revision>
   </page>
   <page>
@@ -53813,17 +53831,18 @@ All WORK AND NO PLAY</text>
     <ns>0</ns>
     <id>1334</id>
     <revision>
-      <id>2035</id>
-      <timestamp>2026-04-02T11:22:14Z</timestamp>
+      <id>3151</id>
+      <parentid>2035</parentid>
+      <timestamp>2026-12-26T12:45:10Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:창드컵 |PikuId=9SMVwH |강=32 |유형=계절 |오픈날짜=2026-04-01 }}  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === [[/수록곡 가사 모음]]</comment>
-      <origin>2035</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3876)</comment>
+      <origin>3151</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="259" sha1="s43um6yrziy2izor7lhnsf5nmwknefq" xml:space="preserve">{{문서:창드컵
+      <text bytes="268" sha1="onqdsr4fokgckk6evgzfxfydmgssm2a" xml:space="preserve">{{문서:창드컵
 |PikuId=9SMVwH
 |강=32
 |유형=계절
@@ -53838,8 +53857,8 @@ All WORK AND NO PLAY</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>s43um6yrziy2izor7lhnsf5nmwknefq</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>onqdsr4fokgckk6evgzfxfydmgssm2a</sha1>
     </revision>
   </page>
   <page>
@@ -59604,17 +59623,18 @@ Truth flows in song, while you pretend it's right
     <ns>0</ns>
     <id>1959</id>
     <revision>
-      <id>2980</id>
-      <parentid>2264</parentid>
-      <timestamp>2026-10-04T14:35:16Z</timestamp>
+      <id>3144</id>
+      <parentid>2980</parentid>
+      <timestamp>2026-12-26T12:43:59Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2980</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3866)</comment>
+      <origin>3144</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="687" sha1="tgpjok0hzjf2vkxofaxvexg1vdxrn4r" xml:space="preserve">{{문서:창드컵
+      <text bytes="696" sha1="44n9wwes77auimdbw0zngm5afju3t2u" xml:space="preserve">{{문서:창드컵
 |명칭=2026년 2편
 |PikuId=3KBIuY
 |강=32
@@ -59631,11 +59651,11 @@ Truth flows in song, while you pretend it's right
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>tgpjok0hzjf2vkxofaxvexg1vdxrn4r</sha1>
+      <sha1>44n9wwes77auimdbw0zngm5afju3t2u</sha1>
     </revision>
   </page>
   <page>
@@ -69605,17 +69625,18 @@ I'm not 에겐
     <ns>0</ns>
     <id>2213</id>
     <revision>
-      <id>2458</id>
-      <timestamp>2026-06-18T12:45:36Z</timestamp>
+      <id>3156</id>
+      <parentid>2458</parentid>
+      <timestamp>2026-12-26T12:46:02Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:창드컵 |명칭_=&lt;br&gt;창팝 힙합 부문 월드컵 1편 |PikuId=4PXuL6 |강=32 |유형=장르 }}  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === [[/수록곡 가사 모음]]</comment>
-      <origin>2458</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3883)</comment>
+      <origin>3156</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="283" sha1="mughbguhbp8gns7lztgruioh2p8h6fp" xml:space="preserve">{{문서:창드컵
+      <text bytes="292" sha1="nwocln0u4drmujkf84yzlg4e87vz4s1" xml:space="preserve">{{문서:창드컵
 |명칭_=&lt;br&gt;창팝 힙합 부문 월드컵 1편
 |PikuId=4PXuL6
 |강=32
@@ -69630,8 +69651,8 @@ I'm not 에겐
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>mughbguhbp8gns7lztgruioh2p8h6fp</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>nwocln0u4drmujkf84yzlg4e87vz4s1</sha1>
     </revision>
   </page>
   <page>
@@ -69639,17 +69660,18 @@ I'm not 에겐
     <ns>0</ns>
     <id>2214</id>
     <revision>
-      <id>2459</id>
-      <timestamp>2026-06-18T12:46:00Z</timestamp>
+      <id>3157</id>
+      <parentid>2459</parentid>
+      <timestamp>2026-12-26T12:46:12Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:창드컵 |명칭_=&lt;br&gt;창팝 힙합 부문 월드컵 2편 |PikuId=436uYg |강=32 |유형=장르 }}  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === [[/수록곡 가사 모음]]</comment>
-      <origin>2459</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3884)</comment>
+      <origin>3157</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="283" sha1="05d8a7b8ery89hvvad8yv0ak5u7ihx6" xml:space="preserve">{{문서:창드컵
+      <text bytes="292" sha1="l6qo6cjjpakbfdjzrgzcds1z6xunrhv" xml:space="preserve">{{문서:창드컵
 |명칭_=&lt;br&gt;창팝 힙합 부문 월드컵 2편
 |PikuId=436uYg
 |강=32
@@ -69664,8 +69686,8 @@ I'm not 에겐
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>05d8a7b8ery89hvvad8yv0ak5u7ihx6</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>l6qo6cjjpakbfdjzrgzcds1z6xunrhv</sha1>
     </revision>
   </page>
   <page>
@@ -69673,17 +69695,18 @@ I'm not 에겐
     <ns>0</ns>
     <id>2215</id>
     <revision>
-      <id>2460</id>
-      <timestamp>2026-06-18T12:46:21Z</timestamp>
+      <id>3158</id>
+      <parentid>2460</parentid>
+      <timestamp>2026-12-26T12:46:22Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:창드컵 |명칭_=&lt;br&gt;창팝 힙합 부문 월드컵 3편 |PikuId=2eZeg2 |강=32 |유형=장르 }}  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === [[/수록곡 가사 모음]]</comment>
-      <origin>2460</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3885)</comment>
+      <origin>3158</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="283" sha1="qzesvhn9579vrq7d55k5e9vu91b1cbu" xml:space="preserve">{{문서:창드컵
+      <text bytes="292" sha1="o0y3ssoi0po4oedjtu9pvf5djgl1gi8" xml:space="preserve">{{문서:창드컵
 |명칭_=&lt;br&gt;창팝 힙합 부문 월드컵 3편
 |PikuId=2eZeg2
 |강=32
@@ -69698,8 +69721,8 @@ I'm not 에겐
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>qzesvhn9579vrq7d55k5e9vu91b1cbu</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>o0y3ssoi0po4oedjtu9pvf5djgl1gi8</sha1>
     </revision>
   </page>
   <page>
@@ -72036,17 +72059,18 @@ return p</text>
     <ns>0</ns>
     <id>2283</id>
     <revision>
-      <id>2545</id>
-      <timestamp>2026-07-08T13:08:16Z</timestamp>
+      <id>3150</id>
+      <parentid>2545</parentid>
+      <timestamp>2026-12-26T12:45:00Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:창드컵 |PikuId=afYvFT |강=32 |유형=계절 |오픈날짜=2026-07-01 }}  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === [[/수록곡 가사 모음]]</comment>
-      <origin>2545</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3875)</comment>
+      <origin>3150</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="259" sha1="84u5bd9uig0avt92plygepr7gzmaaib" xml:space="preserve">{{문서:창드컵
+      <text bytes="268" sha1="4jeftbpx045vr8tz63yi6x9v6yo5j7o" xml:space="preserve">{{문서:창드컵
 |PikuId=afYvFT
 |강=32
 |유형=계절
@@ -72061,8 +72085,8 @@ return p</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>84u5bd9uig0avt92plygepr7gzmaaib</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>4jeftbpx045vr8tz63yi6x9v6yo5j7o</sha1>
     </revision>
   </page>
   <page>
@@ -85460,17 +85484,18 @@ Oh
     <ns>0</ns>
     <id>2495</id>
     <revision>
-      <id>2981</id>
-      <parentid>2777</parentid>
-      <timestamp>2026-10-04T14:35:26Z</timestamp>
+      <id>3145</id>
+      <parentid>2981</parentid>
+      <timestamp>2026-12-26T12:44:09Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2981</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3871)</comment>
+      <origin>3145</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="570" sha1="1l30ya1hc6bjs04ux7g0ed01n0dc3zc" xml:space="preserve">{{문서:창드컵
+      <text bytes="579" sha1="40hitt1v6hn7u81sed3z0q7j4t2lslw" xml:space="preserve">{{문서:창드컵
 |명칭=2026년 3편
 |PikuId=arlVTl
 |강=32
@@ -85487,11 +85512,11 @@ Oh
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]
+{{창드컵 수록곡 가사 모음}}
 
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
-      <sha1>1l30ya1hc6bjs04ux7g0ed01n0dc3zc</sha1>
+      <sha1>40hitt1v6hn7u81sed3z0q7j4t2lslw</sha1>
     </revision>
   </page>
   <page>
@@ -92441,17 +92466,18 @@ Always Reboot</text>
     <ns>0</ns>
     <id>2608</id>
     <revision>
-      <id>2932</id>
-      <timestamp>2026-09-18T13:37:35Z</timestamp>
+      <id>3148</id>
+      <parentid>2932</parentid>
+      <timestamp>2026-12-26T12:44:39Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:창드컵 |PikuId=9hpu4I |강=32 |유형=테마 }}  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === [[/수록곡 가사 모음]]</comment>
-      <origin>2932</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3873)</comment>
+      <origin>3148</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="234" sha1="c33su67z9bbvvals7qoyk6he7tfw7pg" xml:space="preserve">{{문서:창드컵
+      <text bytes="243" sha1="i4pmkrkhz77xm1df6lo80vqit8m06jo" xml:space="preserve">{{문서:창드컵
 |PikuId=9hpu4I
 |강=32
 |유형=테마
@@ -92465,8 +92491,8 @@ Always Reboot</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>c33su67z9bbvvals7qoyk6he7tfw7pg</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>i4pmkrkhz77xm1df6lo80vqit8m06jo</sha1>
     </revision>
   </page>
   <page>
@@ -92474,17 +92500,18 @@ Always Reboot</text>
     <ns>0</ns>
     <id>2609</id>
     <revision>
-      <id>2933</id>
-      <timestamp>2026-09-18T13:37:51Z</timestamp>
+      <id>3155</id>
+      <parentid>2933</parentid>
+      <timestamp>2026-12-26T12:45:51Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:창드컵 |PikuId=97Ky7q |강=32 |유형=계절 }}  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === [[/수록곡 가사 모음]]</comment>
-      <origin>2933</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3882)</comment>
+      <origin>3155</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="234" sha1="gp8bwxkbf1ncq9su6ufdjdm0xbqe82e" xml:space="preserve">{{문서:창드컵
+      <text bytes="243" sha1="o0qoe5yd3m3dhrataqgzv4tfd6t2jxx" xml:space="preserve">{{문서:창드컵
 |PikuId=97Ky7q
 |강=32
 |유형=계절
@@ -92498,8 +92525,8 @@ Always Reboot</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>gp8bwxkbf1ncq9su6ufdjdm0xbqe82e</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>o0qoe5yd3m3dhrataqgzv4tfd6t2jxx</sha1>
     </revision>
   </page>
   <page>
@@ -96725,17 +96752,18 @@ Want Nothing Chase Illusions</text>
     <ns>0</ns>
     <id>2713</id>
     <revision>
-      <id>3095</id>
-      <timestamp>2026-12-19T16:20:24Z</timestamp>
+      <id>3147</id>
+      <parentid>3095</parentid>
+      <timestamp>2026-12-26T12:44:29Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:창드컵 |명칭=2027년 1편 |PikuId=55spl9 |강=32 |유형=엄선작 2027 |오픈날짜=2026-12-19 }} '''2027년 1편'''은 2027년 엄선작 [[창드컵]]이다. 2026년 12월 19일에 베타를 시작했다.&lt;ref&gt;[https://gall.dcinside.com/mgallery/board/view/?id=maplereboot&amp;no=3747692 27-1 베타 시작]&lt;/ref&gt;  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === /수록...</comment>
-      <origin>3095</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3872)</comment>
+      <origin>3147</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="500" sha1="etu924m9qsx3rdoxsx76zp9qe1sdwl1" xml:space="preserve">{{문서:창드컵
+      <text bytes="509" sha1="foz23mp37b713godl84pntar6wgsh5r" xml:space="preserve">{{문서:창드컵
 |명칭=2027년 1편
 |PikuId=55spl9
 |강=32
@@ -96752,8 +96780,8 @@ Want Nothing Chase Illusions</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>etu924m9qsx3rdoxsx76zp9qe1sdwl1</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>foz23mp37b713godl84pntar6wgsh5r</sha1>
     </revision>
   </page>
   <page>
@@ -96801,18 +96829,20 @@ Want Nothing Chase Illusions</text>
     <ns>0</ns>
     <id>2716</id>
     <revision>
-      <id>3098</id>
-      <timestamp>2026-12-19T16:21:33Z</timestamp>
+      <id>3146</id>
+      <parentid>3098</parentid>
+      <timestamp>2026-12-26T12:44:19Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:창드컵 |명칭=2026년 DLC |PikuId=67V5m2 |강=32 |유형=엄선작 2026 |오픈날짜=2026-12-01 }} '''2026년 DLC'''는 2026년 엄선작 [[창드컵]]의 DLC로, 26-4를 대신하는 26년 마무리용 창드컵이다. 개사 및 캐롤 곡이 포함되어 있다.  == 수록곡 == {{창드컵 수록곡 둘러보기 | 창드컵 = {{문서이름}} | 펼치기 = 예  }} {{수록곡 표}}  === 가사 모음 === [[/수록곡 가사 모음]]</comment>
-      <origin>3098</origin>
+      <comment>가사 모음을 창드컵 문서로 통합 (개발 위키 rev 3870)</comment>
+      <origin>3146</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="454" sha1="o7vj5ohpr8cvnk81t3n6qgchnit5vmw" xml:space="preserve">{{문서:창드컵
+      <text bytes="478" sha1="8uct6hjj7vzcabhrsb8ueycyxm2wa71" xml:space="preserve">{{문서:창드컵
 |명칭=2026년 DLC
+|약칭=26-DLC
 |PikuId=67V5m2
 |강=32
 |유형=엄선작 2026
@@ -96828,8 +96858,8 @@ Want Nothing Chase Illusions</text>
 {{수록곡 표}}
 
 === 가사 모음 ===
-[[/수록곡 가사 모음]]</text>
-      <sha1>o7vj5ohpr8cvnk81t3n6qgchnit5vmw</sha1>
+{{창드컵 수록곡 가사 모음}}</text>
+      <sha1>8uct6hjj7vzcabhrsb8ueycyxm2wa71</sha1>
     </revision>
   </page>
   <page>
@@ -97044,6 +97074,2065 @@ end
 
 return p</text>
       <sha1>p7vfnewwokhoprwciif897pee7ni1ql</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:베트남은 메이플이 딱이야</title>
+    <ns>3200</ns>
+    <id>2724</id>
+    <revision>
+      <id>3114</id>
+      <timestamp>2026-12-26T09:27:32Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: Xin chào các bạn Việt Nam! 신 짜오 깍 반 비엣 남! Mình là một người chơi MapleStory tốt bụng 민 라 못 응으어이 쪼이 메이플스토리 또뜨 붕 Đến đây để quảng bá cho các bạn 덴 더이 덴 꾸앙 바 쪼이 까끄 반  베트남은 메이플이 딱 이 야 베트남은 메이플이 딱 이 야  재획하며 둘러보는 인터넷 세상 공식 대회 방플하는 뻔뻔한 놈들 이슈되니 떼거지로 발악하는데 다...</comment>
+      <origin>3114</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="2187" sha1="kz4b3jwkqablw9wmk4l8jgi0gjp1ejn" xml:space="preserve">Xin chào các bạn Việt Nam!
+신 짜오 깍 반 비엣 남!
+Mình là một người chơi MapleStory tốt bụng
+민 라 못 응으어이 쪼이 메이플스토리 또뜨 붕
+Đến đây để quảng bá cho các bạn
+덴 더이 덴 꾸앙 바 쪼이 까끄 반
+
+베트남은 메이플이 딱 이 야
+베트남은 메이플이 딱 이 야
+
+재획하며 둘러보는 인터넷 세상
+공식 대회 방플하는 뻔뻔한 놈들
+이슈되니 떼거지로 발악하는데
+다섯 시간 살살 녹는 꿀잼이구나
+
+재획시급만도 못한 최저시급에
+메벤남들만도 못한 매너를 보니
+나도 맘껏 팰 수 있는 놈들이 있네
+심심한데 잘 걸렸다 베트남 친구들
+
+메이플은 정말 좋은 게임이니까
+신창섭이 보장하는 일자리니까
+편안한 재택근무 한국어 메벤학당
+200만원만 지르면 시작하는 자영업~~
+
+베트남은 메이플이 딱 이 야
+최저시급 따잇하는 재 미 야
+컴퓨터만 세팅하고 아이템만 세팅하면
+글로벌 일자리가 네 눈 앞에 있다고
+
+베트남은 메이플이 딱 이 야
+메벤에서 한국어를 공 부 해
+떼거지로 몰려다녀 너네 정말 재능있어
+눈높이 일자리가 네 눈 앞에 있다고~~
+
+(1. 구글 계정을 넥슨과 연결하세요)
+(2. 획득한 한국인의 개인정보로 인증을 하세요)
+(3. 메이플스토리 아이디를 만드세요)
+(4. 캐릭터를 생성하고 인증을 통해 옐로우 어카운트를 해제하세요)
+(5. 네이버 아이디를 이용해 메이플스토리 인벤에 가입하세요)
+(6. 당신도 이제 훌륭한 메이플스토리의 용사님입니다)
+
+방플 논란 걱정 없는 보스레이드
+약관 위반 상관 없는 물통거래소
+염치도 필요없는 돈 버는 무법지대
+200만원만 지르면 시작하는 자영업~~
+
+베트남은 메이플이 딱 이 야
+최저시급 따잇하는 재 미 야
+컴퓨터만 세팅하고 아이템만 세팅하면
+글로벌 일자리가 네 눈 앞에 있다고
+
+베트남은 메이플이 딱 이 야
+메벤에서 한국어를 공 부 해
+떼거지로 몰려다녀 너네 정말 재능있어
+눈높이 일자리가 네 눈 앞에 있다고~~</text>
+      <sha1>kz4b3jwkqablw9wmk4l8jgi0gjp1ejn</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:쌀먹경제학</title>
+    <ns>3200</ns>
+    <id>2725</id>
+    <revision>
+      <id>3115</id>
+      <timestamp>2026-12-26T09:28:09Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 소코데 토죠, 츄오긴코 소사이 창섭사마노 「정상화」 킨유 히키시메! 리부토다케와 킷치리 「정상화」! 나노니 혼사바노 인후레와 토마라나이쟌♡ 붓카와 아가루노니 카리노 코리츠와 사가루, 코레조 메이프루카타「스타구후레숀」! 지큐가 사가루호도 카리지칸오 후야스난테, 쇼토쿠코카가 다이타이코카니 캇챳타노~?ㅋ 케인즈모 나이테 니게다스, 히고리테키...</comment>
+      <origin>3115</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="1753" sha1="p4dezznlhd606wswkarbfb37lve3bam" xml:space="preserve">소코데 토죠, 츄오긴코 소사이 창섭사마노 「정상화」 킨유 히키시메!
+리부토다케와 킷치리 「정상화」! 나노니 혼사바노 인후레와 토마라나이쟌♡
+붓카와 아가루노니 카리노 코리츠와 사가루, 코레조 메이프루카타「스타구후레숀」!
+지큐가 사가루호도 카리지칸오 후야스난테, 쇼토쿠코카가 다이타이코카니 캇챳타노~?ㅋ
+케인즈모 나이테 니게다스, 히고리테키나 쇼히코도!
+「콘도코소 메접스루」테 인벤니 카키나가라, 난데 데이리와 쇼카시테루노?
+사아, 모이치도 오오키나 코에데 후쿠쇼스루요~! 세~놋!
+
+「다 해줬잖아!」카미창섭!
+「정상화!」다이창섭!
+호라, 나미다오 후이테! 「숭배합니다」♡
+리부토모 키레이니 「정상화」!
+몬쿠 이이나가라모, 켓쿄쿠 카미사마노 테노 히라데 오돗테루쟌!
+메소노 소우바가 보라쿠시테, 나미다메니 낫테루노 사이코니 쿠루다요♡
+
+치킨 이치와스라 카에나이 오니챤, 혼토 무노데 카와이이~ㅋ
+민나데 카리오 헤라세바 소우바와 아가루노니, 지분다케 카세고토스루 「슈진노지렌마」!
+켓쿄쿠 젠인데 테헨마데 하시리 츠즈케루 「낫슈 킨코」니 토타츠시챳타네♡
+우레나이 소우비오 히토지치니 토라레테, 코노 이치바카라 잇쇼 타이죠 데키나인다카라!
+
+하이, 쿄노 코기와 코코마데!
+오니챤노 세이세키와 모치론 「F」! 사이리슈 카쿠테이다요~♡
+츠이시노 카다이와, 츠기노 멘테마데 무겐 재획다카라네!
+세이제이「다 해줬잖아」데모 키키나가라 간바리나요, 자코♡ 바이바이!</text>
+      <sha1>p4dezznlhd606wswkarbfb37lve3bam</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:현타</title>
+    <ns>3200</ns>
+    <id>2726</id>
+    <revision>
+      <id>3116</id>
+      <timestamp>2026-12-26T09:28:43Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 내가 왜 왜 왜 여기에 있지 유저들 즐겁게 해주려 했는데 내가 왜 왜 왜 이러고 있지 어느새 눈치 없는 놈이 돼 있네  내가 왜 왜 왜 여기에 있지 캐릭터를 분신처럼 보려 했는데 내가 왜 왜 왜 이러고 있지 어느새 돈에 미친 놈이 돼 있네  밸런스 패치 반응은 왜 이래? 티니핑 도트 꼬라진 또 왜 이래? 메이플로 돈 버는 직장 동료 새끼들 쌀먹 그만하고 열심히 좀 일...</comment>
+      <origin>3116</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="825" sha1="q6yoama8odqv7kctkm5b3n3dtq2tq0f" xml:space="preserve">내가 왜 왜 왜 여기에 있지
+유저들 즐겁게 해주려 했는데
+내가 왜 왜 왜 이러고 있지
+어느새 눈치 없는 놈이 돼 있네
+
+내가 왜 왜 왜 여기에 있지
+캐릭터를 분신처럼 보려 했는데
+내가 왜 왜 왜 이러고 있지
+어느새 돈에 미친 놈이 돼 있네
+
+밸런스 패치 반응은 왜 이래?
+티니핑 도트 꼬라진 또 왜 이래?
+메이플로 돈 버는 직장 동료 새끼들
+쌀먹 그만하고 열심히 좀 일 해
+
+내가 왜 왜 왜 여기에 있지
+유저들 즐겁게 해주려 했는데
+내가 왜 왜 왜 이러고 있지
+어느새 눈치 없는 놈이 돼 있네
+
+내가 왜 왜 왜 여기에 있지
+캐릭터를 분신처럼 보려 했는데
+내가 왜 왜 왜 이러고 있지
+어느새 돈에 미친 놈이 돼 있네
+
+이젠 나도 지쳤어…</text>
+      <sha1>q6yoama8odqv7kctkm5b3n3dtq2tq0f</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:레드 메소</title>
+    <ns>3200</ns>
+    <id>2727</id>
+    <revision>
+      <id>3117</id>
+      <timestamp>2026-12-26T09:30:36Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: BAD RED MESO TAX RED MESO DEAD RED MESO READY RED MESO 어차피 다가올 FUXKING RED MESO 발작해도 쌀숭이들 RAT HEAD MESO BAD RED MESO TAX RED MESO DEAD RED MESO READY RED MESO 어차피 다가올 FUCKING RED MESO 사기쳐도 못 접잖아 MAD RED MESO  난 Sexy Sax Solo 넌 역시 메.EXE 홀로 어떻게 그런 YOLO 인생 사는 건지 참 LMAO 대리로 세운 자존심도 이래도 빠는 저 X신도  유명하면 너 나랑 친해지자 꼭이요 돈 주면 신...</comment>
+      <origin>3117</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="3772" sha1="86rutbzcjvo832ymcpsaymqt7se9hc6" xml:space="preserve">BAD RED MESO TAX RED MESO
+DEAD RED MESO READY RED MESO
+어차피 다가올 FUXKING RED MESO
+발작해도 쌀숭이들 RAT HEAD MESO
+BAD RED MESO TAX RED MESO
+DEAD RED MESO READY RED MESO
+어차피 다가올 FUCKING RED MESO
+사기쳐도 못 접잖아 MAD RED MESO
+
+난 Sexy Sax Solo 넌 역시 메.EXE 홀로
+어떻게 그런 YOLO 인생 사는 건지 참 LMAO
+대리로 세운 자존심도 이래도 빠는 저 X신도 
+유명하면 너 나랑 친해지자 꼭이요
+돈 주면 신은 세무사 겸직 네 모습 참 애석해서
+탈세도 내 유명세면 면세 처리로 모른 척 눈 감아
+돈 없으면 SO MAD RED TAX BAD RED TAX DEAD
+메소가 매순간 BAD 피칠갑된 네게 맥여 메Peso
+쌀숭이 새끼들 뭣 하나 못 판 쌀 뭐 하나 못한 삶 딱 하나 모난 삶만 남아
+김이 새고 미개한 신만 남는 이 상황 이상한 분위기 수호 I GOT IT
+여기저기 분탕 밭갈이 던파 로아 리클 싹 다 아가리
+이제 와서 찬양이라는 쌀숭이 개소리
+
+BAD RED MESO TAX RED MESO
+DEAD RED MESO READY RED MESO
+어차피 다가올 FUCKING RED MESO
+발작해도 쌀숭이들 RAT HEAD MESO
+BAD RED MESO TAX RED MESO
+DEAD RED MESO READY RED MESO
+어차피 다가올 FUXKING RED MESO
+사기쳐도 못 접잖아 MAD RED MESO
+
+메첩 혓바닥에 들썩 하드 리셋에는 원성이
+바보짓 보다 봄 나 입 아프지
+철부지 비난 따윈 됐어 태생부터 달라 창섭과는
+나는 말 대신 증명 게임으로 Cuz I'm 디렉터
+Yeah I'm 원래 이래 Show and Proof 해
+뽀찌 달래 울면 달래 주리란 기대 말래
+쟤네 꼴 좀 볼래 YA 난 늘 읽네 eBook 해서 Like 이북
+내래 타협 따윈 없네 그게 나네
+
+màoxiǎnjiā men dàjiā hǎo
+게임에 재화가 대체 뭐가 중요하오?
+우리 방구석 책사들 혓바닥에 재갈을 채워
+유저들도 한 입으로 공명해요 오 장원이요
+던붕아 벌써 해가 중천인데 뭐 어쩌겠어
+어차피 뻔한 텍갈인데 대체 뭘 원했어?
+메이플 운영진 출신한테 뭘 더 바랐어
+어떻게 때깔이 하루 아침에 크게 변하겠어
+키리 앞에 벌여놓은 불꽃 놀이 터뜨렸던 11증
+돌려줄 테니 하나쯤 적게 벌고 많이 쓰십쇼
+You Know? 이미 완성된 판 여기서 바꿀 게 대체 뭔데
+이건 하나의 예술 작품 그 자체로 오브제
+사이버 구라밖에 못 치는 렉카 새끼들아
+목요일이니까 너네 차 빼라고 씹새들아
+
+BAD RED MESO TAX RED MESO
+DEAD RED MESO READY RED MESO
+어차피 다가올 FUXKING RED MESO
+발작해도 쌀숭이들 RAT HEAD MESO
+BAD RED MESO TAX RED MESO
+DEAD RED MESO READY RED MESO
+어차피 다가올 FUCKING RED MESO
+사기쳐도 못 접잖아 MAD RED MESO
+
+P P P P Players Lab Rat In The House Blackjack bet
+호구 저격 준비 탄은 Stacked Deck
+돈 냄새 맡은 Gold Digger 작업 칠 때
+Twenty One Dealer Wins 돈 벌 때
+Disgusting Discuss Things Just Cause Cash Grab
+Penny Pincher Fat Cat 판교 Shawshank에서
+외국으로 튀어 Andy and Red Cash Out Dollar 원 챙겨 재낄 때
+New Face New Game Same Table 다음 Hook은 내가 고칠게 
+Diss Rap Track Not My Fault 말 뒤에 붙인
+Secret Price Tag Next Generation 폭탄 돌리기
+Online Disservice 이번엔 다르대
+Agape 던 User 매몰되는 Rat Trap
+벌금 떼도 +니 Wrong Key 잘라내 면죄
+Vini Vidi Vici Sin이 높이 올라 왔지
+One Star가 만든 원죄 뒤 Superstar가 나왔지
+바칠 위가 없어 파는 이들을 걸었지
+His Judgment Cometh
+Mad Rat Dead Red Player
+
+BAD RED MESO TAX RED MESO
+DEAD RED MESO READY RED MESO
+어차피 다가올 FUXKING RED MESO
+발작해도 쌀숭이들 RAT HEAD MESO
+BAD RED MESO TAX RED MESO
+DEAD RED MESO READY RED MESO
+어차피 다가올 FUXKING RED MESO
+사기쳐도 못 접잖아 MAD RED MESO</text>
+      <sha1>86rutbzcjvo832ymcpsaymqt7se9hc6</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:F.I.R.E.</title>
+    <ns>3200</ns>
+    <id>2728</id>
+    <revision>
+      <id>3118</id>
+      <timestamp>2026-12-26T09:32:12Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: I Wanna F.I.R.E. Go even Higher I Wanna acpuire My Desire I'm no liar F.I.R.E. I Want it Entire Bulid my Empire Now my attire Fit for a sire Ma Slayer F.I.R.E. I Wanna F.I.R.E. Go even Higher I Wanna acpuire My Desire I'm no liar F.I.R.E. I Want it Entire Bulid my Empire Now my attire Fit for a sire Ma Slayer F.I.R.E.  내 목표는 경제적 자립이야 적잖이 힘들어도 접자니, 봐 요즘 직업 하나로는 적자니까 없다니까? 이런 부업 다시는 YA Freedo...</comment>
+      <origin>3118</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="2253" sha1="dnvcclqcv62fkfm6dtaj6659z5rnwtf" xml:space="preserve">I Wanna F.I.R.E.
+Go even Higher
+I Wanna acpuire My Desire
+I'm no liar F.I.R.E.
+I Want it Entire
+Bulid my Empire
+Now my attire Fit for a sire
+Ma Slayer F.I.R.E.
+I Wanna F.I.R.E.
+Go even Higher
+I Wanna acpuire My Desire
+I'm no liar F.I.R.E.
+I Want it Entire
+Bulid my Empire
+Now my attire Fit for a sire
+Ma Slayer F.I.R.E.
+
+내 목표는 경제적 자립이야
+적잖이 힘들어도 접자니, 봐
+요즘 직업 하나로는 적자니까
+없다니까? 이런 부업 다시는 YA
+Freedom, 꿈에 그리던
+늘 있던 Money 걱정 be done.
+I Need some, Rich dreams.
+시간 들이박어 One Two Three 더
+레버리지 안 땡겨도 될 벌이를 위해
+내 버리지 내 시간 내 벌이를 위해
+애버리지 삼사천 따린 내 머리를 이해 못해
+개버러지같은 쟤네 머리 위에 서서 바라봐
+높은 공기 달라, 봐
+남들이 잘한다 한다고 걍 따라 가다간
+삼하닉 파란 차트만 마냥 바라봐
+열심히 살아봐라 발악 발악해야
+한강 안 간다?
+
+I Wanna F.I.R.E.
+Go even Higher
+I Wanna acpuire My Desire
+I'm no liar F.I.R.E.
+I Want it Entire
+Bulid my Empire
+Now my attire Fit for a sire
+Ma Slayer F.I.R.E.
+
+Start from Scania
+Now I own the Arena
+Be quiet! Non-believers
+I'm financial Messiah
+Thinking with ChatGPT
+Remote My Gaming PC
+I'm P1, not BOT or NPC
+Mining Cash too EZ PZ like ABC
+일은 Codex에 Toss하고 몰래 몰래
+Excel 이미지 띄우고 Boss 돌래 몰래
+뭐래? 꼰대한테 안 들키면 돼 놀래 몰래
+또 뭔데 Discord 창엔 loss cost 고뇌
+고래? 별 거 없어 Flex
+E-class, tinted glasses, with rolex, Gold necklace
+대신해 할부 Max, 큐브팩
+stress, press, 신경 끄고
+collect items and maple pass
+relax! deep breath
+Leave the rest to next, no sweat HA
+
+I Wanna F.I.R.E.
+Go even Higher
+I Wanna acpuire My Desire
+I'm no liar F.I.R.E.
+I Want it Entire
+Bulid my Empire
+Now my attire Fit for a sire
+Ma Slayer F.I.R.E.
+I Wanna F.I.R.E.
+Go even Higher
+I Wanna acpuire My Desire
+I'm no liar F.I.R.E.
+I Want it Entire
+Bulid my Empire
+Now my attire Fit for a sire
+Ma Slayer F.I.R.E.
+
+I Wanna F.I.R.E.
+My Own life designer
+I wish to retire with dia, not perspire F.I.R.E.
+So you need to try
+It's an easy Trial
+Just what you require
+You gotta desire, aspire F.I.R.E. (F.I.R.E.)</text>
+      <sha1>dnvcclqcv62fkfm6dtaj6659z5rnwtf</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:GTA6 좀 거품 같음</title>
+    <ns>3200</ns>
+    <id>2729</id>
+    <revision>
+      <id>3119</id>
+      <timestamp>2026-12-26T09:33:04Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 쌀숭이 Do you know why you're banned? Bad luck, I guess  Yeah 모두가 기대하는 Grand Theft Auto 6 Better One I'm the Game-money Trading Ape My territory is Maplestory It's my sanctuary My own economy My legacy My dynasty 나는 사업자 냈어 상호는 쌀먹스토리 직장 커뮤는 메벤 재고는 인벤토리 이제 세금도 메소로 낼 수 있단 논리 My Origin Story Path to glory It's not Irony  쌀먹해서 정지하면 영업방해로 고소 소상공인...</comment>
+      <origin>3119</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="2357" sha1="itr50h3mhpjysk069mryq3zwr1ba240" xml:space="preserve">쌀숭이
+Do you know why you're banned?
+Bad luck, I guess
+
+Yeah
+모두가 기대하는 Grand Theft Auto 6
+Better One
+I'm the Game-money Trading Ape
+My territory is Maplestory
+It's my sanctuary
+My own economy
+My legacy
+My dynasty
+나는 사업자 냈어
+상호는 쌀먹스토리
+직장 커뮤는 메벤
+재고는 인벤토리
+이제 세금도 메소로 낼 수 있단 논리
+My Origin Story
+Path to glory
+It's not Irony
+
+쌀먹해서 정지하면
+영업방해로 고소
+소상공인 탄압에
+피켓들고 헤네시스
+가짜 길드 벗어나
+노조로 Genesis
+Bonus like Hynix
+That's a catharsis
+게임은 내 직장이고
+사냥은 내 노동
+메소가 곧 월급이니
+현질은 월급 Payback
+게임을 사는 건
+내겐 돈 내고 일하는 것
+돈이 안 되는 게임에
+무슨 가치가 있어
+
+메타스코어 96점은
+Critics' hype?
+경제인 마인드인 난
+젤다는 not my type
+쌀먹 못하는 패키지게임
+Can't make a dime
+Not worth my time
+쌀먹 is my nine-to-five
+Grand Theft Auto 6도
+Gamers' hype?
+I know a better one
+Game-money Trading Ape
+쌀먹 못 하는 패키지게임
+Won't spend a dime
+I grind all the time
+쌀먹 is how I survive
+
+메소로 버거도 주문하고
+메소로 세금도 내는 난
+Game-money로 Trading하는 Ape
+Vice city보다 더 좋은 Rice city
+메소로 버거도 주문하고
+메소로 세금도 내는 난
+Game-money로 Trading하는 Ape
+Vice city보다 더 좋은 Rice city
+
+
+그동한 흉참한 쌀숭이 놈들 때문에
+조질 뻔한 게임 좆빠지게 고쳤더니
+매출 더해 줄 생각은 일절 하지 않는
+쌀먹충으로 변질하니 완전 환장할 일
+내가 바라는 건 오직 하나 현질
+보잘것없는 쌀숭인 그저 성질내며
+빈 지갑을 잠그고 징징거려
+No pay, no deal
+그럼 너도 실직
+
+그동안 리선족의 저주에 걸려
+2년이 넘는 기간 동안
+원치 않는 웃긴 춤을 추고
+수많은 노래를 부르는데
+이제 좀 잠잠하다 싶었더니
+어디선가 또 리선족이 리스폰
+5일 만에 200만?
+기억이 Rewind
+It reminds me of that time
+still stuck in my mind
+
+메소로 버거도 주문하고
+메소로 세금도 내는 난
+Game-money로 Trading하는 Ape
+Vice city보다 더 좋은 Rice city
+메소로 버거도 주문하고
+메소로 세금도 내는 난
+Game-money로 Trading하는 Ape
+Vice city보다 더 좋은 Rice city</text>
+      <sha1>itr50h3mhpjysk069mryq3zwr1ba240</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:맥도날드에서 메소로 주문하는 쌀숭이</title>
+    <ns>3200</ns>
+    <id>2730</id>
+    <revision>
+      <id>3120</id>
+      <timestamp>2026-12-26T09:33:30Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 메소로 주문 좀 하겠습니다 잘 부탁드리겠습니다  네! Yo-! Hey!  안녕하세요 메소로 주문할게요 1955버거 세트로 주세요 감자 튀김은 짭짤하게 코카 콜라는 오리지널로 뭔가 더 시켜야 될 것만 같은데 저는 그것만 시켜도 메소 전부 다써요 혹시 코젬도 받아주실 건가요? 그건 안 받아 주시나요? 안녕히 계세요  I heard about a burger from McDonald's so large 얼마나 큰지 보러 왔...</comment>
+      <origin>3120</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="2113" sha1="aodnzc1oade4oc6c8bocq81pgxy9q5w" xml:space="preserve">메소로 주문 좀 하겠습니다
+잘 부탁드리겠습니다
+
+네!
+Yo-!
+Hey!
+
+안녕하세요 메소로 주문할게요
+1955버거 세트로 주세요
+감자 튀김은 짭짤하게
+코카 콜라는 오리지널로
+뭔가 더 시켜야 될 것만 같은데
+저는 그것만 시켜도 메소 전부 다써요
+혹시 코젬도 받아주실 건가요?
+그건 안 받아 주시나요?
+안녕히 계세요
+
+I heard about a burger from McDonald's so large
+얼마나 큰지 보러 왔지 They call it Big Arch
+Risky earnings, No cheddar
+Can't afford the rent payments
+But 한입 먹고 Ba-da-ba-ba, I'm lovin' it
+콜라도 zero, 잔고도 zero
+부어도 괜찮아 비어있어 백수 career
+배고파서 사러 왔어 메소 다 털어 한 끼
+I have no money
+Just take my meso don't worry
+
+
+Hey-
+혹시
+Ha! 주문 잘 들어갔을까요?
+(Uh huh)
+그럼, 2절 들어가니 입 벌리세요
+메하하!
+
+Everyday 아침부터 Log in
+남들 회사로 Clock in 할때
+사냥터로 Grindin
+보스 잡고 메소 팔아 cash in
+월세를 Payin
+월급 대신 시세 보고
+하루를 벌어 All in
+우리 쌀숭이들 무시하지 마
+우린 커뮤에서 일당백이라고
+(일당 백 원이겠지)
+Shut the fuck up!
+벼와 쌀을 분리해주마!
+
+Yo, 주민 등록 in Korea
+But 주소지 In Maple
+마치 사는 것 같아 Different Nation
+쌀먹 That's my occupation
+주말에도 사냥하니 No vacation
+이쯤 되면 현실이 더 Simulation
+Imagination
+This Generation
+Filled with them
+Failed civilization
+
+
+Yo-
+쟤네 쌀숭이도 유저 아니냐고?
+Nope, 헛소리
+유저 아닌 루저 그저 쌀파는 머저리
+리선족만 부르짖는 멍청이
+죽은 지 몇년 지난 리선족만 찾아
+Blah blah
+식당에서 손님이 음식 팔게 해달라 떼쓰는
+Misery, 머저리, French fries 직접 조리 해서 팔아
+Like a rogue vendor at McDonald's
+
+본메가 점점 리부트화
+되고 있는 줄도 모른 채
+끓는 물속 개구리
+마냥 시끄럽게 울어대
+안쪽에선 일반 유저에게 손가락질 당해
+바깥에선 쌀숭이가 옳았다고-
+Masturbation
+
+so
+what?
+쌀숭이
+조져야겠지?</text>
+      <sha1>aodnzc1oade4oc6c8bocq81pgxy9q5w</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:신창섭 콜라보</title>
+    <ns>3200</ns>
+    <id>2731</id>
+    <revision>
+      <id>3121</id>
+      <timestamp>2026-12-26T09:33:53Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 무언가 부족했던 이벤트 결과 순간 떠오른 하나의 해결 방법 심사숙고 끝에 내린 최종 결론 그건 바로 신창섭 콜라보  2000만 리슨족도 10만 리선족도 100만 쌀숭이의 90만 아이큐도 이해 가능한 확실한 해결 방법 그건 바로 신창섭 콜라보  박람회 콜라보로 신창섭이 춤을 췄다면 게임사 콜라보로 신창섭이 노래했다면  Sing with Me Sing for the Laughter 너에게 웃음을 주는 신...</comment>
+      <origin>3121</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="2336" sha1="1wm1cfhw1wze2r470mfav13sv0f8q2t" xml:space="preserve">무언가 부족했던 이벤트 결과
+순간 떠오른 하나의 해결 방법
+심사숙고 끝에 내린 최종 결론
+그건 바로 신창섭 콜라보
+
+2000만 리슨족도 10만 리선족도
+100만 쌀숭이의 90만 아이큐도
+이해 가능한 확실한 해결 방법
+그건 바로 신창섭 콜라보
+
+박람회 콜라보로 신창섭이 춤을 췄다면
+게임사 콜라보로 신창섭이 노래했다면
+
+Sing with Me Sing for the Laughter
+너에게 웃음을 주는 신창신창 섭섭
+Sing with Me if it's just for today
+끝나지 않는 회색 내복 Dance Party
+
+Dance with Me Dance for the tear
+너에게 행복을 주는 신창신창 섭섭
+Dance with Me if it's just for today
+끝낼 수 없는 회색 내복 Dance Party
+
+Maybe tommorow some god will take me away~~
+
+귀여운 하츄핑 신창섭
+인장 주작은 뭐야 신창섭
+박람회 공연도 신창섭
+이게 바로 신창섭 콜라보
+
+콩코드 콜라보 신창섭
+상암 노쇼 대신 신창섭
+국회 돔 공연도 신창섭
+이게 바로 신창섭 콜라보
+
+콜라보로 신창섭이 춤을 췄다면
+게임사로 콜라보로 신창섭이 노래했다면
+
+Sing with Me Sing for the Laughter
+너에게 웃음을 주는 신창신창 섭섭
+Sing with Me if it's just for today
+끝나지 않는 회색 내복 Dance Party
+
+Dance with Me Dance for the tear
+너에게 행복을 주는 신창신창 섭섭
+Dance with Me if it's just for today
+끝낼 수 없는 회색 내복 Dance Party
+
+Maybe tommorow some god will take me away~~
+
+큐브 재판매도 신창섭이 한다면
+밸런스 패치도 신창섭이 한다면~~
+
+Sing with Me Sing for the Laughter
+너에게 웃음을 주는 신창신창 섭섭
+Sing with Me if it's just for today
+끝나지 않는 회색 내복 Dance Party
+
+Dance with Me Dance for the tear
+너에게 행복을 주는 신창신창 섭섭
+Dance with Me if it's just for today
+끝낼 수 없는 회색 내복 Dance Party
+
+Maybe tommorow some god will take me away~~
+
+Sing with Me Sing for the Laughter
+너에게 웃음을 주는 신창신창 섭섭
+Sing with Me if it's just for today
+끝나지 않는 회색 내복 Dance Party
+
+Dance with Me Dance for the tear
+너에게 행복을 주는 신창신창 섭섭
+Dance with Me if it's just for today
+끝낼 수 없는 회색 내복 Dance Party
+
+Maybe tommorow some god will take US away~~</text>
+      <sha1>1wm1cfhw1wze2r470mfav13sv0f8q2t</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:SMOKE</title>
+    <ns>3200</ns>
+    <id>2732</id>
+    <revision>
+      <id>3122</id>
+      <timestamp>2026-12-26T09:34:19Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: They gave us a name Back when the numbers looked good Same signals, same nights Now that name's misunderstood  They lit the whole thing up Told us go on, keep playing Then walked out the door Left us standing there, blazing  Everything we built Got deleted overnight Ash where the server stood And they still call that right  Everyone's got an opinion Nobody's got the truth Still I hold the fire  Last proof, I keep sayin' Last proof, that's all I got  Can't put it down, no Can't l...</comment>
+      <origin>3122</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="1858" sha1="k8me55s1stn1nk0gnwx1qg9sh1jivvd" xml:space="preserve">They gave us a name
+Back when the numbers looked good
+Same signals, same nights
+Now that name's misunderstood
+
+They lit the whole thing up
+Told us go on, keep playing
+Then walked out the door
+Left us standing there, blazing
+
+Everything we built
+Got deleted overnight
+Ash where the server stood
+And they still call that right
+
+Everyone's got an opinion
+Nobody's got the truth
+Still I hold the fire
+
+Last proof, I keep sayin'
+Last proof, that's all I got
+
+Can't put it down, no
+Can't let it go
+World moved on too fast
+But the fire still glows
+
+Smoke's the only witness
+Smoke remembers the name
+Only thing that's honest
+When they hide from the flame
+
+Can't put it down, no
+Can't put it down
+Everything got erased
+But smoke's still around, still around
+Can't put it down
+
+Two years later, still
+On somebody's dinner table
+Chewed up, talked about
+Like we're just a story, a fable
+
+Fine got paid in silence
+Paperwork nobody sees
+Meanwhile we got renamed
+Something easier to leave
+
+World's got hands
+That only know how to erase
+Every hour we put in
+Gone without a trace
+
+Everyone's got a whisper
+Nobody says it loud
+Still I hold the fire
+
+Last proof, I keep sayin'
+Last proof, that's all I got
+
+Can't put it down, no
+Can't let it go
+World moved on too fast
+But the fire still glows
+
+Smoke's the only witness
+Smoke remembers the name
+Only thing that's honest
+When they hide from the flame
+
+Can't put it down, no
+Can't put it down
+Everything got erased
+But smoke's still around, still around
+Can't put it down
+
+They deleted the world
+But not what we put in it
+They deleted the world
+But not what we put in it
+
+Ash still remembers
+Even if they never admit it
+
+Can't put it down, no
+Can't let it go
+Can't put it down, no
+Can't let it go
+Can't put it down, no
+Can't let it go
+
+Last proof, last proof
+That's what I always say
+Still holding the ember
+Even if it fades away</text>
+      <sha1>k8me55s1stn1nk0gnwx1qg9sh1jivvd</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:게임이 직장이 아니면 뭔데?</title>
+    <ns>3200</ns>
+    <id>2733</id>
+    <revision>
+      <id>3123</id>
+      <timestamp>2026-12-26T09:35:26Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 나가서 일 좀 하고 돈 벌라니? 이미 돈은 벌고 있잖아 게임은 직장이 아니라니? 이게 직장이 아니면 뭔데?  노잼이라 욕하며 왜 계속 하냐니? 원래 일은 재미없어 쌀먹은 최저 시급도 안 벌린단 거 나도 알아  국내 RPG 순수 재미 원탑 유튜브 넷플릭스 보는 재미에 뇌 빼고 사냥 빌드 실행하는 재미 꾸준히 강해지는 성취감이 넘사  성취감이 막히면 쌀팔면 되고 대신...</comment>
+      <origin>3123</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="2237" sha1="f8e54n095kl98kiy84f9gb6ie6zf37f" xml:space="preserve">나가서 일 좀 하고 돈 벌라니?
+이미 돈은 벌고 있잖아
+게임은 직장이 아니라니?
+이게 직장이 아니면 뭔데?
+
+노잼이라 욕하며 왜 계속 하냐니?
+원래 일은 재미없어
+쌀먹은 최저 시급도 안 벌린단 거
+나도
+알아
+
+국내 RPG 순수 재미 원탑
+유튜브 넷플릭스 보는 재미에
+뇌 빼고 사냥 빌드 실행하는 재미
+꾸준히 강해지는 성취감이 넘사
+
+성취감이 막히면 쌀팔면 되고
+대신 쌀 팔 땐 카톡 선물하기로
+백화점 상품권으로 돈 세탁해
+그걸로 순금 장신구 사 모아
+
+그냥 일반인처럼 하면
+2년 동안 열심히 하면
+쌀먹만 해도 살 수 있는데
+세금 내고 살 수 있는데
+
+재획을 매일 같이 하면
+2년 동안 열심히 하면
+세금 내고 살 수 있는데
+경제인이 되는 건데
+
+왜 쌀먹을 막는 거야
+할 수 있는 일이 그것밖에 없다고
+왜 청년들을 벼랑 끝으로 내모는 거야
+쌀먹도 일종의 노동이야
+
+쌀먹 좀 냅둬 나도 밖에서 알바 하는 게
+돈 더 벌리는 거 나도 알아
+XX 그걸 모르겠냐고
+다 감수하고 쌀먹하겠다고
+
+왜?
+몸도 마음도 아파
+밖에 못 나가겠어
+농담 아니야 진심이야
+제발 투컴 재획만 허용해 줘
+
+남한테 피해 안 끼치고 살게
+유튜브랑 디씨만 보다 죽어도 좋아
+당신은 단순한 게임 디렉터가
+아니란 걸 알아둬
+
+대한민국 밑바닥 청년들의 삶
+그게 당신 손에 달려있어
+그거 꽤나 무거운 거야
+조심히 다뤄줘 제발
+
+솔직하게 쌀 캐지는 거 말고는
+게임성이라는 게 전혀 없는데
+쌀 못 캐면 이 게임을 대체 왜 함?
+그러니까 제발 부탁이다
+
+그냥 일반인처럼 하면
+2년 동안 열심히 하면
+쌀먹만 해도 살 수 있는데
+세금 내고 살 수 있는데
+
+재획을 매일 같이 하면
+2년 동안 열심히 하면
+세금 내고 살 수 있는데
+경제인이 되는 건데
+
+그냥 일반인처럼 하면
+2년 동안 열심히 하면
+쌀먹만 해도 살 수 있는데
+세금 내고 살 수 있는데
+
+재획을 매일 같이 하면
+2년 동안 열심히 하면
+세금 내고 살 수 있는데
+경제인이 되는 건데
+
+경제인이 되는 건데</text>
+      <sha1>f8e54n095kl98kiy84f9gb6ie6zf37f</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:불쌍해 신창섭</title>
+    <ns>3200</ns>
+    <id>2734</id>
+    <revision>
+      <id>3124</id>
+      <timestamp>2026-12-26T09:35:49Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 불쌍해 신창섭 확률 조작좀 했을 뿐인데  불쌍해 신창섭 서버 하나 조졌을 뿐인데  끔찍해 리선족 2년째 딥페 조롱질  끔찍해 리선족 사탄의 혈육 리선족  쫓겨난 리선족들에게 사과 한마디 없고  믿었던 쌀숭이들에게 항상 억까당하고  국가공인 사기겜 디렉터 소리나 듣고   콩창섭 합성 당하고  불쌍해 신창섭 워ㅓㅓㅓㅓ 불쌍해 신창섭  신창섭이 뭘 했다고 그렇...</comment>
+      <origin>3124</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="2819" sha1="b5tv61vjlht92knzqst0dxjbmfx1vfm" xml:space="preserve">불쌍해 신창섭 확률 조작좀 했을 뿐인데
+
+불쌍해 신창섭 서버 하나 조졌을 뿐인데
+
+끔찍해 리선족 2년째 딥페 조롱질
+
+끔찍해 리선족 사탄의 혈육 리선족
+
+쫓겨난 리선족들에게 사과 한마디 없고
+
+믿었던 쌀숭이들에게 항상 억까당하고
+
+국가공인 사기겜 디렉터 소리나 듣고 
+
+콩창섭 합성 당하고
+
+불쌍해 신창섭 워ㅓㅓㅓㅓ 불쌍해 신창섭
+
+신창섭이 뭘 했다고 그렇게 괴롭히냐고
+
+부모의 원수도 아니고 대체 뭘 그리 잘못했냐고
+
+유저들 몰래 큐브 확률을 조작했다가 들키기를 했어?
+
+기획팀장이 고객 간담회에서 말장난을 하기라고 했어?
+
+결국 과징금 쳐맞고 민심 나락가니까
+
+쌀숭이들이 바라던대로 리부트 서버를 조지길 했어?
+
+그렇게 민심을 돌렸지만 리부트 10만,본섭 10만이 떠나고
+
+다음 분기 매출이 하회하기라도 했어?
+
+불쌍해 신창섭 확률 조작좀 했을 뿐인데
+
+불쌍해 신창섭 서버 하나 조졌을 뿐인데
+
+끔찍해 리선족 2년째 딥페 조롱질
+
+끔찍해 리선족 사탄의 혈육 리선족
+
+쫓겨난 리선족들에게 사과 한마디 없고
+
+믿었던 쌀숭이들에게 항상 억까당하고
+
+국가공인 사기겜 디렉터 소리나 듣고 
+
+두쫀창 합성 당하고
+
+정말 불쌍해 신창섭 워ㅓㅓㅓㅓ 정말 불쌍해 신창섭
+
+부캐로 채집 레벨 만렙 찍고 본캐로 PC방가서 채집하고
+
+집에 와서 재획비를 만들고 
+
+그 재획비를 써서 재획을 했다니
+
+재획을 하기 위한 재획을 하기 위해서 재획을 하던 놈들
+
+이런 미친 리선족 놈들
+
+이런 놈들을 정상화로 10만이나 꼬접시키고
+
+30만 렌 유입들까지 싸그리 정상화하다니
+
+이런 대단하신 분을 감히 실명인증 사이트에서 
+
+당당히 비판하는 메벤남들과는 다르게
+
+AI 딥페이크 조롱하다니
+
+리선족 이 찢어죽일놈들
+
+절대 인정 못해, Fault 어쩔 수 없는 선택이니까
+
+절대 내겐 없어, Guilt 누군간 해야만 했으니까
+
+보상금 200억 냈잖아 과징금은 아직 안 냈지만
+
+창팝도 다 허락했잖아 처음에는 탄압했지만
+
+리선족들만 해도 정말 지긋지긋한데 진짜
+
+리슨족은 또 뭐야 이젠 겜안분까지 꼬이네 젠장!
+
+불쌍해 신창섭 그저 배운 대로 한 건데
+
+불쌍해 신창섭 모두를 구하려고 한 건데
+
+끔찍해 리선족 2년째 딥페 조롱질
+
+끔찍해 리선족 사탄의 혈육 리선족
+
+쫓겨난 리선족들에게 슬쩍 티배깅 하고
+
+믿었던 쌀숭이들에게 또또 억까 당하고
+
+국가공인 쌀먹겜 디렉터 소리나 듣고
+
+창섭핑 합성 당하고
+
+정말 불쌍해 신창섭 워ㅓㅓㅓㅓ 정말 불쌍해 신창섭</text>
+      <sha1>b5tv61vjlht92knzqst0dxjbmfx1vfm</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:미쳤지 신창섭</title>
+    <ns>3200</ns>
+    <id>2735</id>
+    <revision>
+      <id>3125</id>
+      <timestamp>2026-12-26T09:36:16Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 감히 블아랑 콜라보를 해 일반인으로서 용서 안돼 일반적인의 관점에서 일반적이지가 않아 일반인으로서 정상인으로서 메이플처럼 정상인이 많은 메이플 이미지만 더럽혀진다고 신창섭 미쳤지 이건 안돼 일반인으로서 이건 안돼 생긴것같아 정신병 신이된것같아 미쳤지 신창섭 미쳤지 이건 안돼 일반인으로서 이건 안돼 생길것같아 정신병 신인된것같아 米 쳤 지...</comment>
+      <origin>3125</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="1537" sha1="hnwrtu6lkvu32l1mgt0hg9fe889n5sf" xml:space="preserve">감히 블아랑 콜라보를 해
+일반인으로서 용서 안돼
+일반적인의 관점에서
+일반적이지가 않아
+일반인으로서 정상인으로서
+메이플처럼 정상인이 많은
+메이플 이미지만 더럽혀진다고
+신창섭 미쳤지 이건 안돼
+일반인으로서 이건 안돼
+생긴것같아 정신병 신이된것같아
+미쳤지
+신창섭 미쳤지 이건 안돼
+일반인으로서 이건 안돼
+생길것같아 정신병 신인된것같아
+米 쳤 지
+
+
+
+
+
+정상인의 비율이 블아보다 많고
+정상인의 얼굴이 블아보다 많고
+개찐따 같은 애들이 몰려있는데
+일반인으로서 일반적이지 못한
+일반적인 상식조차 갖추지 못한
+일반적인 기준에도 미치지 못한
+일반인이라 부르기조차
+민망한 개찐따들이랑 엮이기 싫다고
+일반인으로서 말하는데
+신창섭 미쳤지 이건 안돼
+일반인으로서 이건 안돼
+생긴것 같아 정신병 신이된것같아
+미쳤지
+신창섭 미쳤지 이건 안돼
+일반인으로서 이건 안돼
+생길것 같아 정신병 신이된것같아
+米 쳤 지
+
+
+
+
+
+
+일반인으로서 참을 수가 없어
+일반인으로서 이해할 수가 없어
+일반적인 게임에 일반적이지 못한
+콜라보를 한다는 게 말이 되냐고
+
+
+
+
+신창섭 미쳤지 이건 안돼
+일반인으로서 이건 안돼
+생긴것 같아 정신병 신이된것같아
+미쳤지
+신창섭 미쳤지 이건 안돼
+일반인으로서 이건 안돼
+생길것 같아 정신병 신이된것같아
+米 쳤 지</text>
+      <sha1>hnwrtu6lkvu32l1mgt0hg9fe889n5sf</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:내 직장 AI 개새끼야</title>
+    <ns>3200</ns>
+    <id>2736</id>
+    <revision>
+      <id>3126</id>
+      <timestamp>2026-12-26T09:36:40Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 신창섭이 슈퍼맨처럼 하늘을 날았으면 좋겠어!  그런데! 대체 왜 잘 나는데? 액션도 왜 잘 하는데?  씨발! 이건 또 뭐야? 이젠 추락도 잘 하잖아!  오른손에 초코우유도 존나게 잘뽑아 씨발!  자전거 브이로그는 기본인건데   스카이다이빙도 지리네! 씨발!  이 씹새끼 말 존나 잘 들어!  여전히 뽑는 속도는 개느린데?  불만하지마! 이젠 편집도 하네, 씨발! 진짜 딸깍이...</comment>
+      <origin>3126</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="1644" sha1="feei7mw9xagasve2ykhux21k0cqyll3" xml:space="preserve">신창섭이 슈퍼맨처럼 하늘을 날았으면 좋겠어!
+
+그런데! 대체 왜 잘 나는데? 액션도 왜 잘 하는데?
+
+씨발! 이건 또 뭐야? 이젠 추락도 잘 하잖아!
+
+오른손에 초코우유도 존나게 잘뽑아 씨발!
+
+자전거 브이로그는 기본인건데 
+
+스카이다이빙도 지리네! 씨발!
+
+이 씹새끼 말 존나 잘 들어!
+
+여전히 뽑는 속도는 개느린데?
+
+불만하지마! 이젠 편집도 하네, 씨발! 진짜 딸깍이 되는 중
+
+아니 쥐고 있는 칼을 휘둘러 달랬더니
+
+아니 너무 잘 휘두르네 무섭다
+
+씨발 게임을 하고 자빠졌네 에라이
+
+아니 쟤는 갑자기 어디서 나온거야?
+
+눈에서 레이저 쏴달라고! 소린 왜 켜래?
+
+이 효과음은 대체 뭐냐! 
+
+마스크(Masking)은 뭐야!누끼도 따냐?
+
+이건 또 뭐야 존나 잘 따네
+
+창노스가 권총을 들어 정면을 쐈으면 좋겠어!
+
+그런데! 대체 왜 잘 쏘는데? 액션은 왜 지리는데?
+
+아니 대체 콘티는 왜 잘 뽑아대는거야
+
+씨1발 한번 더 돈 내라고? 또? 한번 더 돈 내라고?
+
+이 씨발! AI 새끼!
+
+씹새끼 짤 존나 잘 뽑아!
+
+내껀 대체 왜 구린거야?
+
+슬롭 뽑지 마! 화질은 왜 바꾸는건데?
+
+티배깅은 왜 쳐해ㅐㅐㅐㅐ
+
+아니 쌀 광고를 찍는거야?
+
+음식은 왜 씨발 그렇게 못 뽑아
+
+상세 페이지는 어디서 나온 거야?
+
+리뷰 주작도 맡긴 거냐?
+
+하 AI 씨1발!
+
+손을 그대로 유지한 채 클로즈업만 했으면 좋겠어
+
+그런데 손을 왜 흔드는 건데
+
+어,어?
+
+그건 안된다! 직장만큼은 안돼!  
+
+크악! AI 개새끼야!</text>
+      <sha1>feei7mw9xagasve2ykhux21k0cqyll3</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>가사:신 안이야</title>
+    <ns>3200</ns>
+    <id>2737</id>
+    <revision>
+      <id>3127</id>
+      <timestamp>2026-12-26T09:37:32Z</timestamp>
+      <contributor>
+        <username>ㅇㅇ74</username>
+        <id>52</id>
+      </contributor>
+      <comment>새 문서: 우리 이번 업뎃 역대급일 건데 관광 한번 와보는건 천재적인 선택 기웃대는 선생 이런 컨셉 어때? 잠깐 한번 둘러봐도손해 아냐 절대  혹시 메이플 아일랜드 관광이 처음이야 여긴 학생들로 가득한 천사의 섬이야 커스텀 먹을것 커플 썸 얻을 걸 접을 건 거들떠보지 말아주세요  신 안이야 신안이야 신나게 즐길 시간이야 신 안이야 신안이야 널 기쁘게 할 신앙이야...</comment>
+      <origin>3127</origin>
+      <model>text</model>
+      <format>text/plain</format>
+      <text bytes="1533" sha1="7shtrm2ebe0tgeh2cyuvujg73zjd6y4" xml:space="preserve">우리 이번 업뎃
+역대급일 건데
+관광 한번 와보는건 천재적인 선택
+기웃대는 선생
+이런 컨셉 어때?
+잠깐 한번 둘러봐도손해 아냐 절대
+
+혹시 메이플 아일랜드 관광이 처음이야
+여긴 학생들로 가득한 천사의 섬이야
+커스텀 먹을것 커플 썸 얻을 걸
+접을 건 거들떠보지 말아주세요
+
+신 안이야 신안이야
+신나게 즐길 시간이야
+신 안이야 신안이야
+널 기쁘게 할 신앙이야
+신창섭의 손 안이야
+
+리선족은 화내
+망하라는 바램
+창팝으로 퍼뜨려진 부풀려진 만행
+외부인들 딴에
+이상하다 말해당당하게 쌀 파는 건 우리 지역 관행
+염려되는 문제없앤 차별화 정책
+전부 잊혀지게 할게 잘못된 선롄
+노력하는 모습 여태 보여줘도 너넨
+예의없이 굴면 전체 고소할건데
+
+신 안이야 신안이야
+신나게 즐길 시간이야
+신 안이야 신 안이야
+널 기쁘게 할 신앙이야
+신창섭의 손 안이야
+
+수많은 사람들이 재획에 전념 중이야
+어차피 사회에 적응 못한 청년들이야
+신의 품 안에선 거뜬해 수천명 쯤이야
+먹여주고 보살펴주는 평생 연금이야
+
+너거 이름은 이제 씨발년이여
+
+신안이야 신안이야
+신나게 즐길 시간이야
+신안이야 신안이야
+널 기쁘게 할 신앙이야
+
+신 아니야 신 아니야
+속은놈이 병신 아니야
+스카니아 쌀팔이야
+이게 네 평생 직장이야
+여기가 네 집 안이야
+
+여기가 네 집 안이야</text>
+      <sha1>7shtrm2ebe0tgeh2cyuvujg73zjd6y4</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>틀:창드컵 수록곡 가사 모음</title>
+    <ns>10</ns>
+    <id>2738</id>
+    <revision>
+      <id>3128</id>
+      <timestamp>2026-12-26T12:38:18Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>창드컵 수록곡 가사 모음 드롭다운 (개발 위키 rev 3857)</comment>
+      <origin>3128</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1434" sha1="gyhukcmwxv5pmiqjfldw36l3uccxxs3" xml:space="preserve">&lt;!------------------------------&gt;&lt;onlyinclude&gt;&lt;!--------------------------------
+
+곡 목록만 출력하고, 가사는 곡을 눌렀을 때 스크립트가 가져온다.
+가사를 이 문서의 내용에 포함하지 않아 창드컵 문서가 가사 검색에 잡히지 않는다.
+
+가사를 표시하는 뷰어(가사.js, 가사.css)도 곡을 처음 눌렀을 때 스크립트가 불러온다.
+
+--&gt;&lt;usestyle src="창드컵 수록곡 가사 모음.css" /&gt;&lt;usescript src="창드컵 수록곡 가사 모음.js" /&gt;&lt;!--
+
+--&gt;&lt;div class="mw--cup-lyrics navigation-not-searchable"&gt;&lt;!--
+	--&gt;&lt;div class="mw--cup-lyrics-picker"&gt;&lt;div class="mw--cup-lyrics-menu"&gt;&lt;div class="mw--cup-lyrics-list"&gt;&lt;!--
+		--&gt;{{#cargo_query: tables = 수록창드컵, 창팝
+		| fields = 창팝._pageName = 문서이름, 창팝.곡명 = 표시이름, 창팝.유튜브Id
+		| where = 수록창드컵.창드컵 = "{{#or: {{{창드컵|}}} | {{문서이름}} }}"
+		| join on = 수록창드컵._pageID = 창팝._pageID
+		| format = template
+		| template = 창드컵 수록곡 가사 모음/항목
+		| named args = yes
+		}}&lt;!--
+	--&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;!--
+--&gt;&lt;/div&gt;&lt;!--
+
+--------------------------------&gt;&lt;/onlyinclude&gt;&lt;!-------------------------------
+
+--------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
+
+--&gt;{{설명문서}}[[분류:카고 쿼리용 틀]]&lt;!--
+
+--------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
+      <sha1>gyhukcmwxv5pmiqjfldw36l3uccxxs3</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>틀:창드컵 수록곡 가사 모음/항목</title>
+    <ns>10</ns>
+    <id>2739</id>
+    <revision>
+      <id>3129</id>
+      <timestamp>2026-12-26T12:38:29Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>창드컵 수록곡 가사 모음 드롭다운 (개발 위키 rev 3851)</comment>
+      <origin>3129</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="812" sha1="npz5g2lbgjxesuez8c8xv4adscr8k59" xml:space="preserve">&lt;!------------------------------&gt;&lt;onlyinclude&gt;&lt;!--------------------------------
+
+--&gt;&lt;div class="mw--cup-lyrics-item"&gt;&lt;!--
+	--&gt;&lt;div class="mw--cup-lyrics-thumbnail"&gt;{{#if: {{{유튜브Id|}}} | https://i.ytimg.com/vi/{{{유튜브Id}}}/mqdefault.jpg }}&lt;/div&gt;&lt;!--
+	--&gt;&lt;div class="mw--cup-lyrics-text"&gt;&lt;!--
+		--&gt;[[{{{문서이름}}}|{{#or: {{{표시이름|}}} | {{{문서이름}}} }}]]&lt;!--
+		--&gt;{{#ifexist: 가사:{{{문서이름}}} | | &lt;span class="mw--cup-lyrics-missing"&gt;가사 없음&lt;/span&gt; }}&lt;!--
+	--&gt;&lt;/div&gt;&lt;!--
+--&gt;&lt;/div&gt;&lt;!--
+
+--------------------------------&gt;&lt;/onlyinclude&gt;&lt;!-------------------------------
+
+--------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
+
+--&gt;[[분류:카고 쿼리용 틀]]&lt;!--
+
+--------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
+      <sha1>npz5g2lbgjxesuez8c8xv4adscr8k59</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>미디어위키:창드컵 수록곡 가사 모음.js</title>
+    <ns>8</ns>
+    <id>2740</id>
+    <revision>
+      <id>3130</id>
+      <timestamp>2026-12-26T12:38:39Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>창드컵 수록곡 가사 모음 드롭다운 (개발 위키 rev 3855)</comment>
+      <origin>3130</origin>
+      <model>javascript</model>
+      <format>text/javascript</format>
+      <text bytes="12551" sha1="4enfdx4sj5tubemsoepbpkyp6rldeau" xml:space="preserve">/*
+ * '틀:창드컵 수록곡 가사 모음'의 곡 목록을 탭으로 만듭니다.
+ *
+ * 가사는 곡을 눌렀을 때만 API로 가져옵니다. 창드컵 문서의 내용에 가사가 들어가면
+ * 가사 검색에 창드컵 문서가 섞이기 때문입니다. 한 번 가져온 가사는 다시 요청하지 않습니다.
+ *
+ * 처음에는 곡 목록을 펼쳐 두고, 곡을 고르면 접습니다. 그 뒤로는 위에 붙어 따라오는
+ * 막대를 눌러 목록을 가사 위에 겹쳐 엽니다.
+ *
+ * 스크립트가 동작하지 않으면 곡 목록은 곡 문서로 가는 링크로 남습니다.
+ */
+( function () {
+	'use strict';
+
+	// 가사가 이보다 늦게 오면(밀리초) 화면을 먼저 바꾸고 진행 막대를 보여 줍니다.
+	var SLOW_LOADING_DELAY = 400;
+
+	// 가사 뷰어가 붙기를 기다리는 최대 시간(밀리초). 넘으면 뷰어 없이 가사를 보여 줍니다.
+	var VIEWER_MOUNT_TIMEOUT = 1000;
+
+	var containerCount = 0;
+
+	function createElement( tagName, className, text ) {
+		var element = document.createElement( tagName );
+		element.className = className;
+		if ( text ) {
+			element.textContent = text;
+		}
+		return element;
+	}
+
+	function fetchLyrics( title ) {
+		return mw.loader.using( 'mediawiki.api' ).then( function () {
+			return new mw.Api().get( {
+				action: 'parse',
+				title: title,
+				text: '{{가사|1=' + title + '}}',
+				contentmodel: 'wikitext',
+				prop: 'text',
+				disablelimitreport: true,
+				formatversion: 2
+			} );
+		} ).then( function ( response ) {
+			return response.parse.text;
+		} );
+	}
+
+	function loadStyle( url ) {
+		return new Promise( function ( resolve, reject ) {
+			var link = document.createElement( 'link' );
+			link.rel = 'stylesheet';
+			link.href = url;
+			link.onload = resolve;
+			link.onerror = reject;
+			document.head.append( link );
+		} );
+	}
+
+	// 가사 뷰어는 Vue와 Codex까지 쓰는 큰 스크립트라, 곡을 처음 눌렀을 때 한 번만 불러옵니다.
+	// 뷰어를 불러오지 못해도 가사는 볼 수 있어야 하므로 실패를 알리지 않고, 다음 곡에서 다시 시도합니다.
+	var viewerLoading = null;
+	function loadViewer() {
+		viewerLoading = viewerLoading || Promise.all( [
+			// 가사.js가 스스로 불러오는 모듈이지만, 가사와 뷰어가 한 번에 나타나도록 미리 기다립니다.
+			mw.loader.using( [ 'vue', '@wikimedia/codex', 'mediawiki.api', 'mediawiki.Title' ] ),
+			mw.loader.using( 'mediawiki.util' ).then( function () {
+				return Promise.all( [
+					loadStyle( mw.util.getUrl( 'MediaWiki:가사.css', { action: 'raw', ctype: 'text/css' } ) ),
+					mw.loader.getScript( mw.util.getUrl( 'MediaWiki:가사.js', { action: 'raw', ctype: 'text/javascript' } ) )
+				] );
+			} )
+		] ).then( function () {
+			return true;
+		}, function ( error ) {
+			viewerLoading = null;
+			mw.log.warn( '가사 뷰어를 불러오지 못했습니다.', error );
+			return false;
+		} );
+		return viewerLoading;
+	}
+
+	// 새로 넣은 가사에 뷰어를 붙입니다. 뷰어(가사.js)는 이 훅을 받아 문서에 있는 가사를 찾아 붙습니다.
+	function mountViewer( panel ) {
+		return new Promise( function ( resolve ) {
+			var observer = new MutationObserver( resolve );
+			observer.observe( panel, { subtree: true, attributeFilter: [ 'data-lyrics-viewer-mounted' ] } );
+			setTimeout( resolve, VIEWER_MOUNT_TIMEOUT );
+			mw.hook( 'wikipage.content' ).fire( $( panel ) );
+		} );
+	}
+
+	function showMessage( parent, text ) {
+		parent.replaceChildren( createElement( 'p', 'mw--cup-lyrics-message', text ) );
+	}
+
+	// 곡 문서로 가는 링크를 가사를 여는 탭으로 바꿉니다.
+	function createSong( item, id ) {
+		var link = item.querySelector( '.mw--cup-lyrics-text &gt; a' );
+		var thumbnail = item.querySelector( '.mw--cup-lyrics-thumbnail' );
+		thumbnail.querySelectorAll( 'img' ).forEach( function ( image ) {
+			// 위키가 넣는 대체 텍스트는 파일 이름(mqdefault.jpg)이라 곡명 앞에 읽히지 않게 비웁니다.
+			image.alt = '';
+		} );
+
+		var song = {
+			title: link.title || link.textContent,
+			name: link.textContent,
+			href: link.href,
+			thumbnail: thumbnail,
+			tab: createElement( 'button', item.className ),
+			panel: createElement( 'div', 'mw--cup-lyrics-panel' ),
+			isLoading: false,
+			isLoaded: false
+		};
+		song.tab.type = 'button';
+		song.tab.id = id;
+		// 긴 곡명은 잘리므로 마우스를 올리면 전체를 보여 줍니다.
+		song.tab.title = song.name;
+		song.tab.setAttribute( 'role', 'tab' );
+		song.tab.setAttribute( 'aria-selected', 'false' );
+		song.tab.setAttribute( 'aria-controls', id + '-panel' );
+		song.tab.tabIndex = -1;
+		link.replaceWith( createElement( 'span', 'mw--cup-lyrics-name', song.name ) );
+		song.tab.append.apply( song.tab, Array.from( item.childNodes ) );
+		item.replaceWith( song.tab );
+
+		song.panel.id = id + '-panel';
+		song.panel.hidden = true;
+		song.panel.setAttribute( 'role', 'tabpanel' );
+		song.panel.setAttribute( 'aria-labelledby', id );
+		return song;
+	}
+
+	function loadLyrics( song, onSettled ) {
+		if ( song.isLoading || song.isLoaded ) {
+			return;
+		}
+		song.isLoading = true;
+		song.panel.replaceChildren();
+
+		Promise.all( [ fetchLyrics( song.title ), loadViewer() ] ).then( function ( results ) {
+			song.panel.innerHTML = results[ 0 ];
+			song.isLoaded = true;
+			return results[ 1 ] &amp;&amp; mountViewer( song.panel );
+		}, function () {
+			showMessage( song.panel, '가사를 불러오지 못했습니다. 곡을 다시 눌러 주세요.' );
+		} ).finally( function () {
+			song.isLoading = false;
+			onSettled( song );
+		} );
+	}
+
+	function initialize( container ) {
+		var picker = container.querySelector( '.mw--cup-lyrics-picker' );
+		var menu = container.querySelector( '.mw--cup-lyrics-menu' );
+		var list = container.querySelector( '.mw--cup-lyrics-list' );
+		var idPrefix = 'mw--cup-lyrics-' + ( ++containerCount );
+
+		var songs = Array.from( list.querySelectorAll( '.mw--cup-lyrics-item' ), function ( item, index ) {
+			return createSong( item, idPrefix + '-' + index );
+		} );
+		if ( !songs.length ) {
+			return;
+		}
+		songs[ 0 ].tab.tabIndex = 0;
+		list.setAttribute( 'role', 'tablist' );
+		list.setAttribute( 'aria-orientation', 'vertical' );
+		list.setAttribute( 'aria-label', '가사를 볼 곡' );
+		// 휴대전화에서 모든 곡이 한 화면에 들어오도록 줄 높이를 정하는 데 씁니다.
+		container.style.setProperty( '--cup-lyrics-count', songs.length );
+
+		// 지금 곡을 보여 주고 곡 목록을 여닫는 막대
+		var bar = createElement( 'div', 'mw--cup-lyrics-bar' );
+		var toggle = createElement( 'button', 'mw--cup-lyrics-toggle' );
+		var toggleName = createElement( 'span', 'mw--cup-lyrics-toggle-name', '곡 선택...' );
+		var songLink = createElement( 'a', 'mw--cup-lyrics-songlink', '곡 문서' );
+		menu.id = idPrefix + '-menu';
+		toggle.type = 'button';
+		toggle.setAttribute( 'aria-controls', menu.id );
+		toggle.append( toggleName, createElement( 'span', 'mw--cup-lyrics-arrow citizen-ui-icon mw-ui-icon-wikimedia-collapse' ) );
+		bar.append( toggle );
+
+		var progress = createElement( 'div', 'mw--cup-lyrics-progress' );
+		progress.setAttribute( 'role', 'progressbar' );
+		progress.setAttribute( 'aria-label', '가사를 불러오는 중' );
+		progress.append( createElement( 'div', 'mw--cup-lyrics-progress-bar' ) );
+		picker.prepend( bar, progress );
+
+		var panels = createElement( 'div', 'mw--cup-lyrics-panels' );
+		songs.forEach( function ( song ) {
+			panels.append( song.panel );
+		} );
+		container.append( panels );
+
+		function setOpen( open ) {
+			container.toggleAttribute( 'data-open', open );
+			toggle.setAttribute( 'aria-expanded', String( open ) );
+		}
+
+		var selectedSong = null;
+		// 곡을 골랐지만 가사를 기다리느라 아직 화면을 바꾸지 않은 상태
+		var isWaiting = false;
+		var slowLoadingTimer;
+
+		function showSong( song ) {
+			var hadFocus = song.tab === document.activeElement;
+			var isTopHidden = container.getBoundingClientRect().top &lt; parseFloat( getComputedStyle( picker ).top );
+			isWaiting = false;
+			clearTimeout( slowLoadingTimer );
+
+			toggleName.textContent = song.name;
+			toggle.querySelectorAll( '.mw--cup-lyrics-thumbnail' ).forEach( function ( old ) {
+				old.remove();
+			} );
+			toggle.prepend( song.thumbnail.cloneNode( true ) );
+			songLink.href = song.href;
+			bar.append( songLink );
+			container.setAttribute( 'data-selected', '' );
+			songs.forEach( function ( other ) {
+				other.panel.hidden = other !== song;
+			} );
+			container.toggleAttribute( 'data-loading', song.isLoading );
+
+			setOpen( false );
+			// 목록이 닫혀 곡이 사라지면 초점을 막대로 옮깁니다.
+			if ( hadFocus ) {
+				toggle.focus( { preventScroll: true } );
+			}
+			// 긴 가사를 내려 읽다가 다른 곡을 고르면 새 가사의 처음이 보이게 합니다.
+			if ( isTopHidden ) {
+				container.scrollIntoView();
+			}
+		}
+
+		// 가사가 올 때까지 화면을 그대로 두었다가 한 번에 바꿔 깜빡이지 않게 합니다.
+		function select( song ) {
+			songs.forEach( function ( other ) {
+				var selected = other === song;
+				other.tab.setAttribute( 'aria-selected', String( selected ) );
+				other.tab.tabIndex = selected ? 0 : -1;
+			} );
+			selectedSong = song;
+			isWaiting = true;
+			clearTimeout( slowLoadingTimer );
+
+			loadLyrics( song, function () {
+				// 기다리는 동안 다른 곡을 골랐다면 그 곡을 보여 줄 차례이므로 넘어갑니다.
+				if ( song !== selectedSong ) {
+					return;
+				}
+				if ( isWaiting ) {
+					showSong( song );
+				} else {
+					container.removeAttribute( 'data-loading' );
+				}
+			} );
+
+			if ( song.isLoading ) {
+				slowLoadingTimer = setTimeout( function () {
+					showSong( song );
+				}, SLOW_LOADING_DELAY );
+			} else {
+				showSong( song );
+			}
+		}
+
+		// 방향키는 초점만 옮깁니다. 지나가는 곡마다 가사를 요청하지 않기 위함입니다.
+		function moveFocus( event, index ) {
+			var firstLeft = songs[ 0 ].tab.getBoundingClientRect().left;
+			var columnLength = songs.filter( function ( song ) {
+				return Math.abs( song.tab.getBoundingClientRect().left - firstLeft ) &lt; 1;
+			} ).length;
+			var target = songs[ {
+				ArrowDown: index + 1,
+				ArrowUp: index - 1,
+				ArrowRight: index + columnLength,
+				ArrowLeft: index - columnLength,
+				Home: 0,
+				End: songs.length - 1
+			}[ event.key ] ];
+			if ( /^(Arrow|Home$|End$)/.test( event.key ) ) {
+				event.preventDefault();
+			}
+			if ( target ) {
+				target.tab.focus();
+			}
+		}
+
+		songs.forEach( function ( song, index ) {
+			song.tab.addEventListener( 'click', function () {
+				select( song );
+			} );
+			song.tab.addEventListener( 'keydown', function ( event ) {
+				moveFocus( event, index );
+			} );
+		} );
+
+		// 막대가 화면 중간에 있을 때 열면 목록 아래쪽이 화면을 벗어나므로, 모자란 만큼 올립니다.
+		function revealMenu() {
+			var menuBottom = menu.getBoundingClientRect().bottom + parseFloat( getComputedStyle( menu ).scrollMarginBottom );
+			var distance = Math.min(
+				menuBottom - window.innerHeight,
+				picker.getBoundingClientRect().top - parseFloat( getComputedStyle( picker ).top )
+			);
+			if ( distance &gt; 0 ) {
+				window.scrollBy( {
+					top: distance,
+					behavior: matchMedia( '(prefers-reduced-motion: reduce)' ).matches ? 'auto' : 'smooth'
+				} );
+			}
+		}
+
+		toggle.addEventListener( 'click', function () {
+			var open = !container.hasAttribute( 'data-open' );
+			setOpen( open );
+			if ( open ) {
+				revealMenu();
+			}
+		} );
+		// 가사 위에 겹쳐 열린 목록은 바깥을 누르거나 Esc를 누르면 닫습니다.
+		// 곡을 고르기 전의 목록은 가사를 가리지 않으므로 그대로 둡니다.
+		function isOverlayOpen() {
+			return container.hasAttribute( 'data-selected' ) &amp;&amp; container.hasAttribute( 'data-open' );
+		}
+		document.addEventListener( 'click', function ( event ) {
+			if ( isOverlayOpen() &amp;&amp; !picker.contains( event.target ) ) {
+				setOpen( false );
+			}
+		} );
+		document.addEventListener( 'keydown', function ( event ) {
+			if ( event.key === 'Escape' &amp;&amp; isOverlayOpen() ) {
+				setOpen( false );
+				toggle.focus( { preventScroll: true } );
+			}
+		} );
+
+		setOpen( true );
+		container.classList.add( 'mw--cup-lyrics--ready' );
+	}
+
+	mw.hook( 'wikipage.content' ).add( function ( $content ) {
+		$content.find( '.mw--cup-lyrics' ).each( function () {
+			if ( !this.dataset.initialized ) {
+				this.dataset.initialized = '1';
+				initialize( this );
+			}
+		} );
+	} );
+}() );</text>
+      <sha1>4enfdx4sj5tubemsoepbpkyp6rldeau</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>미디어위키:창드컵 수록곡 가사 모음.css</title>
+    <ns>8</ns>
+    <id>2741</id>
+    <revision>
+      <id>3131</id>
+      <timestamp>2026-12-26T12:38:49Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>창드컵 수록곡 가사 모음 드롭다운 (개발 위키 rev 3853)</comment>
+      <origin>3131</origin>
+      <model>css</model>
+      <format>text/css</format>
+      <text bytes="7565" sha1="21ww5wd2yd8uhbl9n9j7uueo87flebh" xml:space="preserve">.mw--cup-lyrics {
+	/* 곡 목록 한 줄의 높이 */
+	--cup-lyrics-row-height: 2.5rem;
+	margin-block: var(--space-md, 1rem);
+	border-radius: var(--border-radius-medium);
+	box-shadow: var(--box-shadow-border);
+}
+
+/* 막대: 지금 곡을 보여 주고, 누르면 곡 목록을 여닫는다. 가사를 읽는 동안 위에 붙어 따라온다 */
+
+.mw--cup-lyrics-picker {
+	position: sticky;
+	top: var(--height-sticky-header, 0px);
+	z-index: 2;
+	border-radius: var(--border-radius-medium) var(--border-radius-medium) 0 0;
+	background-color: var(--color-surface-0);
+}
+
+/* 겹쳐 열린 목록과 막대를 한 덩어리로 보이게 하고, 뒤따르는 다른 창드컵의 막대보다 위에 둔다 */
+.mw--cup-lyrics[data-selected][data-open] .mw--cup-lyrics-picker {
+	z-index: 3;
+	box-shadow: var(--box-shadow-border);
+}
+
+.mw--cup-lyrics-bar {
+	display: flex;
+	align-items: center;
+	height: 3rem;
+	border-bottom: var(--border-base);
+}
+
+.mw--cup-lyrics-toggle {
+	display: flex;
+	flex: 1;
+	align-items: center;
+	gap: var(--space-xs, 0.5rem);
+	min-width: 0;
+	height: 100%;
+	margin: 0;
+	padding: 0 var(--space-sm, 0.75rem);
+	border: 0;
+	border-radius: var(--border-radius-medium);
+	background: transparent;
+	color: var(--color-emphasized);
+	font: inherit;
+	font-weight: var(--font-weight-semi-bold);
+	text-align: start;
+	cursor: pointer;
+}
+
+.mw--cup-lyrics-toggle .mw--cup-lyrics-thumbnail {
+	height: 2rem;
+}
+
+.mw--cup-lyrics-toggle-name {
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.mw--cup-lyrics-arrow {
+	flex: none;
+	transition: transform 0.2s ease;
+}
+
+.mw--cup-lyrics:not([data-open]) .mw--cup-lyrics-arrow {
+	transform: rotate(180deg);
+}
+
+/* 가사를 불러오는 데 오래 걸릴 때만 막대 아래쪽 선 위에 보이는 진행 막대.
+   Codex의 것과 같은 모양이지만, Codex는 첫 곡을 누른 뒤에야 불러오므로 직접 그린다 */
+.mw--cup-lyrics-progress {
+	position: absolute;
+	inset-inline: 0;
+	top: calc(3rem - 0.25rem);
+	height: 0.25rem;
+	overflow: hidden;
+}
+
+.mw--cup-lyrics-progress-bar {
+	width: 33.33%;
+	height: 100%;
+	background-color: var(--color-progressive);
+	animation: mw--cup-lyrics-progress 1.6s linear infinite;
+}
+
+@keyframes mw--cup-lyrics-progress {
+	from {
+		transform: translateX(-100%);
+	}
+
+	to {
+		transform: translateX(300%);
+	}
+}
+
+.mw--cup-lyrics:not([data-loading]) .mw--cup-lyrics-progress {
+	display: none;
+}
+
+.mw--cup-lyrics-songlink {
+	flex: none;
+	padding: var(--space-xs, 0.5rem) var(--space-sm, 0.75rem);
+	font-size: var(--font-size-small);
+}
+
+/* 곡 목록 */
+
+.mw--cup-lyrics-menu {
+	padding: var(--space-xs, 0.5rem);
+	scroll-margin-bottom: var(--space-xs, 0.5rem);
+}
+
+.mw--cup-lyrics--ready:not([data-open]) .mw--cup-lyrics-menu {
+	display: none;
+}
+
+/* 곡을 고른 뒤에는 목록이 가사를 밀어내지 않고 그 위에 겹쳐 열린다 */
+.mw--cup-lyrics[data-selected] .mw--cup-lyrics-menu {
+	position: absolute;
+	inset-inline: 0;
+	top: 100%;
+	max-height: calc(100dvh - var(--height-sticky-header, 0px) - 3rem - var(--header-size, 3.5rem));
+	overflow-y: auto;
+	overscroll-behavior: contain;
+	border-radius: 0 0 var(--border-radius-medium) var(--border-radius-medium);
+	background-color: var(--color-surface-0);
+	box-shadow: var(--box-shadow-border), var(--box-shadow-large);
+	/* 그림자가 막대와 만나는 위쪽으로 번지지 않게 자른다 */
+	clip-path: inset(0 -3rem -3rem);
+}
+
+/* 곡 순서가 위에서 아래로, 그다음 오른쪽 열로 이어지게 다단으로 놓는다 */
+.mw--cup-lyrics-list {
+	columns: 10rem auto;
+	column-gap: var(--space-xxs, 0.25rem);
+}
+
+.mw--cup-lyrics-item {
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	gap: var(--space-xs, 0.5rem);
+	width: 100%;
+	height: var(--cup-lyrics-row-height);
+	margin: 0;
+	padding: 0 var(--space-xxs, 0.25rem);
+	border: 0;
+	border-radius: var(--border-radius-base);
+	background: transparent;
+	color: var(--color-base);
+	font: inherit;
+	font-size: 0.8125rem;
+	line-height: 1.2;
+	text-align: start;
+	break-inside: avoid;
+}
+
+button.mw--cup-lyrics-item {
+	cursor: pointer;
+}
+
+/* 터치 화면에서는 누른 뒤에도 hover가 남으므로 마우스를 쓸 때만 적용한다 */
+@media (hover: hover) {
+	button.mw--cup-lyrics-item:hover,
+	.mw--cup-lyrics-toggle:hover {
+		background-color: var(--background-color-button-quiet--hover);
+	}
+}
+
+button.mw--cup-lyrics-item:focus-visible,
+.mw--cup-lyrics-toggle:focus-visible {
+	outline: 2px solid var(--color-progressive);
+	outline-offset: -2px;
+}
+
+button.mw--cup-lyrics-item[aria-selected="true"] {
+	background-color: var(--background-color-progressive-subtle);
+	color: var(--color-progressive);
+	font-weight: var(--font-weight-medium, 500);
+}
+
+.mw--cup-lyrics-thumbnail {
+	flex: none;
+	height: calc(var(--cup-lyrics-row-height) - 0.5rem);
+	aspect-ratio: 16 / 9;
+	border-radius: var(--border-radius-base);
+	background-color: var(--background-color-neutral-subtle);
+	overflow: hidden;
+}
+
+.mw--cup-lyrics-thumbnail img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.mw--cup-lyrics-text {
+	min-width: 0;
+}
+
+.mw--cup-lyrics-name,
+.mw--cup-lyrics-text &gt; a {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	overflow-wrap: anywhere;
+}
+
+/* 가사가 없는 곡은 곡명을 한 줄로 줄이고 둘째 줄에 알린다 */
+.mw--cup-lyrics-missing {
+	display: block;
+	color: var(--color-subtle);
+	font-size: 0.6875rem;
+	font-style: italic;
+	font-weight: var(--font-weight-normal, 400);
+}
+
+.mw--cup-lyrics-text:has(&gt; .mw--cup-lyrics-missing) &gt; :first-child {
+	-webkit-line-clamp: 1;
+}
+
+/* 가사 */
+
+.mw--cup-lyrics-panels {
+	padding: var(--space-md, 1rem);
+	/* 가사 뷰어의 버튼이 붙을 때 브라우저가 가사를 기준으로 스크롤을 옮겨 처음 위치가 어긋나지 않게 한다 */
+	overflow-anchor: none;
+}
+
+.mw--cup-lyrics:not([data-selected]) .mw--cup-lyrics-panels {
+	display: none;
+}
+
+/* 불러오는 동안 문서가 짧아지면 새 가사의 처음으로 스크롤할 공간이 없어지고,
+   가사가 채워질 때 브라우저가 이전 스크롤 위치로 되돌린다 */
+.mw--cup-lyrics[data-loading] .mw--cup-lyrics-panels {
+	min-height: 100vh;
+	/* 가사에 뷰어가 붙은 뒤 한 번에 보여 준다 */
+	visibility: hidden;
+}
+
+.mw--cup-lyrics-message {
+	margin: 0;
+	color: var(--color-subtle);
+}
+
+@media (min-width: 1120px) {
+	.mw--cup-lyrics {
+		--cup-lyrics-row-height: 2.75rem;
+	}
+
+	.mw--cup-lyrics-list {
+		columns: 12rem auto;
+	}
+}
+
+@media (max-width: 1119px) {
+	/* 화면 아래에 붙는 스킨의 메뉴만큼 띄운다 */
+	.mw--cup-lyrics-menu {
+		scroll-margin-bottom: var(--header-size, 3.5rem);
+	}
+
+	/* 이 너비부터 스킨(Citizen)이 화면 아래에 버튼을 띄운다. 목록의 마지막 줄을 가리지 않게 한다 */
+	body:has(.mw--cup-lyrics[data-selected][data-open]) :is(.citizen-page-actions, .citizen-toc) {
+		visibility: hidden;
+	}
+}
+
+/* 휴대전화: 두 열로 놓고, 막대와 아래쪽 메뉴를 뺀 높이에 모든 곡이 들어오게 줄 높이를 맞춘다 */
+@media (max-width: 639px) {
+	.mw--cup-lyrics {
+		--cup-lyrics-row-height: clamp(2rem, calc((100dvh - 8rem) * 2 / (var(--cup-lyrics-count, 32) + 1)), 2.75rem);
+	}
+
+	.mw--cup-lyrics-list {
+		columns: 2;
+	}
+
+	.mw--cup-lyrics-item {
+		font-size: var(--font-size-x-small);
+	}
+
+	.mw--cup-lyrics-panels {
+		padding: var(--space-xs, 0.5rem);
+	}
+
+	/* 떠 있는 뷰어 버튼이 가사 폭을 줄이지 않게 한 줄을 따로 준다 */
+	.mw--cup-lyrics-panels .mw--lyrics-viewer-bar {
+		float: none;
+	}
+}</text>
+      <sha1>21ww5wd2yd8uhbl9n9j7uueo87flebh</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>설명문서:틀:창드컵 수록곡 가사 모음</title>
+    <ns>3010</ns>
+    <id>2742</id>
+    <revision>
+      <id>3132</id>
+      <timestamp>2026-12-26T12:38:59Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>창드컵 수록곡 가사 모음 드롭다운 (개발 위키 rev 3856)</comment>
+      <origin>3132</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1179" sha1="th89puqr78qmzwz6bea201ffaqyfsdj" xml:space="preserve">&lt;noinclude&gt;{{문서:설명문서}}&lt;/noinclude&gt;
+{{원본보여주기}}
+창드컵 문서에서 수록곡을 골라 가사를 볼 수 있는 드롭다운을 넣습니다. 수록곡 목록은 카고에서 가져오므로 곡을 따로 적지 않아도 됩니다.
+
+* 가사는 곡을 눌렀을 때만 불러옵니다. 문서 내용에 가사가 포함되지 않아, 가사를 검색했을 때 창드컵 문서가 나오지 않습니다.
+* [[:분류:가사|가사]] 문서가 없는 곡에는 "가사 없음"이 표시됩니다. 그 곡을 눌러 바로 가사를 추가할 수 있습니다.
+* 자바스크립트를 쓸 수 없는 환경에서는 곡 문서로 가는 링크 목록으로 보입니다.
+
+동작과 모양은 [[미디어위키:창드컵 수록곡 가사 모음.js]]와 [[미디어위키:창드컵 수록곡 가사 모음.css]]에서 고칩니다.
+{{틀데이터|
+&lt;templatedata&gt;
+{
+	"params": {
+		"창드컵": {
+			"description": "수록곡을 가져올 창드컵 문서 이름",
+			"type": "wiki-page-name",
+			"default": "{{문서이름}}"
+		}
+	},
+	"description": "창드컵 수록곡을 골라 가사를 볼 수 있는 드롭다운을 넣습니다."
+}
+&lt;/templatedata&gt;
+}}</text>
+      <sha1>th89puqr78qmzwz6bea201ffaqyfsdj</sha1>
     </revision>
   </page>
 </mediawiki>
