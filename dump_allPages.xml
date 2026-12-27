@@ -43,17 +43,18 @@
     <ns>4</ns>
     <id>2</id>
     <revision>
-      <id>2992</id>
-      <parentid>2315</parentid>
-      <timestamp>2026-10-04T15:56:28Z</timestamp>
+      <id>3188</id>
+      <parentid>2992</parentid>
+      <timestamp>2026-12-27T06:48:28Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
-      <origin>2992</origin>
+      <comment>OpenSearch 도입으로 인해 더 이상 사실이 아닌 검색 조언 삭제</comment>
+      <origin>3188</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="4753" sha1="czp3t385jeiyztf9m04iq1hpb5ja7cy" xml:space="preserve">__목차숨김__
+      <text bytes="3832" sha1="olc9cz54xv58m3157va0r8tmqxone24" xml:space="preserve">__목차숨김__
 &lt;div class="chp--mainpage-nav"&gt;
 	&lt;div class="chp--mainpage-nav-sitelabel&gt;
 		&lt;div class="chp--mainpage-siteicon"&gt;{{서버}}/resources/assets/logo.svg&lt;/div&gt;
@@ -98,7 +99,6 @@
 &lt;/div&gt;
 현재 창팝위키에는 {{분류문서수:창팝|문서}}개의 [[창팝]] 문서와 {{사용자수}}명의 [[특수:사용자목록|사용자]]가 있습니다. 가사 추가, 문서 추가, 그 외 간단한 수정 무엇이든 기여를 환영합니다. 계정을 만들지 않아도 익명으로 편집할 수 있습니다. [[도움말:창팝위키에 기여하기]]부터 시작해보세요.
 
-'''검색 팁''' — 가사로 찾고 싶은 곡이 있다면, 검색창에서 '가사:'를 입력하고 기억나는 가사를 입력해 보세요. 가사 문서들에서 찾습니다.&lt;ref&gt;'가사:' 를 앞에 붙이면 &lt;code&gt;가사&lt;/code&gt; 이름공간에서 텍스트를 검색합니다. 창팝위키는 가사를 일반 문서와 별도로 관리하기 때문에 '가사:' 를 붙이지 않은 통합검색에서는 가사 텍스트가 바로 검색되지 않습니다. 이 경우 검색 설정에서 ‘모든 문서’를 선택하거나 ‘고급' 에서 '가사’ 이름공간을 추가해야 합니다.&lt;br&gt;&lt;br&gt;통합검색에서도 가사 검색이 바로 되도록 원본 소스가 아닌 최종 출력으로 검색되도록 하는 검색 강화 미디어위키 확장이 있지만, 고사양의 서버를 필요로 하여 현재는 사용하지 않고 있습니다. 추후 도입할 수도 있습니다.&lt;/ref&gt;
 &lt;div class="chp--mainpage-grid"&gt;
 &lt;div class="chp--mainpage-grid-main"&gt;&lt;/div&gt;
 &lt;div class="chp--mainpage-grid-side"&gt;&lt;/div&gt;
@@ -120,7 +120,7 @@
 
 &lt;usestyle src="대문.css" /&gt;
 [[분류:창팝위키]]</text>
-      <sha1>czp3t385jeiyztf9m04iq1hpb5ja7cy</sha1>
+      <sha1>olc9cz54xv58m3157va0r8tmqxone24</sha1>
     </revision>
   </page>
   <page>
@@ -743,18 +743,18 @@ a {
     <ns>4</ns>
     <id>12</id>
     <revision>
-      <id>2996</id>
-      <parentid>2995</parentid>
-      <timestamp>2026-10-04T16:08:17Z</timestamp>
+      <id>3189</id>
+      <parentid>2996</parentid>
+      <timestamp>2026-12-27T07:03:20Z</timestamp>
       <contributor>
         <username>창팝위키</username>
         <id>2</id>
       </contributor>
       <comment>/* 창팝위키 베타 오픈 */ 답변</comment>
-      <origin>2996</origin>
+      <origin>3189</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="6977" sha1="dojqn7rjb4cq96n6cvzsi68cgks5cic" xml:space="preserve">{{SHORTDESC:창팝위키의 소통 공간}}
+      <text bytes="7713" sha1="dl4zr70y1fqvhajz8on20qw6io8ryvd" xml:space="preserve">{{SHORTDESC:창팝위키의 소통 공간}}
 __새문단쓰기__
 [[분류:창팝위키]]
 {{창팝위키 둘러보기}}
@@ -798,6 +798,12 @@ __새문단쓰기__
 :*[[도움말:창팝위키에 기여하기]] 안내 문서 작성
 :*선착장 대신 쓸 수 있는 구글 폼 문의 창구 신설 (이 문서 맨 위에 링크가 있습니다)
 :&lt;br&gt;&lt;span class="signature-message"&gt;— [[사용자:창팝위키|창팝위키]] ([[사용자토론:창팝위키|토론]])&lt;/span&gt; 2026년 10월 5일 (월) 01:08 (KST)
+:업데이트:
+:*검색 개편: OpenSearch가 도입되었습니다. 이제 통합검색에서 가사가 검색되며 고급 검색 등 여러 기능들이 추가되었습니다.
+:*제작자별 곡 목록: 제작자 문서에 문서가 있는 해당 제작자의 모든 곡을 보여주는 틀이 추가되었습니다.
+:*가사 모음 통합: 각 창드컵별 하위 문서였던 가사 모음 문서를 창드컵 본 문서의 문단으로 통합했습니다.
+:*이제 문서를 새로 고치지 않아도 유튜브 조회수가 매일 자동으로 갱신됩니다.
+:&lt;br&gt;&lt;span class="signature-message"&gt;— [[사용자:창팝위키|창팝위키]] ([[사용자토론:창팝위키|토론]])&lt;/span&gt; 2026년 12월 27일 (일) 16:03 (KST)
 
 == 건?의?사항 ==
 
@@ -820,7 +826,7 @@ __새문단쓰기__
 전에 없던 문제가 발생한 경우 답글로 제보해주세요.&lt;br&gt;&lt;span class="signature-message"&gt;— [[사용자:창팝위키|창팝위키]] ([[사용자토론:창팝위키|토론]])&lt;/span&gt; 2026년 7월 27일 (월) 01:19 (KST)
 
 :비로그인 답글 테스트&lt;br&gt;&lt;span class="signature-message"&gt;— [[특수:기여/ㅇㅇ53|ㅇㅇ53]] ([[사용자토론:ㅇㅇ53|토론]])&lt;/span&gt; 2026년 7월 27일 (월) 01:22 (KST)</text>
-      <sha1>dojqn7rjb4cq96n6cvzsi68cgks5cic</sha1>
+      <sha1>dl4zr70y1fqvhajz8on20qw6io8ryvd</sha1>
     </revision>
   </page>
   <page>
@@ -23988,24 +23994,27 @@ Cultual, 어차피 언젠가
     <ns>0</ns>
     <id>483</id>
     <revision>
-      <id>1225</id>
-      <parentid>1155</parentid>
-      <timestamp>2025-11-25T10:03:37Z</timestamp>
+      <id>3168</id>
+      <parentid>1225</parentid>
+      <timestamp>2026-12-27T06:06:00Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <minor/>
-      <comment>분류 안되는 문제 정상화</comment>
-      <origin>1225</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3892)</comment>
+      <origin>3168</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="321" sha1="65v2phefd234mjr0a2ezzmr9vm7lerb" xml:space="preserve">&lt;table align=right&gt;&lt;table width="400"&gt;   {{문서:제작자|대표유튜브채널Id=UC2RNv0F5PgAXldjNwU3eTaA|데뷔일=2024-08-07|링크={{링크
+      <text bytes="339" sha1="prj8cvfkxp3mobs1whx5ec21l56bnwy" xml:space="preserve">{{문서:제작자|대표유튜브채널Id=UC2RNv0F5PgAXldjNwU3eTaA|데뷔일=2024-08-07|링크={{링크
 |링크=https://chzzk.naver.com/10896860a85c180bff0720cd59a7b33f
 |레이블=치지직
 }}}}
-'''기랑'''은 대한민국의 창팝 제작자이자 치지직 스트리머이다.</text>
-      <sha1>65v2phefd234mjr0a2ezzmr9vm7lerb</sha1>
+'''기랑'''은 대한민국의 창팝 제작자이자 치지직 스트리머이다.
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>prj8cvfkxp3mobs1whx5ec21l56bnwy</sha1>
     </revision>
   </page>
   <page>
@@ -33983,263 +33992,6 @@ return p</text>
     </revision>
   </page>
   <page>
-    <title>틀:문서:창드컵 수록곡 가사 모음</title>
-    <ns>10</ns>
-    <id>661</id>
-    <revision>
-      <id>1188</id>
-      <parentid>1014</parentid>
-      <timestamp>2025-11-18T13:05:39Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <origin>1188</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="974" sha1="7l225r2bklumxsslsnp6l49uh1ibnwn" xml:space="preserve">&lt;!------------------------------&gt;&lt;includeonly&gt;&lt;!--------------------------------
-
-짧은설명 지정
---&gt;	{{SHORTDESC: {{#var: 창드컵}} 수록곡들의 가사를 모은 문서}}&lt;!--
-
-완전하지 않다면 주의 고지문 표시
---&gt;	{{완전하지 않은 목록}}&lt;!-- 
-
-모든 수록곡에서 가사를 취합해서 문단별로 나눠서 표시
---&gt;	{{#arraymap: 
-		{{#cargo_query: tables = 수록창드컵
-		| fields = 수록창드컵._pageTitle
-		| where = 수록창드컵.창드컵 = "{{#var: 창드컵}}"
-		| no html
-		| delimiter = ;;
-		}}
-	| ;;
-	| {{{이름}}}
-	| &lt;h3&gt;[[{{{이름}}}]]&lt;/h3&gt;{{ 가사 | {{{이름}}} }}
-	|
-	}}
-[[분류:창드컵 수록곡 가사 모음]]&lt;!--
-
---------------------------------&gt;&lt;/includeonly&gt;&lt;!-------------------------------
-
---------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
-
---&gt;{{문서:문서 틀}}{{설명문서}}&lt;!--
-
---------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
-      <sha1>7l225r2bklumxsslsnp6l49uh1ibnwn</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>설명문서:틀:문서:창드컵 수록곡 가사 모음</title>
-    <ns>3010</ns>
-    <id>662</id>
-    <revision>
-      <id>1015</id>
-      <timestamp>2025-10-14T08:57:21Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{원본보여주기}}</comment>
-      <origin>1015</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="22" sha1="gd7wnhyrhq12d5n30q73m4wx6tn3kel" xml:space="preserve">{{원본보여주기}}</text>
-      <sha1>gd7wnhyrhq12d5n30q73m4wx6tn3kel</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2025년 3편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>663</id>
-    <revision>
-      <id>1016</id>
-      <timestamp>2025-10-14T08:58:08Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1016</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>분류:창드컵 수록곡 가사 모음</title>
-    <ns>14</ns>
-    <id>664</id>
-    <revision>
-      <id>1017</id>
-      <timestamp>2025-10-14T08:58:41Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: [[분류:주제 분류]]</comment>
-      <origin>1017</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="24" sha1="31i55jvmy93cxzmwv77e3uv13h9l92v" xml:space="preserve">[[분류:주제 분류]]</text>
-      <sha1>31i55jvmy93cxzmwv77e3uv13h9l92v</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2024년 1편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>665</id>
-    <revision>
-      <id>1018</id>
-      <timestamp>2025-10-14T08:59:10Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1018</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2025년 1편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>666</id>
-    <revision>
-      <id>1019</id>
-      <timestamp>2025-10-14T08:59:34Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1019</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2024년 2편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>667</id>
-    <revision>
-      <id>1020</id>
-      <timestamp>2025-10-14T09:00:56Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1020</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2024년 3편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>668</id>
-    <revision>
-      <id>1021</id>
-      <timestamp>2025-10-14T09:01:20Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1021</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2024년 4편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>669</id>
-    <revision>
-      <id>1022</id>
-      <timestamp>2025-10-14T09:01:33Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1022</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2024년 5편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>670</id>
-    <revision>
-      <id>1023</id>
-      <timestamp>2025-10-14T09:01:53Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1023</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2025년 2편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>671</id>
-    <revision>
-      <id>1024</id>
-      <timestamp>2025-10-14T09:02:07Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1024</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2025년 4편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>672</id>
-    <revision>
-      <id>1025</id>
-      <timestamp>2025-10-14T09:02:24Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1025</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
     <title>사탕의 혈육</title>
     <ns>0</ns>
     <id>673</id>
@@ -36540,17 +36292,18 @@ Sorry 미안해
     <ns>106</ns>
     <id>723</id>
     <revision>
-      <id>1121</id>
-      <parentid>1120</parentid>
-      <timestamp>2025-11-12T12:37:55Z</timestamp>
+      <id>3166</id>
+      <parentid>1121</parentid>
+      <timestamp>2026-12-27T06:05:40Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>1121</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3890)</comment>
+      <origin>3166</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="2347" sha1="l87afq510bfomv09mbq3zhl9kvlu73x" xml:space="preserve">&lt;!-------------------------------&gt;&lt;noinclude&gt;&lt;!---------------------------------
+      <text bytes="2430" sha1="5cra09hg8rbm46fmcesi5a2fys2u3y3" xml:space="preserve">&lt;!-------------------------------&gt;&lt;noinclude&gt;&lt;!---------------------------------
 
 --&gt;
 {{문서:양식}}
@@ -36619,11 +36372,13 @@ Sorry 미안해
 {{{ field | 추가공간 | input type = textarea | autogrow | rows = 1 }}}
 |}
 {{{end template}}}
+
+{{{standard input|free text| hidden | preload = 양식:제작자/미리싣기 }}}
 &lt;!--
 
 --------------------------------&gt;&lt;/includeonly&gt;&lt;!-------------------------------
 --&gt;</text>
-      <sha1>l87afq510bfomv09mbq3zhl9kvlu73x</sha1>
+      <sha1>5cra09hg8rbm46fmcesi5a2fys2u3y3</sha1>
     </revision>
   </page>
   <page>
@@ -36631,17 +36386,18 @@ Sorry 미안해
     <ns>3106</ns>
     <id>724</id>
     <revision>
-      <id>1109</id>
-      <timestamp>2025-11-12T12:09:24Z</timestamp>
+      <id>3167</id>
+      <parentid>1109</parentid>
+      <timestamp>2026-12-27T06:05:50Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCU_hKD03cUTCvnOJpEmKvCg |이름=메이플스토리 |별명=메, 대출해서 돈 버는 게임 |데뷔일=2003-04-29 |링크={{링크 |링크=https://www.youtube.com/live/_UcLW8UTUjI?t=485s |레이블=빵 }} }}  ⧼여기에 개요 추가⧽   == 곡 목록 ==  &lt;!------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------  --&gt;{{문서:본보기}}&lt;!--  --------------------------------&gt;&lt;/noinclude&gt;&lt;!------------------...</comment>
-      <origin>1109</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3891)</comment>
+      <origin>3167</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="498" sha1="35zh5nhkn97vb5kxx8vs6t24ao5iihi" xml:space="preserve">{{문서:제작자
+      <text bytes="539" sha1="hs2tck2y57zw3nmcfwc0kdj60isdu87" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCU_hKD03cUTCvnOJpEmKvCg
 |이름=메이플스토리
 |별명=메, 대출해서 돈 버는 게임
@@ -36654,14 +36410,16 @@ Sorry 미안해
 
 ⧼여기에 개요 추가⧽ 
 
-== 곡 목록 ==
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}
 
 &lt;!------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
 
 --&gt;{{문서:본보기}}&lt;!--
 
 --------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
-      <sha1>35zh5nhkn97vb5kxx8vs6t24ao5iihi</sha1>
+      <sha1>hs2tck2y57zw3nmcfwc0kdj60isdu87</sha1>
     </revision>
   </page>
   <page>
@@ -37089,21 +36847,26 @@ Sorry 미안해
     <ns>0</ns>
     <id>726</id>
     <revision>
-      <id>1116</id>
-      <parentid>1113</parentid>
-      <timestamp>2025-11-12T12:27:33Z</timestamp>
+      <id>3172</id>
+      <parentid>1116</parentid>
+      <timestamp>2026-12-27T06:06:40Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>1116</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3894)</comment>
+      <origin>3172</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="93" sha1="73oiem7cfy5j1xzea4e32waign8cuc6" xml:space="preserve">{{문서:제작자
+      <text bytes="152" sha1="mil3wyuw8q7e3mh7qzovv01up3my8au" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCe4YbVFbspYrJ-NeYpnvjWw
 |데뷔일=2024-03-28
-}}</text>
-      <sha1>73oiem7cfy5j1xzea4e32waign8cuc6</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>mil3wyuw8q7e3mh7qzovv01up3my8au</sha1>
     </revision>
   </page>
   <page>
@@ -37111,25 +36874,30 @@ Sorry 미안해
     <ns>0</ns>
     <id>727</id>
     <revision>
-      <id>1114</id>
-      <timestamp>2025-11-12T12:25:58Z</timestamp>
+      <id>3184</id>
+      <parentid>1114</parentid>
+      <timestamp>2026-12-27T06:08:40Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UC03mOZ0V3aB1CnUDgSmmO2A |데뷔일=2024-06-18 |링크={{링크 |링크=https://www.youtube.com/@into_dick |레이블=부 채널 }} }}</comment>
-      <origin>1114</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3893)</comment>
+      <origin>3184</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="178" sha1="mf97o628euf7ghvc1sajcnj9hya8mdz" xml:space="preserve">{{문서:제작자
+      <text bytes="237" sha1="jd35o6r2mu2uun00fuhtgowqr3s5vzn" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UC03mOZ0V3aB1CnUDgSmmO2A
 |데뷔일=2024-06-18
 |링크={{링크
 |링크=https://www.youtube.com/@into_dick
 |레이블=부 채널
 }}
-}}</text>
-      <sha1>mf97o628euf7ghvc1sajcnj9hya8mdz</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>jd35o6r2mu2uun00fuhtgowqr3s5vzn</sha1>
     </revision>
   </page>
   <page>
@@ -37137,21 +36905,26 @@ Sorry 미안해
     <ns>0</ns>
     <id>728</id>
     <revision>
-      <id>1115</id>
-      <timestamp>2025-11-12T12:27:09Z</timestamp>
+      <id>3180</id>
+      <parentid>1115</parentid>
+      <timestamp>2026-12-27T06:08:00Z</timestamp>
       <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCIb27GfbVrUYP1iVKA6Q86A |데뷔일=2024-07-10 }}</comment>
-      <origin>1115</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3895)</comment>
+      <origin>3180</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="93" sha1="h5ctyq4euiep9ngdb88urcc6lgntiap" xml:space="preserve">{{문서:제작자
+      <text bytes="152" sha1="65u3aess7kefgafp1gkfyjouo4gxc9g" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCIb27GfbVrUYP1iVKA6Q86A
 |데뷔일=2024-07-10
-}}</text>
-      <sha1>h5ctyq4euiep9ngdb88urcc6lgntiap</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>65u3aess7kefgafp1gkfyjouo4gxc9g</sha1>
     </revision>
   </page>
   <page>
@@ -42246,25 +42019,6 @@ And I says "paid fucking tax tax tax tax tax"</text>
     </revision>
   </page>
   <page>
-    <title>바캉스컵 2025/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>877</id>
-    <revision>
-      <id>1702</id>
-      <timestamp>2025-12-11T15:16:04Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1702</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
     <title>추수감사컵 2025</title>
     <ns>0</ns>
     <id>878</id>
@@ -42296,25 +42050,6 @@ And I says "paid fucking tax tax tax tax tax"</text>
 === 가사 모음 ===
 {{창드컵 수록곡 가사 모음}}</text>
       <sha1>s8b967lwqim6h4pxeeej6maq6hgyuk5</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>추수감사컵 2025/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>879</id>
-    <revision>
-      <id>1705</id>
-      <timestamp>2025-12-11T15:18:01Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1705</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
     </revision>
   </page>
   <page>
@@ -45893,25 +45628,6 @@ please don't undermind my career!!
     </revision>
   </page>
   <page>
-    <title>2026년 1편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>1168</id>
-    <revision>
-      <id>1834</id>
-      <timestamp>2026-01-17T11:53:17Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1834</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
     <title>Spider Hotel</title>
     <ns>0</ns>
     <id>1169</id>
@@ -46484,17 +46200,18 @@ Switch. Switch
     <ns>0</ns>
     <id>1176</id>
     <revision>
-      <id>1844</id>
-      <timestamp>2026-02-04T07:30:06Z</timestamp>
+      <id>3173</id>
+      <parentid>1844</parentid>
+      <timestamp>2026-12-27T06:06:50Z</timestamp>
       <contributor>
-        <username>독슝좍</username>
-        <id>13</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCZvDzp98ak83aQFpXrBNfOw |이름=독슝좍 |데뷔일=2024-09-02 |링크={{링크 |링크=https://suno.com/@dsjeverywhere |레이블=Suno Profile }} }}</comment>
-      <origin>1844</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3896)</comment>
+      <origin>3173</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="195" sha1="hndwx12vat9a98s4ks6qrvcsys2ehou" xml:space="preserve">{{문서:제작자
+      <text bytes="254" sha1="4snnbvng1ryh54l4hj41fitnreysqmf" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCZvDzp98ak83aQFpXrBNfOw
 |이름=독슝좍
 |데뷔일=2024-09-02
@@ -46502,8 +46219,12 @@ Switch. Switch
 |링크=https://suno.com/@dsjeverywhere
 |레이블=Suno Profile
 }}
-}}</text>
-      <sha1>hndwx12vat9a98s4ks6qrvcsys2ehou</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>4snnbvng1ryh54l4hj41fitnreysqmf</sha1>
     </revision>
   </page>
   <page>
@@ -47535,25 +47256,6 @@ Makefume</text>
 == 둘러보기 ==
 {{창드컵 둘러보기}}</text>
       <sha1>jscfidflxj81eqze6yaijtzg9mejee4</sha1>
-    </revision>
-  </page>
-  <page>
-    <title>2025년 5편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>1193</id>
-    <revision>
-      <id>1863</id>
-      <timestamp>2026-02-19T08:37:50Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>1863</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
     </revision>
   </page>
   <page>
@@ -54356,17 +54058,18 @@ SIN이 나지
     <ns>0</ns>
     <id>1341</id>
     <revision>
-      <id>2044</id>
-      <parentid>2043</parentid>
-      <timestamp>2026-04-09T15:54:35Z</timestamp>
+      <id>3183</id>
+      <parentid>2044</parentid>
+      <timestamp>2026-12-27T06:08:30Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <origin>2044</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3897)</comment>
+      <origin>3183</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="492" sha1="4mbhzlsykkd5ljczqfkhojrsl82owei" xml:space="preserve">{{문서:제작자
+      <text bytes="551" sha1="b96joe05bzo1cethyass7365zcowkzg" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCuCuz9DzBYyw0PBV1yqo2EQ
 |링크={{링크
 |링크=https://www.open.spotify.com/artist/0JoTBnRelX4OZbaxp5PYwB
@@ -54381,8 +54084,12 @@ SIN이 나지
 |링크=https://www.youtube.com/channel/UC79H3on98QvmP3wE4PGAqWw
 |레이블=삼딴게 (서브 채널)
 }}
-}}</text>
-      <sha1>4mbhzlsykkd5ljczqfkhojrsl82owei</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>b96joe05bzo1cethyass7365zcowkzg</sha1>
     </revision>
   </page>
   <page>
@@ -54390,20 +54097,25 @@ SIN이 나지
     <ns>0</ns>
     <id>1342</id>
     <revision>
-      <id>2045</id>
-      <timestamp>2026-04-09T15:55:42Z</timestamp>
+      <id>3185</id>
+      <parentid>2045</parentid>
+      <timestamp>2026-12-27T06:08:50Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCeVcMUl7CC4dlP1tHviW96Q }}</comment>
-      <origin>2045</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3898)</comment>
+      <origin>3185</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="h5stui0qe3oh05fje9wdw7toyw9k04i" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="5bneyf8rd363h6dr8ztskws420df4t6" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCeVcMUl7CC4dlP1tHviW96Q
-}}</text>
-      <sha1>h5stui0qe3oh05fje9wdw7toyw9k04i</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>5bneyf8rd363h6dr8ztskws420df4t6</sha1>
     </revision>
   </page>
   <page>
@@ -56886,20 +56598,25 @@ NPC 취급한 세상에 욕은 을어
     <ns>0</ns>
     <id>1391</id>
     <revision>
-      <id>2106</id>
-      <timestamp>2026-04-11T15:01:32Z</timestamp>
+      <id>3171</id>
+      <parentid>2106</parentid>
+      <timestamp>2026-12-27T06:06:30Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCnJ-cv-tud5PAkwgui1gwwg }}</comment>
-      <origin>2106</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3899)</comment>
+      <origin>3171</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="b1sse1ttwazgbykr3bsf8dlj88cnd3l" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="3r8oifpt8bf7w98ggnmjz2clfh4yi6a" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCnJ-cv-tud5PAkwgui1gwwg
-}}</text>
-      <sha1>b1sse1ttwazgbykr3bsf8dlj88cnd3l</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>3r8oifpt8bf7w98ggnmjz2clfh4yi6a</sha1>
     </revision>
   </page>
   <page>
@@ -56907,20 +56624,25 @@ NPC 취급한 세상에 욕은 을어
     <ns>0</ns>
     <id>1392</id>
     <revision>
-      <id>2107</id>
-      <timestamp>2026-04-11T15:02:30Z</timestamp>
+      <id>3170</id>
+      <parentid>2107</parentid>
+      <timestamp>2026-12-27T06:06:20Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCsdP8THHYHKG2AO6Ue94O5A }}</comment>
-      <origin>2107</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3900)</comment>
+      <origin>3170</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="8fikecicyjnh9byt0q0njv2q9w8sjmq" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="akg9fn4xwt79eu6bixoetq4x5m8vwzn" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCsdP8THHYHKG2AO6Ue94O5A
-}}</text>
-      <sha1>8fikecicyjnh9byt0q0njv2q9w8sjmq</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>akg9fn4xwt79eu6bixoetq4x5m8vwzn</sha1>
     </revision>
   </page>
   <page>
@@ -56928,21 +56650,26 @@ NPC 취급한 세상에 욕은 을어
     <ns>0</ns>
     <id>1393</id>
     <revision>
-      <id>2108</id>
-      <timestamp>2026-04-11T15:04:11Z</timestamp>
+      <id>3186</id>
+      <parentid>2108</parentid>
+      <timestamp>2026-12-27T06:09:00Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCi35WeuD14KkTeCmVmqjDKg |링크={{링크}} }}</comment>
-      <origin>2108</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3901)</comment>
+      <origin>3186</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="90" sha1="s3ibp1rnj4uq7n33lfxqjvmhtui4o3q" xml:space="preserve">{{문서:제작자
+      <text bytes="149" sha1="209au9xnckdvjvcccdqwcg73w9pg09q" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCi35WeuD14KkTeCmVmqjDKg
 |링크={{링크}}
-}}</text>
-      <sha1>s3ibp1rnj4uq7n33lfxqjvmhtui4o3q</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>209au9xnckdvjvcccdqwcg73w9pg09q</sha1>
     </revision>
   </page>
   <page>
@@ -57130,24 +56857,29 @@ It's out of 돌아온 탕아!
     <ns>0</ns>
     <id>1399</id>
     <revision>
-      <id>2134</id>
-      <timestamp>2026-04-12T13:44:06Z</timestamp>
+      <id>3176</id>
+      <parentid>2134</parentid>
+      <timestamp>2026-12-27T06:07:20Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCOaUAbpROnaCqBwusgS7uoQ |링크={{링크 |링크=https://www.youtube.com/@LilChangsup |레이블=저장용 채널 }} }}</comment>
-      <origin>2134</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3902)</comment>
+      <origin>3176</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="164" sha1="0s5vudydao78us02qoq9sk2pasmclvw" xml:space="preserve">{{문서:제작자
+      <text bytes="223" sha1="f05z3d9gcuvetua97s5nw3rl0vqs9n6" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCOaUAbpROnaCqBwusgS7uoQ
 |링크={{링크
 |링크=https://www.youtube.com/@LilChangsup
 |레이블=저장용 채널
 }}
-}}</text>
-      <sha1>0s5vudydao78us02qoq9sk2pasmclvw</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>f05z3d9gcuvetua97s5nw3rl0vqs9n6</sha1>
     </revision>
   </page>
   <page>
@@ -59659,25 +59391,6 @@ Truth flows in song, while you pretend it's right
     </revision>
   </page>
   <page>
-    <title>2026년 2편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>1960</id>
-    <revision>
-      <id>2198</id>
-      <timestamp>2026-04-22T08:12:20Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>2198</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
     <title>26-2</title>
     <ns>0</ns>
     <id>1961</id>
@@ -60838,20 +60551,25 @@ Welcome to the brave new world!</text>
     <ns>0</ns>
     <id>1982</id>
     <revision>
-      <id>2224</id>
-      <timestamp>2026-04-29T16:17:19Z</timestamp>
+      <id>3174</id>
+      <parentid>2224</parentid>
+      <timestamp>2026-12-27T06:07:00Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCuAJmJmkyEFSJd0rAxcG7lQ }}</comment>
-      <origin>2224</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3903)</comment>
+      <origin>3174</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="4zett8wzux590ae2ucxlreog7ul4auu" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="o4sdydmpyv4zivrqxgjudozrwrqqgxq" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCuAJmJmkyEFSJd0rAxcG7lQ
-}}</text>
-      <sha1>4zett8wzux590ae2ucxlreog7ul4auu</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>o4sdydmpyv4zivrqxgjudozrwrqqgxq</sha1>
     </revision>
   </page>
   <page>
@@ -60894,20 +60612,25 @@ Welcome to the brave new world!</text>
     <ns>0</ns>
     <id>1984</id>
     <revision>
-      <id>2227</id>
-      <timestamp>2026-04-29T16:19:17Z</timestamp>
+      <id>3175</id>
+      <parentid>2227</parentid>
+      <timestamp>2026-12-27T06:07:10Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCFkPy1vgducXZysIeR2uwgw }}</comment>
-      <origin>2227</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3905)</comment>
+      <origin>3175</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="2bx9ma2fms9vh2fo3gzkf6x5cpdnpnd" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="5zbqyzupf5awgozm5jz5q1plfik9yx7" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCFkPy1vgducXZysIeR2uwgw
-}}</text>
-      <sha1>2bx9ma2fms9vh2fo3gzkf6x5cpdnpnd</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>5zbqyzupf5awgozm5jz5q1plfik9yx7</sha1>
     </revision>
   </page>
   <page>
@@ -60915,20 +60638,25 @@ Welcome to the brave new world!</text>
     <ns>0</ns>
     <id>1985</id>
     <revision>
-      <id>2228</id>
-      <timestamp>2026-04-29T16:20:01Z</timestamp>
+      <id>3181</id>
+      <parentid>2228</parentid>
+      <timestamp>2026-12-27T06:08:10Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCDHfRJlvI3yA5R5zOfLl6CA }}</comment>
-      <origin>2228</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3904)</comment>
+      <origin>3181</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="6nh8egv6gkoyn1zdoz0dx27pt65q7yk" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="omnu1ma1x71wc0gzw03ms5zb7laopza" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCDHfRJlvI3yA5R5zOfLl6CA
-}}</text>
-      <sha1>6nh8egv6gkoyn1zdoz0dx27pt65q7yk</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>omnu1ma1x71wc0gzw03ms5zb7laopza</sha1>
     </revision>
   </page>
   <page>
@@ -61163,20 +60891,25 @@ Stop hop hop it
     <ns>0</ns>
     <id>1990</id>
     <revision>
-      <id>2235</id>
-      <timestamp>2026-05-09T12:10:36Z</timestamp>
+      <id>3179</id>
+      <parentid>2235</parentid>
+      <timestamp>2026-12-27T06:07:50Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCaHF3H6PcdE4Y0zZYXgedKQ }}</comment>
-      <origin>2235</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3906)</comment>
+      <origin>3179</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="n12e95vjzuxd33e7ptnykun5zfk0df9" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="dbp67oghgoxir2lsxpvy3ux45akzom0" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCaHF3H6PcdE4Y0zZYXgedKQ
-}}</text>
-      <sha1>n12e95vjzuxd33e7ptnykun5zfk0df9</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>dbp67oghgoxir2lsxpvy3ux45akzom0</sha1>
     </revision>
   </page>
   <page>
@@ -63544,18 +63277,18 @@ We are a perfect COMPLEX</text>
     <ns>0</ns>
     <id>2087</id>
     <revision>
-      <id>2292</id>
-      <parentid>2289</parentid>
-      <timestamp>2026-05-27T08:22:20Z</timestamp>
+      <id>3187</id>
+      <parentid>2292</parentid>
+      <timestamp>2026-12-27T06:09:10Z</timestamp>
       <contributor>
-        <username>하얀 설</username>
-        <id>32</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <minor/>
-      <origin>2292</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3907)</comment>
+      <origin>3187</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="319" sha1="pztrggadkqjq0jskcqlucol6hcl5d6n" xml:space="preserve">{{문서:제작자
+      <text bytes="378" sha1="1qnyisb45clnvontnhynch4r1dm47q1" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCJPFcmtKH5q9QPf8QAa-sfQ
 |이름=하얀 설
 |별명=설, 까만설
@@ -63567,8 +63300,12 @@ We are a perfect COMPLEX</text>
 |링크=https://www.youtube.com/@x2222-z1x
 |레이블=유튜브 부계정
 }}
-}}</text>
-      <sha1>pztrggadkqjq0jskcqlucol6hcl5d6n</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>1qnyisb45clnvontnhynch4r1dm47q1</sha1>
     </revision>
   </page>
   <page>
@@ -63576,23 +63313,28 @@ We are a perfect COMPLEX</text>
     <ns>0</ns>
     <id>2088</id>
     <revision>
-      <id>2291</id>
-      <timestamp>2026-05-27T08:21:43Z</timestamp>
+      <id>3177</id>
+      <parentid>2291</parentid>
+      <timestamp>2026-12-27T06:07:30Z</timestamp>
       <contributor>
-        <username>하얀 설</username>
-        <id>32</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>문서 추가</comment>
-      <origin>2291</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3908)</comment>
+      <origin>3177</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="137" sha1="qnrhh7y6cgumbxzp87rfwgo7tusz7pu" xml:space="preserve">{{문서:제작자
+      <text bytes="196" sha1="5ya5zbx5kr9xargtxkqczhg7srdrxr6" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCX-CL5Vq5pzQMwh6a-ujuKQ
 |이름=메벤남
 |별명=메벤남, 앵앵
 |데뷔일=2024-06-18
-}}</text>
-      <sha1>qnrhh7y6cgumbxzp87rfwgo7tusz7pu</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>5ya5zbx5kr9xargtxkqczhg7srdrxr6</sha1>
     </revision>
   </page>
   <page>
@@ -64793,20 +64535,25 @@ AM PM 지금은 어떤 다섯시
     <ns>0</ns>
     <id>2100</id>
     <revision>
-      <id>2306</id>
-      <timestamp>2026-05-27T11:40:14Z</timestamp>
+      <id>3182</id>
+      <parentid>2306</parentid>
+      <timestamp>2026-12-27T06:08:20Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCN0oSeuRcCR6Vq1fBJqCE7Q }}</comment>
-      <origin>2306</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3909)</comment>
+      <origin>3182</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="ejlzo9asa8r0kszks27szjxrn0wzu48" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="lcu676hjo6iy1de6r17hmg9ahpdrizw" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCN0oSeuRcCR6Vq1fBJqCE7Q
-}}</text>
-      <sha1>ejlzo9asa8r0kszks27szjxrn0wzu48</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>lcu676hjo6iy1de6r17hmg9ahpdrizw</sha1>
     </revision>
   </page>
   <page>
@@ -65551,20 +65298,25 @@ TYDAAAAAAAAAAAAAAAAAAAAAA</text>
     <ns>0</ns>
     <id>2111</id>
     <revision>
-      <id>2319</id>
-      <timestamp>2026-05-30T18:07:12Z</timestamp>
+      <id>3169</id>
+      <parentid>2319</parentid>
+      <timestamp>2026-12-27T06:06:10Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UCt5C8VXGhR_-TGXcxQZZoFg }}</comment>
-      <origin>2319</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3910)</comment>
+      <origin>3169</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="cciy5tuwz89qb1bqrvdgii3u5oj8q7c" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="au25gaj5bcrjsj6sd7k9f1n6vvxejhq" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UCt5C8VXGhR_-TGXcxQZZoFg
-}}</text>
-      <sha1>cciy5tuwz89qb1bqrvdgii3u5oj8q7c</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>au25gaj5bcrjsj6sd7k9f1n6vvxejhq</sha1>
     </revision>
   </page>
   <page>
@@ -65891,20 +65643,25 @@ HEY 해임 보직 해임
     <ns>0</ns>
     <id>2117</id>
     <revision>
-      <id>2339</id>
-      <timestamp>2026-06-09T14:11:44Z</timestamp>
+      <id>3178</id>
+      <parentid>2339</parentid>
+      <timestamp>2026-12-27T06:07:40Z</timestamp>
       <contributor>
-        <username>Rgr</username>
-        <id>25</id>
+        <username>창팝위키봇</username>
+        <id>51</id>
       </contributor>
-      <comment>새 문서: {{문서:제작자 |대표유튜브채널Id=UC9cs5kPKOGMhga8KU6c8SUA }}</comment>
-      <origin>2339</origin>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3911)</comment>
+      <origin>3178</origin>
       <model>wikitext</model>
       <format>text/x-wiki</format>
-      <text bytes="71" sha1="anezkv1j8te6oi9ndy5mdy1iqjuru8u" xml:space="preserve">{{문서:제작자
+      <text bytes="130" sha1="k95wywrgud2n74l2948d154u51pe2gr" xml:space="preserve">{{문서:제작자
 |대표유튜브채널Id=UC9cs5kPKOGMhga8KU6c8SUA
-}}</text>
-      <sha1>anezkv1j8te6oi9ndy5mdy1iqjuru8u</sha1>
+}}
+
+== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>k95wywrgud2n74l2948d154u51pe2gr</sha1>
     </revision>
   </page>
   <page>
@@ -85520,25 +85277,6 @@ Oh
     </revision>
   </page>
   <page>
-    <title>2026년 3편/수록곡 가사 모음</title>
-    <ns>0</ns>
-    <id>2496</id>
-    <revision>
-      <id>2778</id>
-      <timestamp>2026-08-13T12:22:03Z</timestamp>
-      <contributor>
-        <username>창팝위키</username>
-        <id>2</id>
-      </contributor>
-      <comment>새 문서: {{문서:창드컵 수록곡 가사 모음}}</comment>
-      <origin>2778</origin>
-      <model>wikitext</model>
-      <format>text/x-wiki</format>
-      <text bytes="44" sha1="2aonutm7mc0tkry0fkaod5p5secrri1" xml:space="preserve">{{문서:창드컵 수록곡 가사 모음}}</text>
-      <sha1>2aonutm7mc0tkry0fkaod5p5secrri1</sha1>
-    </revision>
-  </page>
-  <page>
     <title>분류:2025년 5편 수록곡</title>
     <ns>14</ns>
     <id>2497</id>
@@ -99133,6 +98871,341 @@ button.mw--cup-lyrics-item[aria-selected="true"] {
 &lt;/templatedata&gt;
 }}</text>
       <sha1>th89puqr78qmzwz6bea201ffaqyfsdj</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>틀:제작곡 표/행</title>
+    <ns>10</ns>
+    <id>2743</id>
+    <revision>
+      <id>3159</id>
+      <timestamp>2026-12-27T06:04:30Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3888)</comment>
+      <origin>3159</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="651" sha1="qzatsyil6bhj6f0f83kj66z0rxqkqmh" xml:space="preserve">&lt;!------------------------------&gt;&lt;onlyinclude&gt;&lt;!--------------------------------
+
+--&gt;
+{{!}} [[ {{{_pageName}}} | {{{곡명}}} ]] 
+{{!}} {{{공개일}}}
+{{!}} {{{수록창드컵}}}
+{{!}} {{#if: {{{조회수|}}} | {{수형식: {{{조회수}}} }}회 }}
+{{!}} {{#if: {{{재생시간|}}} | {{#invoke: 시간변환 | seconds_to_m_ss | {{{재생시간}}} }} }}
+{{!}}-
+&lt;!--
+
+--------------------------------&gt;&lt;/onlyinclude&gt;&lt;!-------------------------------
+
+--------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
+
+--&gt;[[분류:카고 쿼리용 틀]]&lt;!--
+
+--------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
+      <sha1>qzatsyil6bhj6f0f83kj66z0rxqkqmh</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>틀:제작곡 표</title>
+    <ns>10</ns>
+    <id>2744</id>
+    <revision>
+      <id>3160</id>
+      <timestamp>2026-12-27T06:04:40Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3155)</comment>
+      <origin>3160</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1258" sha1="j70h8nwpiucuzliaauu9qtk9m58nd46" xml:space="preserve">{| class="wikitable sortable wikitable--stripe wikitable--fluid"
+|+ [[{{#or: {{{제작자|}}} | {{문서이름}} }}]] 제작곡 표
+&lt;span style="font-weight: normal"&gt;{{고지문|종류=정보|제목=창팝위키에 문서가 존재하는 곡만 표시됩니다.|내용=[[창팝위키:기여하기|기여하기]]에서 곡 문서 추가를 도와주세요!}}&lt;/span&gt;
+|-
+! 곡 !! 공개일 !! 수록 창드컵 !!data-sort-type="number"| 조회수 !! 길이 
+|-
+{{#cargo_query: tables = 수록창드컵, 창팝, 유튜브영상
+| fields= 창팝._pageName, 창팝.곡명, 창팝.제작자, 창팝.공개일, GROUP_CONCAT(CONCAT('[[',수록창드컵.창드컵,']]') SEPARATOR ', ')=수록창드컵, MAX(유튜브영상.조회수)=조회수, 유튜브영상.재생시간
+| where = 창팝.제작자 = '{{#or: {{{제작자|}}} | {{문서이름}} }}'
+| join on = 
+창팝._pageId = 수록창드컵._pageId, 
+창팝.유튜브Id = 유튜브영상.Id
+| group by = 창팝._ID
+| format = template
+| template = 제작곡 표/행
+| named args = yes
+}}
+|}&lt;!--
+--------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
+
+--&gt;{{설명문서}}[[분류:카고 쿼리용 틀]]&lt;!--
+--------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
+      <sha1>j70h8nwpiucuzliaauu9qtk9m58nd46</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>설명문서:틀:제작곡 표</title>
+    <ns>3010</ns>
+    <id>2745</id>
+    <revision>
+      <id>3161</id>
+      <timestamp>2026-12-27T06:04:50Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3916)</comment>
+      <origin>3161</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2036" sha1="fb3nwug2340gzfby9k33xitls69vy7c" xml:space="preserve">제작자가 만든 곡을 공개일, 수록 창드컵, 조회수, 길이와 함께 표로 보여 줍니다.
+
+== 사용법 ==
+제작자 문서에서는 &lt;code&gt;&lt;nowiki&gt;{{제작곡 표}}&lt;/nowiki&gt;&lt;/code&gt;만 적으면 됩니다. 곡 목록은 카고에서 가져오므로 곡을 따로 적지 않아도 됩니다. [[양식:제작자]]로 새 문서를 만들면 [[양식:제작자/미리싣기]]에 있는 이 틀이 자동으로 들어갑니다.
+
+* 창팝 문서의 '''제작자'''가 이 제작자인 곡만 나옵니다. '''공동제작자'''로 적힌 곡은 [[틀:공동제작곡 표]]로 보여 줍니다.
+* 창팝위키에 문서가 있는 곡만 나옵니다.
+* 유튜브 정보를 가져올 수 없는 곡은 조회수와 길이가 빈칸으로 나옵니다.
+
+표의 행은 [[틀:제작곡 표/행]]에서 고칩니다.
+
+== 예시 ==
+&lt;pre&gt;{{제작곡 표|제작자=제작자 문서 이름}}&lt;/pre&gt;
+아래는 모양을 보여 주려고 지어낸 값입니다.
+{| class="wikitable sortable wikitable--stripe wikitable--fluid"
+|+ 제작자 문서 이름 제작곡 표
+|-
+! 곡 !! 공개일 !! 수록 창드컵 !!data-sort-type="number"| 조회수 !! 길이
+|-
+{{제작곡 표/행
+| _pageName = 본보기:창팝
+| 곡명 = 본보기 곡
+| 공개일 = 2025-06-10
+| 수록창드컵 = [[본보기:창드컵]]
+| 조회수 = 10597
+| 재생시간 = 213
+}}
+{{제작곡 표/행
+| _pageName = 본보기:창팝
+| 곡명 = 유튜브 정보가 없는 곡
+| 공개일 = 
+| 수록창드컵 = 
+| 조회수 = 
+| 재생시간 = 
+}}
+|}
+
+== 원본 ==
+{{원본보여주기}}
+
+== 틀데이터 ==
+&lt;templatedata&gt;
+{
+	"params": {
+		"제작자": {
+			"label": "제작자",
+			"description": "곡을 가져올 제작자의 문서 이름입니다. 생략하면 지금 문서를 씁니다.",
+			"type": "wiki-page-name",
+			"default": "{{문서이름}}"
+		}
+	},
+	"description": "제작자가 만든 곡을 공개일, 수록 창드컵, 조회수, 길이와 함께 표로 보여 줍니다.",
+	"paramOrder": [
+		"제작자"
+	]
+}
+&lt;/templatedata&gt;
+
+{{문서:설명문서}}</text>
+      <sha1>fb3nwug2340gzfby9k33xitls69vy7c</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>틀:공동제작곡 표/행</title>
+    <ns>10</ns>
+    <id>2746</id>
+    <revision>
+      <id>3162</id>
+      <timestamp>2026-12-27T06:05:00Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3886)</comment>
+      <origin>3162</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="673" sha1="hdoyuxdywbczxz14bexk5z6yrted3nu" xml:space="preserve">&lt;!------------------------------&gt;&lt;onlyinclude&gt;&lt;!--------------------------------
+
+--&gt;
+{{!}} [[ {{{_pageName}}} | {{{곡명}}} ]] 
+{{!}} {{{제작자}}}
+{{!}} {{{공개일}}}
+{{!}} {{{수록창드컵}}}
+{{!}} {{#if: {{{조회수|}}} | {{수형식: {{{조회수}}} }}회 }}
+{{!}} {{#if: {{{재생시간|}}} | {{#invoke: 시간변환 | seconds_to_m_ss | {{{재생시간}}} }} }}
+{{!}}-
+&lt;!--
+
+--------------------------------&gt;&lt;/onlyinclude&gt;&lt;!-------------------------------
+
+--------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
+
+--&gt;[[분류:카고 쿼리용 틀]]&lt;!--
+
+--------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
+      <sha1>hdoyuxdywbczxz14bexk5z6yrted3nu</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>틀:공동제작곡 표</title>
+    <ns>10</ns>
+    <id>2747</id>
+    <revision>
+      <id>3163</id>
+      <timestamp>2026-12-27T06:05:10Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3887)</comment>
+      <origin>3163</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="1309" sha1="6ikqu6cbx4egll3wfitve1h52sjltmc" xml:space="preserve">&lt;!--
+
+공동제작한 곡이 없으면 아무것도 표시하지 않도록 표의 시작과 끝을 intro, outro에 넣음
+
+--&gt;{{#cargo_query: tables = 공동제작, 창팝, 수록창드컵, 유튜브영상
+| fields= 창팝._pageName, 창팝.곡명, 창팝.제작자, 창팝.공개일, GROUP_CONCAT(DISTINCT CONCAT('[[',수록창드컵.창드컵,']]') SEPARATOR ', ')=수록창드컵, MAX(유튜브영상.조회수)=조회수, 유튜브영상.재생시간
+| where = 공동제작.제작자 = '{{#or: {{{제작자|}}} | {{문서이름}} }}'
+| join on = 
+공동제작._pageId = 창팝._pageId, 
+창팝._pageId = 수록창드컵._pageId, 
+창팝.유튜브Id = 유튜브영상.Id
+| group by = 창팝._ID
+| format = template
+| template = 공동제작곡 표/행
+| named args = yes
+| default = 
+| intro = {{{!}} class="wikitable sortable wikitable--stripe wikitable--fluid"
+{{!}}+ [[{{#or: {{{제작자|}}} | {{문서이름}} }}]] 공동제작곡 표
+{{!}}-
+! 곡 !! 대표 제작자 !! 공개일 !! 수록 창드컵 !!data-sort-type="number"{{!}} 조회수 !! 길이 
+{{!}}-
+| outro = {{!}}}
+}}&lt;!--
+--------------------------------&gt;&lt;noinclude&gt;&lt;!----------------------------------
+
+--&gt;{{설명문서}}[[분류:카고 쿼리용 틀]]&lt;!--
+--------------------------------&gt;&lt;/noinclude&gt;&lt;!--------------------------------&gt;</text>
+      <sha1>6ikqu6cbx4egll3wfitve1h52sjltmc</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>설명문서:틀:공동제작곡 표</title>
+    <ns>3010</ns>
+    <id>2748</id>
+    <revision>
+      <id>3164</id>
+      <timestamp>2026-12-27T06:05:20Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3917)</comment>
+      <origin>3164</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="2475" sha1="4m3sig87klcs5ur6mszkpesz3ya3qri" xml:space="preserve">제작자가 공동제작자로 참여한 곡을 대표 제작자와 함께 표로 보여 줍니다. 곡이 없으면 아무것도 표시하지 않습니다.
+
+== 사용법 ==
+제작자 문서에서 [[틀:제작곡 표]] 바로 아래에 &lt;code&gt;&lt;nowiki&gt;{{공동제작곡 표}}&lt;/nowiki&gt;&lt;/code&gt;를 적습니다. 곡 목록은 카고에서 가져오므로 곡을 따로 적지 않아도 됩니다. [[양식:제작자]]로 새 문서를 만들면 [[양식:제작자/미리싣기]]에 있는 이 틀이 자동으로 들어갑니다.
+
+* 창팝 문서의 '''공동제작자'''에 이 제작자가 적힌 곡만 나옵니다. '''제작자'''로 적힌 곡은 [[틀:제작곡 표]]로 보여 줍니다.
+* 공동제작한 곡이 없으면 아무것도 표시하지 않으므로 모든 제작자 문서에 넣어도 됩니다. 이 틀만을 위한 문단을 따로 만들면 곡이 없을 때 빈 문단이 남으니 주의해 주세요.
+* 유튜브 정보를 가져올 수 없는 곡은 조회수와 길이가 빈칸으로 나옵니다.
+
+표의 행은 [[틀:공동제작곡 표/행]]에서 고칩니다.
+
+== 예시 ==
+&lt;pre&gt;{{공동제작곡 표|제작자=제작자 문서 이름}}&lt;/pre&gt;
+아래는 모양을 보여 주려고 지어낸 값입니다.
+{| class="wikitable sortable wikitable--stripe wikitable--fluid"
+|+ 제작자 문서 이름 공동제작곡 표
+|-
+! 곡 !! 대표 제작자 !! 공개일 !! 수록 창드컵 !!data-sort-type="number"| 조회수 !! 길이
+|-
+{{공동제작곡 표/행
+| _pageName = 본보기:창팝
+| 곡명 = 본보기 곡
+| 제작자 = 다른 제작자
+| 공개일 = 2025-06-10
+| 수록창드컵 = [[본보기:창드컵]]
+| 조회수 = 10597
+| 재생시간 = 213
+}}
+{{공동제작곡 표/행
+| _pageName = 본보기:창팝
+| 곡명 = 유튜브 정보가 없는 곡
+| 제작자 = 다른 제작자
+| 공개일 = 
+| 수록창드컵 = 
+| 조회수 = 
+| 재생시간 = 
+}}
+|}
+
+== 원본 ==
+{{원본보여주기}}
+
+== 틀데이터 ==
+&lt;templatedata&gt;
+{
+	"params": {
+		"제작자": {
+			"label": "제작자",
+			"description": "공동제작한 곡을 가져올 제작자의 문서 이름입니다. 생략하면 지금 문서를 씁니다.",
+			"type": "wiki-page-name",
+			"default": "{{문서이름}}"
+		}
+	},
+	"description": "제작자가 공동제작자로 참여한 곡을 대표 제작자와 함께 표로 보여 줍니다. 곡이 없으면 아무것도 표시하지 않습니다.",
+	"paramOrder": [
+		"제작자"
+	]
+}
+&lt;/templatedata&gt;
+
+{{문서:설명문서}}</text>
+      <sha1>4m3sig87klcs5ur6mszkpesz3ya3qri</sha1>
+    </revision>
+  </page>
+  <page>
+    <title>양식:제작자/미리싣기</title>
+    <ns>106</ns>
+    <id>2749</id>
+    <revision>
+      <id>3165</id>
+      <timestamp>2026-12-27T06:05:30Z</timestamp>
+      <contributor>
+        <username>창팝위키봇</username>
+        <id>51</id>
+      </contributor>
+      <comment>제작자 문서에 제작곡 표와 공동제작곡 표 추가 (개발 위키 rev 3889)</comment>
+      <origin>3165</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="57" sha1="dhkot1g2sypifbjhgsg4mqpm8rhsknx" xml:space="preserve">== 제작곡 ==
+{{제작곡 표}}
+{{공동제작곡 표}}</text>
+      <sha1>dhkot1g2sypifbjhgsg4mqpm8rhsknx</sha1>
     </revision>
   </page>
 </mediawiki>
